@@ -125,13 +125,21 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   (Bluesky, Mastodon, YouTube, RSS, Reddit fully; Facebook/Instagram limited to Ron's own posts —
   comment counts even where Meta hides names, which Ron finds worthwhile). WPF/.NET 10; AI through
   the shared `AiManager`. **Personal use, not a Store program; Bluesky first, then Facebook**
-  (Ron, 2026-10-11). Started 2026-10-11; **phases 0–3 built the same day**:
-  - the tree, the cache and badges;
-  - the window: What's new, the content pane and the dialogs;
-  - Bluesky: app-password sign-in, Ron's notifications, friends' posts from the public API, and
-    choosing people he follows.
+  (Ron, 2026-10-11). **Grew the same day** (Ron): social media is optional, and two more headings
+  were added — **My Events** and **My Things**.
+  - **My Events:** races, concerts, yoga, trips, with the team, the agenda, Email everyone and
+    Add to my calendar.
+  - **My Things:** car, house, coffee maker, with details, reminders and service history.
+  - **Friends:** birthdays, children, likes, and one click to their Facebook profile or Google Photos.
+  - **Flexible name/value details,** with kinds as data in `templates.json`.
 
-  33 tests green, plus a live Bluesky test. ⚠️ Ron's hand-tests 1–5 are next. Facebook (phase 4)
+  Repo **public**: `github.com/reaglin/MySocialPlus`. Sample data only, no real friends.
+
+  Phases 0–3 and 8 are built:
+  - the tree, the window and Bluesky;
+  - details, templates, events, things and Coming up.
+
+  54 tests green, plus a live Bluesky test. ⚠️ Ron's hand-tests 1–8 are next. Facebook (phase 4)
   starts with his Graph API Explorer check. **Start with its `CLAUDE.md`.**
 
 - **BMPFast** (`reaglin\BMPTrains`, solution `BMPFast.sln`) — Ron's **commercial** stormwater-permitting
