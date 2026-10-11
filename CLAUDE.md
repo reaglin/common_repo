@@ -125,8 +125,14 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   (Bluesky, Mastodon, YouTube, RSS, Reddit fully; Facebook/Instagram limited to Ron's own posts —
   comment counts even where Meta hides names, which Ron finds worthwhile). WPF/.NET 10; AI through
   the shared `AiManager`. **Personal use, not a Store program; Bluesky first, then Facebook**
-  (Ron, 2026-10-11). **Plan stage, started 2026-10-11** — `docs/PLAN.md`,
-  `docs/DEVELOPMENT-PLAN.md`. **Start with its `CLAUDE.md`.**
+  (Ron, 2026-10-11). Started 2026-10-11; **phases 0–3 built the same day**:
+  - the tree, the cache and badges;
+  - the window: What's new, the content pane and the dialogs;
+  - Bluesky: app-password sign-in, Ron's notifications, friends' posts from the public API, and
+    choosing people he follows.
+
+  33 tests green, plus a live Bluesky test. ⚠️ Ron's hand-tests 1–5 are next. Facebook (phase 4)
+  starts with his Graph API Explorer check. **Start with its `CLAUDE.md`.**
 
 - **BMPFast** (`reaglin\BMPTrains`, solution `BMPFast.sln`) — Ron's **commercial** stormwater-permitting
   program (WinForms, .NET 4.8): Best Management Practices to meet the Florida Assessment of
@@ -212,6 +218,7 @@ must occur with every version that we release of all the programs that use the A
 | TrafficLab+ (`TrafficLabPlus`) | 1.4.1 | `manual-test\TrafficLabPlus.exe` |
 | Gamify+ (`GamifyPlus`) | 1.3.0 | `manual-test\GamifyPlus.exe` |
 | Author+ (`AuthorPlus`) | 1.2.0 | `manual-test\AuthorPlus.exe` |
+| MySocial+ (`MySocialPlus`, personal) | **1.6.0** (AI Settings only so far) | `manual-test\MySocialPlus.exe` |
 | Retirement+ (`EasyPeasyRetirement`) | none yet — the rule applies once it has an AI feature | `manual-test\EasyPeasyRetirement.exe` |
 
 Update the "pinned" column when a program moves.
