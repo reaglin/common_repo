@@ -23,18 +23,26 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
 - **`SMADA10\`** — SMADA (Stormwater Management and Design Aid), a WPF/.NET 10 rebuild of the
   hydrology package that accompanies *Hydrology: Water Quantity and Quality Control*. Free
   software, intended for the Microsoft Store, supporting Ron's paid products. Phases 0-5 of
-  `docs/DEVELOPMENT-PLAN.md` are complete as of 2026-09-03; phase 6 is Store submission.
+  `docs/DEVELOPMENT-PLAN.md` are complete as of 2026-09-03. On the Microsoft Store
+  (https://apps.microsoft.com/detail/9nntz8389wtk): 1.0.0 live 2026-10-13 (tag `v1.0.0`), **1.1.0 live
+  2026-10-15** (tag `v1.1.0`; Weir calculator, Regression rebuilt, Flow/Statistics drop-downs;
+  privacy now `https://softwareplus.ai/smada/privacy/`).
   **Start with that repo's `CLAUDE.md` and `docs/DEVELOPMENT-PLAN.md`.** Hand-test build lives
   in `SMADA10\manual-test\SMADA.exe` (see its `docs/MANUAL-TESTING.md`).
   Shares an approach with `reaglin\BMPTrains` — property metadata via an attribute.
 - **`AuthorPlus\`** — AI-enhanced book-authoring tool (chapters in a rich-text editor, characters,
-  timeline, plotlines in one tree). WPF/.NET 10, paid Microsoft Store app; repo
+  timeline, plotlines in one tree). WPF/.NET 10, Microsoft Store app — free at 1.0 (Ron, 2026-11-05); repo
   `github.com/reaglin/AuthorPlus`. Scaffolded 2026-09-04 (phase 0 of `docs/DEVELOPMENT-PLAN.md`).
   Book = folder of files under `Documents\AuthorPlus\Books`. **Re-planned 2026-09-12:** tree is
   Book → Sections → Chapters → Items (CIATLE Program Assessment style); Ron's own trilogy
   (*The Book of One*, three parts of DOCX chapters) is the live test case
   (`docs/TRILOGY-TEST-CASE.md`); AI goes through the shared `AiManager` package below, replacing
-  its copied `AuthorPlus.AI`. **Start with its `CLAUDE.md`.**
+  its copied `AuthorPlus.AI`. **1.0.0 prepared for the Store 2026-11-05**: identity `DeanEaglin.Author`, Store ID
+  9MZCBQVSSDVG (https://apps.microsoft.com/detail/9MZCBQVSSDVG); new **File › Export Project / Import Project** (the whole
+  book with its versions as one `.authorplus` file, to work on another computer and back); AI Manager 1.7.0; Check for a new
+  version; the program says Author+; the icon with the title under the page (Ron chose B); **free**; WACK PASS 23/24;
+  Ron's hand-tests passed; **submitted for certification 2026-11-05**. After it is live: tag `v1.0.0` and switch its
+  softwareplus.ai page from "Coming soon" to the Store link. **Start with its `CLAUDE.md`.**
 - **`Statistle\`** — statistics calculation and learning app following Ron's EGN3443 course
   (`github.com/reaglin/egn3443`): data tables on the left, analyses on the right, every
   parameter explained with its source, and a **Code tab that writes the Python and R** for the
@@ -101,7 +109,7 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   turns a person's spoken, phone-recorded story into a short captioned video (60–120 s): their own
   voice and face, photos placed on the words they illustrate, and AI cutaway animations the user makes
   in Google Flow from prompts the program writes. Guided steps (Story ▸ Record ▸ Transcript ▸ Plan ▸
-  Pictures ▸ Assemble ▸ Export), series templates, 16:9 + 9:16 + review copy + .srt; local Whisper with a
+  Pictures ▸ Assemble ▸ Produce ▸ Export), series templates, 16:9 + 9:16 + review copy + .srt; local Whisper with a
   cloud option; ffmpeg renders. WPF/.NET 10, free Store app; AI through the shared `AiManager`; repo
   `github.com/reaglin/VideoStoriesPlus` (private). The pilot, *AR Stories: Deep Hole*
   (`C:\Claude_Shared`, not shipped), is the test case. **Started 2026-10-10; phases 0–2 built the same
@@ -116,7 +124,8 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   permission, reference photos, every version and prompt), sets/locations and looks for all stories (Ron) — plus a
   guide to Google Flow / Veo; ⚠️ Ron's hand-test 4. **Phase 5 built 2026-10-10:** a beat editor (drag a picture onto
   the word it comes in on), clip review (frames, notes, where the action starts — it finds the pilot's gator wink), and a
-  one-beat preview played in the window; ⚠️ Ron's hand-test 5. Deep Hole will be the example on softwareplus.ai (Manny agreed). GPL ffmpeg ships beside it; no music (Ron). (The empty `StoryBuilderPlus\` folder can be deleted.)
+  one-beat preview played in the window; ⚠️ Ron's hand-test 5. **Phase 6 built 2026-10-11:** step 7 Export — each finished file checked and marked current or out of date, which file to post where, the post text (AI optional, never gives the ending away), a YouTube thumbnail, copies to another folder; ⚠️ Ron's hand-test 6. **Phase 6b (Ron, 2026-10-12):** eight steps — 6 Assemble (photos and clips put on the beats' words, moved out of Plan), 7 Produce (rough cut + finished videos), 8 Export; every screen opens with its number, name and a "How to use this page" panel; the AI's suggestions at the bottom of every screen; Characters, Locations and Looks as three screens (Cast & sets is gone); step 5's list has thumbnails and PHOTO/CLIP badges; ⚠️ Ron's hand-test 7. **Phase 6c (2026-10-12):** Record and Transcript in numbered parts, help links to softwareplus.ai (pages still to write), the AI breaks the transcript into lines, each line becomes a beat, every kind of beat drawn as a wireframe; ⚠️ hand-test 8. **Phase 7 (the Store):** the sample story "My First VideoStory" ships in the program (Start ▸ Open the sample story); Ron hand-tested the application 2026-10-13; **Store package 1.0.0 built 2026-10-13** (identity `DeanEaglin.VideoStories`, Store ID 9NZWP2LCCPK7, 155 MB with FFmpeg and the sample; release docs in `docs/release/`, nine screenshots); WACK PASS 23/24 (2026-10-13); **submitted by Ron 2026-10-13** (FFmpeg source offer kept); **1.0.0 live on the Microsoft Store 2026-10-14**
+  (https://apps.microsoft.com/detail/9nzwp2lccpk7; tagged `v1.0.0`); its softwareplus.ai page says "On the Microsoft Store", with Deep Hole and how it was made, and the home page tile fills the plus. Deep Hole will be the example on softwareplus.ai (Manny agreed). GPL ffmpeg ships beside it; no music (Ron). (The empty `StoryBuilderPlus\` folder can be deleted.)
   **Start with its `CLAUDE.md`.**
 
 - **`MySocialPlus\`** — **MySocial+**: Ron's social media his way instead of the algorithm's — a
@@ -142,11 +151,76 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   54 tests green, plus a live Bluesky test. ⚠️ Ron's hand-tests 1–8 are next. Facebook (phase 4)
   starts with his Graph API Explorer check. **Start with its `CLAUDE.md`.**
 
+- **`AccessibilityPlus\`** — **Accessibility+** (name reserved on the Microsoft Store by Ron, 2026-10-29):
+  checks a **website** (URL), a **folder or file**, or an **`.imscc`** course export for accessibility,
+  writes CourseBuilder+'s full report, then **suggests changes**, shows each as a **diff**, and makes the
+  ones the person accepts (a URL's changes go to a downloaded copy). The engine is **copied from
+  CourseBuilder+** and grows beyond it (WCAG 2.2, checks on the rendered page, …); later it becomes a
+  shared package CourseBuilder+ moves to. WPF/.NET 10, free Store app; AI through the shared `AiManager`;
+  repo `github.com/reaglin/AccessibilityPlus` (private). Identity `DeanEaglin.Accessibility`, Store ID
+  9P89JG9TR6TB. Pass/fail line WCAG 2.1 AA, 2.2 reported beside it; no logins in 1.0. **Phases 0–1 built
+  2026-10-29:** engine copied from PreseMaker `9acc2f3`, identical findings on all 13 real D2L exports, 102
+  tests green, a first window that checks a `.imscc`; ⚠️ Ron's hand-tests 1–4. Assessment+ (CIATLE) holds a
+  third, rules-only copy of the engine (`docs/ENGINE-SYNC.md`). **The editor built 2026-10-29** (phase 4, Ron hand-testing
+  the same day): every fix shown as a change to approve, suggested words, colours, captions, buttons, assignments and
+  discussions, list by type of problem, projects, putting the fixes into the course; 138 tests green. **1.0.0 live on the Microsoft Store
+  2026-10-30** (https://apps.microsoft.com/detail/9p89jg9tr6tb; tagged `v1.0.0`; submitted 2026-10-29) (identity `DeanEaglin.Accessibility`, Store ID 9P89JG9TR6TB; release docs in
+  `docs/release/`); **1.0.1** (Help ▸ About and every feature added 2026-10-30: the new main window, right-click Copy as HTML / paste instructions / Mark as completed with an upload icon, …) **live on the Microsoft Store 2026-10-31** (tagged `v1.0.1`; WACK PASS 23/24; its SoftwarePlus.ai page deployed the same day). **1.0.2** (Check for a new version, the form for every problem, Word/PowerPoint/PDF fixes, colour schemes, the AI check) **live on the Microsoft Store 2026-11-05** (tagged `v1.0.2`; WACK PASS 23/24; its SoftwarePlus.ai page deployed the same day; plan 7.15). Privacy policy, program page and
+  help live on softwareplus.ai/accessibility/. **Start with its `CLAUDE.md`.**
+
+- **`PLCPlus\`** — **PLC+** (Ron, 2026-11-04; free on the Microsoft Store, name to reserve in Partner Center): learn PLC programming at home, from electrical
+  and logic basics to advanced ladder logic, with **simulated machines in place of real hardware**; the self-paced half
+  of a PLC course (the lab is the other half), for students, a grant's faculty training cohort, and instructors who
+  receive PDF progress reports. WPF/.NET 10, offline, many learners per computer with PIN-locked portable progress files.
+  **Started 2026-11-04 from Ron's specification** (`docs/SPECIFICATION.pdf`). Its **`Learning.Core` is the shared
+  learning engine** for this and Ron's other learning software: results, submission that works on every platform or
+  straight to the instructor (like the Gamify+ games' signed result line), and many learners on one computer (Ron,
+  2026-11-04). It becomes a `C:\nuget-local` package once a second program uses it. **Stay with what works** (Ron): MSIX on
+  the Store, WPF drawing, .NET's own cryptography. **Phase 0 built 2026-11-04:**
+  - the IEC engine on a simulated clock;
+  - the grader;
+  - the motor start/stop scene and challenge;
+  - a first-look window.
+
+  74 tests pass. **Ron answered the plan's 14 questions on 2026-11-04:**
+  - JSON progress files; reports signed with the computer's key plus an optional class code;
+  - the lab PLC is Allen-Bradley (the engine is compared against it, and Rockwell is the first dialect);
+  - prerequisites are recommended, not enforced; the family's window layout;
+  - no AI in Phase 1; Ron signs the content when it is published;
+  - learners must back up their files; only the name is required on a report.
+
+  ⚠️ Ron: hand-test 0. PLC+ reserved in Partner Center; repo public at https://github.com/reaglin/PLCPlus (2026-11-04). Phase 1 (engine: arrays, breakpoints, traces, reference programs R01–R11, the Allen-Bradley lab guide, which waits for the lab instructor) and **phase 2 (six simulated machines, each with a challenge, a working program and a common mistake) built 2026-11-04**; the window is a preview for the PLC instructors' review (`PLCPlus\docs\INSTRUCTOR-REVIEW.md`; self-contained zip in the gitignored `PLCPlus
+eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My program (edit it)" for every challenge, running live; 145 tests. **Phase 4 (the learning path) built 2026-11-04**: the family's tree-and-tabs window, 12 modules → items, each item with Learn / Example / Exercise / Reference tabs and the learner's status (Ron); drafts of modules 3 and 5, Markdown content with a validator, progress for one learner; 171 tests. The instructors review at **https://softwareplus.ai/plcplus/review/** (generated by `PLCPlus\tools\make-review-site.py`; Ron, 2026-11-04); examples will be similar machines, not the exercises' answers (Ron, D21). **Phase 5 (assessment) built 2026-11-04**: questions of five kinds on the module checks (find the fault on a faulted machine), Replay the failed test, timing and order in tests, mastery per outcome; 202 tests. **Phase 6 (learners and progress files) built 2026-11-05**: the start screen "Who is learning?", PIN-locked `.plcprogress` files in `%ProgramData%\PLCPlus\Learners` with a recovery code, wrong-PIN waits and auto-lock, import that combines two copies, required backups with reminders, the event log; My program and answers per learner; 229 tests. **Phase 7 (the dashboard) built 2026-11-05**: My progress at the top of the path (path map, module checks, review suggested, outcomes, time per module), totals and time on task always visible, text size per learner, Help on the web (softwareplus.ai/plcplus/help/, live) and Check for a new version; MVVM step 1 with CommunityToolkit.Mvvm (Ron); 236 tests. **Phase 8 (reports) built 2026-11-05**: Hand in a report, a signed
+  and tagged PDF/A progress report per module check or of everything (PDFsharp, QRCoder; signed with the computer's key and an optional class
+  code), the signed result line `PLC1|…`, Send to my instructor, the reports made, and File ▸ Check a report (for instructors); help page
+  updated; 248 tests. **Phase 9 (content for Units 1–5) first drafts 2026-11-05**: modules 1–5 written with practice questions and checks,
+  a typed-answer question (binary, hex, BCD), five example machines (each Example is a machine like its exercise's, D21), the outcomes
+  list `docs/OUTCOMES.md`; 277 tests. **The instructors' release planned (D24, 2026-11-05)**: on the Store, hidden (direct link),
+  modules 1–8 and 11, a testing guide at softwareplus.ai/plcplus/testing/. **Phase 10 first drafts 2026-11-05**: modules 6, 7, 8 and 11
+  (50 items, 40 machines; TONR, thumbwheel, numeric display, cylinder, device faults, find-and-fix exercises), **Pop out** for Examples
+  and Exercises (Ron); 374 tests. **Phase 11 (the release gate) built 2026-11-05**: a full UX sweep fixed, "preview" gone, version 1.0.0,
+  Help ▸ Testing guide and feedback; ⚠️ Ron: the round manual test (`docs/MANUAL-TESTING.md`, top) on `manual-test\PLCPlus.exe`. **Phase 12 (the Store) built 2026-11-05**: the icon (a ladder rung with the amber "+" as its coil), MSIX
+  packaging from Author+ (`packaging/`, 68.8 MB), `docs/release/STORE-SUBMISSION.md` and `LAB-INSTALL.md`, screenshots, and on softwareplus.ai
+  the privacy policy and the instructors' testing guide; ⚠️ Ron: the Package/Identity/Name and Store ID from Partner Center, WACK, then submit
+  (hidden, direct link). ⚠️ Ron: hand-tests 4–10, the outcomes, the instructors' review of modules 1–5; send reviewers the
+  review address ending `?user=yes`. Question 15 waits for the faculty's use cases (Ron).
+  **Start with its `CLAUDE.md`.**
 - **BMPFast** (`reaglin\BMPTrains`, solution `BMPFast.sln`) — Ron's **commercial** stormwater-permitting
   program (WinForms, .NET 4.8): Best Management Practices to meet the Florida Assessment of
   Stormwater Treatment, from the BMPTrains (FDOT) team. Sold at **https://bmpfast.com** ($500 single-user
   year license with course and certification), not on the Microsoft Store. Its page on SoftwarePlus.ai
   is `site/bmpfast/` (added 2026-10-01).
+- **`BMPFast_2\`** — **BMPFast Version 2**: WPF/.NET 10 rebuild of BMPFast with SMADA10's interface
+  (tree: General Site Information → Catchments → Treatments, Catchment Routings, Calculators; tabs Entry,
+  Plots, Report, Help). Any number of treatments of one type per catchment; several routings compared
+  side by side. Engine ported as a copy of v1's (parity tests on v1's projects; later v1 fixes logged in
+  `docs/V1-SYNC.md`); opens `.bmpt`, saves `.bmpf`; same bmpfast.com license keys as v1, sold at bmpfast.com and also listed free on the Microsoft Store (users buy licenses, not the software). Users choose the calculation method wherever there is more than one; v1's unfinished features are finished here (phase 11). Repo
+  `github.com/reaglin/BMPFast_V2` (private). **Planned 2026-10-17** — `docs/DEVELOPMENT-PLAN.md`,
+  phases 0–12. **Release candidate 2.0.2** (tagged `v2.0.2`) sent to the testers 2026-10-21; the reviewers' approval turns a
+  candidate into the commercial release, **target mid-November 2026**; significant changes make the next candidate (2.0.3, …).
+  **Named BMPFast Plus on the Microsoft Store** (identity `DeanEaglin.BMPFastPlus`, Store ID 9N19ZF13ML3X): **2.0.3 submitted
+  for certification 2026-10-29** (WACK PASS 23/24; packaging ported from TrafficLab+; privacy `softwareplus.ai/bmpfast/privacy/`;
+  release docs in `docs/release/`). **Start with its `CLAUDE.md`.**
 
 ## The website: SoftwarePlus.ai
 
@@ -158,6 +232,22 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   publishes. **Live since 2026-09-30** (setup guide: `docs/SERVER-SETUP.md`). Has an **Other
   projects** section (Android apps, websites) and BMPFast since 2026-10-01. When a program gets a new version, name, icon or screenshots,
   update its page there too. **Start with its `CLAUDE.md`.**
+- **SoftwarePlus.ai is the central home for help and information for every program on its home page**
+  (Ron, 2026-10-21: *"I am centralizing help for all the applications on this site."*). Many sessions, for
+  many programs, publish to it — so deploys are controlled in one place:
+  - **Before every deploy, check:** `.\deploy.ps1 -Status` (in `SoftwarePlus\`) shows the deploy running now and
+    the requests waiting. Say so in the session if another one is running.
+  - **A program's changes publish only its own folder:** `.\deploy.ps1 -Only <folder> -Reason "…"` (Ron, 2026-10-31: *"The
+    deploy for each of the software products should not interfere with the other software subdirectories"*). Every deploy
+    sends only the files that changed (checksums against the server), so it takes seconds; `-Check` lists what would go.
+  - **Publish only with `SoftwarePlus\deploy.ps1`** (add `-Reason "<program>: what changed"`). It is the controller
+    (Ron: *"An agent should control all the deploys and it should manage for all applications that use the site"*):
+    every call joins one queue, one deploy runs at a time, the requests waiting are covered together by the next
+    run, and each run has its own server folder and a server lock, so no deploy can wipe or overlap another.
+    Run it in the background and wait for its result; a queued call can take a while.
+  - **Never** copy to the server by hand (scp, rsync, ssh to `/var/www/softwareplus`), never stop, kill or restart
+    another session's deploy, and never run the old `/tmp/softwareplus-deploy` steps. If a deploy fails, read its log
+    (the path is in the error; all are in `%LOCALAPPDATA%\SoftwarePlus\deploy\runs\`) and tell Ron before trying again.
 - **Privacy policies live on SoftwarePlus.ai** (decided 2026-09-30; **all ten copied 2026-10-01**,
   word for word, Windows programs and Android apps alike): `softwareplus.ai/<program>/privacy/` and
   `softwareplus.ai/projects/<app>/privacy/`. **Edit them there.** With each program's next release
@@ -186,7 +276,8 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
 
 ## Shared libraries
 
-- **`AiManager\`** — **the one AI layer for every AI-enabled app** (decided 2026-09-12): a
+- **`AiManager\`** — **the one AI layer for every AI-enabled app** (decided 2026-09-12; **1.7.0, 2026-10-16, makes pictures** —
+  OpenAI, Gemini or xAI, chosen in AI Settings ▸ Provider for pictures): a
   `Eaglin.AiManager` class library (net10.0, providers Claude/Gemini/OpenAI/Mistral/xAI,
   DPAPI key store in `Documents\AiManager\`, activity log, usage ledger, prompt templates,
   model catalog), WPF and WinForms settings/dashboard packages, and a standalone AI Manager
@@ -220,13 +311,14 @@ must occur with every version that we release of all the programs that use the A
 
 | Program (repo) | AI Manager pinned | Hand-test exe |
 |---|---|---|
-| CourseBuilder+ (`PreseMaker`) | **1.6.0** (latest, 2026-10-11) | `manual-test\PreseMaker.exe` |
-| VideoStories+ (`VideoStoriesPlus`) | 1.5.0 | `manual-test\VideoStoriesPlus.exe` |
-| Assessment+ (`CIATLE`) | 1.4.1 | `manual-test\CIATLE.FCE.exe` |
-| TrafficLab+ (`TrafficLabPlus`) | 1.4.1 | `manual-test\TrafficLabPlus.exe` |
-| Gamify+ (`GamifyPlus`) | 1.3.0 | `manual-test\GamifyPlus.exe` |
-| Author+ (`AuthorPlus`) | 1.2.0 | `manual-test\AuthorPlus.exe` |
-| MySocial+ (`MySocialPlus`, personal) | **1.6.0** (AI Settings only so far) | `manual-test\MySocialPlus.exe` |
+| CourseBuilder+ (`PreseMaker`) | **1.7.0** (latest, 2026-10-16: pictures) | `manual-test\PreseMaker.exe` |
+| VideoStories+ (`VideoStoriesPlus`) | **1.7.0** (2026-10-31) | `manual-test\VideoStoriesPlus.exe` |
+| Assessment+ (`CIATLE`) | **1.7.0** (2026-10-31) | `manual-test\CIATLE.FCE.exe` |
+| TrafficLab+ (`TrafficLabPlus`) | **1.7.0** (2026-10-31, for 1.1) | `manual-test\TrafficLabPlus.exe` |
+| Gamify+ (`GamifyPlus`) | **1.7.0** (2026-10-31, for 1.2.0) | `manual-test\GamifyPlus.exe` |
+| Author+ (`AuthorPlus`) | **1.7.0** (2026-11-05, for 1.0.0) | `manual-test\AuthorPlus.exe` |
+| Accessibility+ (`AccessibilityPlus`) | **1.7.0** (2026-10-29) | `manual-test\AccessibilityPlus.exe` |
+| MySocial+ (`MySocialPlus`, personal) | 1.6.0 (AI Settings only so far) | `manual-test\MySocialPlus.exe` |
 | Retirement+ (`EasyPeasyRetirement`) | none yet — the rule applies once it has an AI feature | `manual-test\EasyPeasyRetirement.exe` |
 
 Update the "pinned" column when a program moves.
@@ -340,7 +432,8 @@ time each program is updated, as a task in its `docs/DEVELOPMENT-PLAN.md`, and t
 | AuthorPlus, CIATLE (CIATLE-FCE), EasyPeasyRetirement, LMS-2-Website, PreseMaker, SeaGit (SEAGit), SMADA10, Statistle | built 2026-09-26 (Ron asked for all the Store programs at once) — committed and pushed; ⚠️ each waits for Ron to look, and ships with that program's next Store update |
 | AiManager (its exe) | on next update |
 | TrafficLabPlus | ✅ shipped in 1.0 (live 2026-10-10); Ron looked 2026-10-10 |
-| VideoStoriesPlus | in phase 2 (task 2.7), ships in 1.0 |
+| AccessibilityPlus | built 2026-10-29; ships in 1.0.1 (the 1.0.0 package has no About); ⚠️ waits for Ron to look |
+| VideoStoriesPlus | ✅ shipped in 1.0 (live 2026-10-14) |
 | EasyPeasyGPX, Any6_FitnessTracker, NaViViewer, PunchMonkey, AppOpenerAndTimer | on next update |
 
 ## Every program: Help ▸ About links to its SoftwarePlus.ai page (decided 2026-09-30)
@@ -359,12 +452,81 @@ updated in the same release (above). Tick it off here.
 | Assessment+ (`CIATLE`) | https://softwareplus.ai/assessment/ | ✅ in 2.0.0.0 (live 2026-10-01): About links to softwareplus.ai, the Assessment+ page and its privacy policy |
 | Author+ (`AuthorPlus`) | https://softwareplus.ai/author/ | on next update (before 1.0 ships, if possible) |
 | Statistle | https://softwareplus.ai/statistle/ | on next update |
-| SMADA (`SMADA10`) | https://softwareplus.ai/smada/ | on next update |
+| SMADA (`SMADA10`) | https://softwareplus.ai/smada/ | shipped in 1.1.0 (live 2026-10-15): About links to the SMADA page and its privacy policy; ⚠️ waits for Ron to look |
 | SEAGit (`SeaGit`) | https://softwareplus.ai/seagit/ | on next update |
 | LMS-2-Website | https://softwareplus.ai/lms-2-website/ | before 1.0 ships |
 | Retirement+ (`EasyPeasyRetirement`) | https://softwareplus.ai/retirement/ | built 2026-10-10 (About links to softwareplus.ai/retirement); ships in 1.0; ⚠️ waits for Ron to look |
 | TrafficLab+ (`TrafficLabPlus`) | https://softwareplus.ai/trafficlab/ | shipped in 1.0 (live 2026-10-10): About links to the TrafficLab+ page; ✅ Ron looked 2026-10-10 |
-| VideoStories+ (`VideoStoriesPlus`) | https://softwareplus.ai/videostories/ | in phase 2 (task 2.7), ships in 1.0 |
+| VideoStories+ (`VideoStoriesPlus`) | https://softwareplus.ai/videostories/ | shipped in 1.0 (live 2026-10-14): About links to the VideoStories+ page |
+| Accessibility+ (`AccessibilityPlus`) | https://softwareplus.ai/accessibility/ | built 2026-10-29 (About links to the page and its privacy policy); ships in 1.0.1 |
+
+## Every program: Help ▸ About links to its Store page, its page and all programs (decided 2026-10-30)
+
+Ron: *"The Help->About on all the apps should have a link to the location of the app on the Windows App Store. They
+should also have a link to their subdirectory on SoftwarePlus.ai and a link to all programs."* So each program's
+**Help ▸ About** has three links, beside the "Created by Dr. Ron Eaglin" card (and the privacy link where it has one):
+
+- "More about {program}, with help and examples: softwareplus.ai/{folder}" (the rule above)
+- "{program} on the Microsoft Store (updates, ratings and reviews): apps.microsoft.com/detail/{Store ID}"
+- "All of Dr. Ron Eaglin's programs: softwareplus.ai" → `https://softwareplus.ai/#programs`
+
+**Accessibility+ is the model** (`AccessibilityPlus\src\AccessibilityPlus.App\AboutWindow.xaml`). **Ron asked for every
+program at once (2026-10-30: "Update all the other apps' About now")** — all built, tested and pushed the same day, each with
+a ⚠️ plan item; each ships with that program's next Store release. A program not yet on the Store adds the Store link once
+Partner Center gives its Store ID. A **new** program has all three from its first version.
+
+| Program | Store page | About links (built 2026-10-30, commit; ⚠️ Ron to look, ships with the next release) |
+|---|---|---|
+| Accessibility+ (`AccessibilityPlus`) | https://apps.microsoft.com/detail/9P89JG9TR6TB | `173e8b4`, shipped in 1.0.1 (live 2026-10-31) |
+| Gamify+ (`GamifyPlus`) | https://apps.microsoft.com/detail/9NT6TCCNDC1V | `cbcddb9` (plan 9.25) |
+| CourseBuilder+ (`PreseMaker`) | https://apps.microsoft.com/detail/9MT854NV3FGF | `5b0dc0f` (plan 20.16) |
+| Assessment+ (`CIATLE`) | https://apps.microsoft.com/detail/9PFNSN40RBZ4 | `73de8bd` (plan 45.7) |
+| Statistle | https://apps.microsoft.com/detail/9MV608S7M9X6 | `dfa8a63` (plan 5.6) |
+| SEAGit (`SeaGit\SEAGit`) | https://apps.microsoft.com/detail/9P7Z72K774JN | `ef748b1` (no plan file in that repo) |
+| SMADA (`SMADA10`) | https://apps.microsoft.com/detail/9NNTZ8389WTK | `c0f5681` (plan 7.9); the About's Close button (worked only with Esc) fixed in `0066dad` (plan 7.10) |
+| TrafficLab+ (`TrafficLabPlus`) | https://apps.microsoft.com/detail/9P5NGQF4HRPD | `01a1065` (plan 9.2) |
+| VideoStories+ (`VideoStoriesPlus`) | https://apps.microsoft.com/detail/9NZWP2LCCPK7 | `48180b1` (plan 7.8) |
+| BMPFast Plus (`BMPFast_2`) | https://apps.microsoft.com/detail/9N19ZF13ML3X | `a3b45b6` (plan 10.44); its missing privacy link added too |
+| Author+ (`AuthorPlus`) | https://apps.microsoft.com/detail/9MZCBQVSSDVG | `b07b674` page + all programs (plan 4.10); Store link added 2026-11-05 (4.11), ships in 1.0.0 |
+| LMS-2-Website | not on the Store yet | `12685de` page + all programs (plan 6.13); Store link when there is an ID (5.6) |
+| Retirement+ (`EasyPeasyRetirement`) | not on the Store yet | `92350c9` all programs added (plan 4.6); Store link when there is an ID (5.6). Its build failed the NuGet audit (NU1902/NU1903, `System.Security.Cryptography.Pkcs` 8.0.1 via PDFsharp): fixed in `2aac223` with a direct Pkcs 10.0.13 reference (plan 4.7) |
+
+## Every program: Help ▸ Check for a new version (decided 2026-10-30)
+
+Ron: *"Is it possible on the Help menu to add a 'check for new version?'"* … *"Add this to all the Windows Store Apps."*
+Each Store program's **Help** menu has **Check for a new version…**: it asks the Microsoft Store (`Windows.Services.Store`,
+so the App project targets `net10.0-windows10.0.19041.0`) whether a newer version is out — "You have the latest version
+(x.y.z)", or it offers to download and install it (the Store shows its progress). A copy not installed from the Store (a
+hand-test exe) says it cannot check and offers the Store page. **Accessibility+ is the model**
+(`AccessibilityPlus\src\AccessibilityPlus.App\StoreUpdates.cs`). Built for every Store program at once; each ships with that
+program's next Store release, and its Store path can only be tried in the Store-installed copy after that (⚠️ in each plan).
+A **new** Store program has it from its first version (Author+, LMS-2-Website and Retirement+ when they reach the Store).
+
+| Program | Built (commit, plan item) |
+|---|---|
+| Accessibility+ (`AccessibilityPlus`) | `60134f0` (plan 7.9), shipped in 1.0.2 (live 2026-11-05); ⚠️ Ron to try it in the Store copy |
+| Gamify+ (`GamifyPlus`) | `4da1205` (plan 9.26); a button in its About section (it has no Help menu) |
+| CourseBuilder+ (`PreseMaker`) | `922c259` (plan 20.17); a button in its About window (no menu bar); in the 2.0.2 notes |
+| Assessment+ (`CIATLE`) | `8eacb68` (plan 45.8); in both Help menus (main window and course editor). One test fails on the new EGN3214 FA26 export in Downloads (27 items, the test expects more than 40) — not this change |
+| Statistle | `29fb5ee` (plan 5.7; 5.8 Pkcs audit fix). ⚠️ Its privacy policy says it "makes no network connections … checks for updates": Ron to decide the wording before the release that ships it |
+| SEAGit (`SeaGit\SEAGit`) | `1d33aee` (no plan file, no tests). ⚠️ The next Store build must be 1.0.6 (the 1.0.5.0 .msixupload in `AppPackages` was rebuilt with this change); the untracked Inno Setup script still points at `bin\Release\net8.0-windows`; its privacy page and About say it makes no connection |
+| SMADA (`SMADA10`) | `3ea38d7` (plan 7.11); its Store listing says "no network use" — soften at the next release (the check goes online only when asked) |
+| TrafficLab+ (`TrafficLabPlus`) | `2e251e9` (plan 9.3) |
+| VideoStories+ (`VideoStoriesPlus`) | `8107226` (plan 7.9) |
+| BMPFast Plus (`BMPFast_2`) | `9800e38` (plan 10.45); a copy from a setup file is pointed to the Store. `tools/review_outstanding.py` not run yet (it writes SoftwarePlus and the BMPTrains spreadsheet, then needs a deploy) |
+| Author+ (`AuthorPlus`) | 2026-11-05 (plan 4.13), ships in 1.0.0 |
+
+## Every Store program: the usability checklist (decided 2026-10-31)
+
+Ron: *"The most important items for this round is to ensure that every application has a high level of usability …
+localized help, tooltips, descriptive labels"* and *"we are looking for some consistency in the applications."*
+**`USABILITY-CHECKLIST.md`** (in this folder) is the one list every program meets the same way: each screen says what it
+is for with local help, every control has a label and a tooltip (disabled ones say why), inputs say what to type, feedback
+and errors in plain words, no surprise loss of work, the same Help menu, About and Check-for-a-new-version wording. Its end
+holds the **manual-test template**: each program's `docs/MANUAL-TESTING.md` has a "Round 2026-11 — usability" part in that
+shape, and a current hand-test exe in `manual-test\`. UX reviews check against the list. The 2026-10-31 round's reviews are
+in each repo's `docs/ux-reviews/2026-10-31-pre-release.md`; the fixes are ⚠️ plan rows tagged "UX review 2026-10-31".
+`https://softwareplus.ai/status.html` (not linked) shows every program's version, release status, changes and site state.
 
 ## Every project: the development cycle (decided 2026-09-17)
 
