@@ -59,7 +59,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | | 1.2.0 | 2026-11-24 | | In certification (Part II, the Python and Document labs) |
 | **DataStructures+** (`DataStructuresPlus`) | 1.0.0 | 2026-11-19 | | In certification (direct link only) |
 | **HumanAnatomy+** (`HumanAnatomyPlus`) | 1.0.0 | 2026-11-25 | | In certification (Start here and Part I, Modules 1–18; the new window W.8–W.10; public, discoverable, free, 3+) |
-| **MusicTheory+** (`MusicTheoryPlus`), 9P7CFSCB51T4 | 1.0.0 | | | Prepared, not submitted (2026-11-26: Start here and Part I, Modules 1–11; icon A; `.msixupload` 69.9 MB; softwareplus.ai/musictheory live; Ron: round 6, WACK, submit) |
+| **MusicTheory+** (`MusicTheoryPlus`), 9P7CFSCB51T4 | 1.0.0 | 2026-11-26 | | In certification (Start here and Part I, Modules 1–11; icon A; public, discoverable, free, 3+; round 6 and WACK passed) |
 | **PLC+** (`PLCPlus`) | 1.0.0 | — | by 2026-11-17 (hidden; public since 2026-11-18) | Superseded |
 | | 1.0.1 | | | ❌ never submitted; superseded by 1.1.0 |
 | | 1.1.0 | 2026-11-23 | 2026-11-24 | Live — no changes (the PlusBooks' window, Send feedback, 1.0.1's features; WACK PASS 23/24) |
