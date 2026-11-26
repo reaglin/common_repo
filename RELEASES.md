@@ -60,7 +60,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | **DataStructures+** (`DataStructuresPlus`) | 1.0.0 | 2026-11-19 | | In certification (direct link only) |
 | **HumanAnatomy+** (`HumanAnatomyPlus`) | 1.0.0 | 2026-11-25 | | In certification (Start here and Part I, Modules 1–18; the new window W.8–W.10; public, discoverable, free, 3+) |
 | **MusicTheory+** (`MusicTheoryPlus`), 9P7CFSCB51T4 | 1.0.0 | 2026-11-26 | | In certification (Start here and Part I, Modules 1–11; icon A; public, discoverable, free, 3+; round 6 and WACK passed) |
-| **Accounting+** (`AccountingPlus`), 9NX2R1K3GDM2 | 1.0.0 | | | Prepared, **held** (2026-11-26: Start here and Part I, Modules 1–15, two practice sets; icon A, Ron's choice; softwareplus.ai/accounting live). Ron, 2026-11-26: not submitted until all of Part II · Managerial Accounting is written; then one release with Part II as a $14.99 paid part, as CollegeAlgebra+ |
+| **Accounting+** (`AccountingPlus`), 9NX2R1K3GDM2 | 1.0.0 | | | Prepared, **waiting for the add-on's Store ID** (2026-11-26: the whole book — Start here and Part I · Financial Accounting, Modules 1–15, free; Part II · Managerial Accounting, Modules 16–30 with the third practice set and the case, a $14.99 durable add-on; public and discoverable; icon A; softwareplus.ai/accounting with Purchases in its privacy policy). Ron: round 11, the add-on in Partner Center, then the `.msixupload`, WACK, submit |
 | **PLC+** (`PLCPlus`) | 1.0.0 | — | by 2026-11-17 (hidden; public since 2026-11-18) | Superseded |
 | | 1.0.1 | | | ❌ never submitted; superseded by 1.1.0 |
 | | 1.1.0 | 2026-11-23 | 2026-11-24 | Live — no changes (the PlusBooks' window, Send feedback, 1.0.1's features; WACK PASS 23/24) |
