@@ -59,7 +59,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | | 1.2.0 | 2026-11-24 | | In certification (Part II, the Python and Document labs) |
 | **DataStructures+** (`DataStructuresPlus`) | 1.0.0 | 2026-11-19 | | In certification (direct link only) |
 | **HumanAnatomy+** (`HumanAnatomyPlus`) | 1.0.0 | 2026-11-25 | | In certification (Start here and Part I, Modules 1–18; the new window W.8–W.10; public, discoverable, free, 3+) |
-| **MusicTheory+** (`MusicTheoryPlus`), 9P7CFSCB51T4 | 1.0.0 | 2026-11-26 | | In certification (Start here and Part I, Modules 1–11; icon A; public, discoverable, free, 3+; round 6 and WACK passed) |
+| **MusicTheory+** (`MusicTheoryPlus`), 9P7CFSCB51T4 | 1.0.0 | 2026-11-26 | 2026-11-26 | Live — changed since (tagged `v1.0.0`; Start here and Part I, Modules 1–11, free; since: Part II · Harmony in Motion written as a $14.99 add-on, the next version) |
 | **Accounting+** (`AccountingPlus`), 9NX2R1K3GDM2 | 1.0.0 | | | Prepared, **waiting for the add-on's Store ID** (2026-11-26: the whole book — Start here and Part I · Financial Accounting, Modules 1–15, free; Part II · Managerial Accounting, Modules 16–30 with the third practice set and the case, a $14.99 durable add-on; public and discoverable; icon A; softwareplus.ai/accounting with Purchases in its privacy policy). Ron: round 11, the add-on in Partner Center, then the `.msixupload`, WACK, submit |
 | **PLC+** (`PLCPlus`) | 1.0.0 | — | by 2026-11-17 (hidden; public since 2026-11-18) | Superseded |
 | | 1.0.1 | | | ❌ never submitted; superseded by 1.1.0 |
@@ -70,7 +70,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | **LMS-2-Website** | 1.0.0 | | | In development (phase 5 is the Store) |
 | **Retirement+** (`EasyPeasyRetirement`) | 1.0.0 | | | In development |
 | **WebDevelopment+** (`WebDevelopmentPlus`), 9NSV6R442B0M | 1.0.0 |  2026-11-23 | | In certification (public, discoverable, free; the whole book) |
-| **GeneralChemistry+** (`GeneralChemistryPlus`), 9NL69VCNG1G1 | 1.0.0 | 2026-11-25 | | In certification (Start here and **all of Part I**, Modules 1–12; Part II In development; free; **public**) |
+| **GeneralChemistry+** (`GeneralChemistryPlus`), 9NL69VCNG1G1 | 1.0.0 | 2026-11-25 | 2026-11-26 | Live — changed since (tagged `v1.0.0`; Start here and all of Part I, Modules 1–12, free, public; since: Part II's heading says $14.99 from the Store later) |
 | **CollegeAlgebra+** (`CollegeAlgebraPlus`), 9N9PJMBVZ42L | 1.0.0 | 2026-11-25 | | In certification (both Parts, Modules 1–27, the placement check; marked "still in testing" in the program and the listing; free; public) |
 
 ## Google Play
