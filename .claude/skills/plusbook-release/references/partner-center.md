@@ -1,0 +1,73 @@
+# Partner Center, field by field (as it was on 2026-11-27)
+
+Partner Center changes; when a field below has moved or a new one appears, update this file.
+
+Start: `https://partner.microsoft.com/en-us/dashboard/apps-and-games/overview`. A product's page:
+`…/dashboard/products/<Store ID>/overview`. Pages load slowly: wait 5–8 s after a navigation, then use `find` or
+`get_page_text`; radios and file inputs are hidden, so act on them by `find` refs. Save buttons are often off-screen:
+`scroll_to` the ref first.
+
+## Add-on
+
+1. Product ▸ **Add-ons** (`…/products/<app ID>/addons`) ▸ **Create a new add-on** ▸ **Durable** ▸ Product ID
+   `partN-<short-title>` (the Windows Phone 8.1 warning about hyphens does not matter) ▸ **Create add-on**. The page now shows
+   **Store ID: 9…** — record it.
+2. **Start your submission** ▸ five parts:
+   - **Properties:** lifetime **Forever** (preset); content type **Electronic software download** (a native select: set it with
+     `form_input`); privacy **Yes** + `https://softwareplus.ai/<folder>/privacy/`; Website `https://softwareplus.ai/<folder>/`;
+     Support contact `https://softwareplus.ai/<folder>/help/` (no phone or address — never Ron's email); **Save**.
+   - **Pricing and availability:** markets, visibility ("Can be displayed in the parent product's listing") as they come; Market
+     groups ▸ Default ▸ Base price: Currency — click the box, then `find` the option **USD - United States** and click it (typing
+     fails: spaces are dropped); Retail price **14.99** the same way; **Save draft**.
+   - **Age ratings:** a live parent's rating is copied — **Continue**. A parent never published: choose "This add-on does not
+     require more restrictive ratings than its parent product" ▸ **Save**.
+   - **Store listings:** **Add/remove languages ▸ Manage additional languages** ▸ search **English** (a search with brackets
+     finds nothing) ▸ `find` the label **English (United States)** and click it ▸ **Update** ▸ **Save** ▸ open **English (United
+     States)**: product name (e.g. `Part II · Harmony in Motion`), description (≤ 200 characters), the 300 × 300 icon through the
+     hidden file input (`file_upload`) ▸ **Save**.
+   - **Submission options:** Publish as soon as possible (default).
+3. Submit is refused, with the reason shown, while: the tax and payout profile is not accepted ("You need to update your tax and
+   payout information before you can charge money"), or the parent app is not published ("You can't submit this add-on until
+   its parent app has been published").
+
+## App — new product (first submission)
+
+Overview ▸ the submission's sections (the overview lists each with Not started/Complete):
+- **Pricing and availability:** All markets, Public, "available and discoverable" (defaults) unless the book's §9 says
+  otherwise; Base price USD - United States / **0**; **Save draft**.
+- **Properties:** category **Education** (`form_input`), subcategory **Instructional tools** (value `InstructionalTools`); privacy
+  select "Yes, my product uses personal information" + **Provide privacy policy URL** + the URL; website and support as above;
+  declarations: keep the defaults, tick **generative AI** (books with the optional Ask the AI); purchases outside the Microsoft
+  commerce system unticked; Recommended memory **4 GB** (the second Memory select); **Save**.
+- **Age ratings:** "All Other App Types"; Downloaded content No; User interaction No; Online content **Yes** (the optional AI) →
+  Violence, Sexuality, Language, Controlled substances No; Age-restricted products No; Location No; **Digital goods Yes** (a
+  paid Part) → the *random items / loot boxes* question that appears: **No**; Cash rewards No; Browser No; **Educational Yes**;
+  Ratings board/physical media No ▸ **Preview ratings** (expect 3+ / Everyone, "In-App Purchases") ▸ the IARC terms box and
+  **Save** are **Ron's**. A new question appearing moves the others: re-check all answers on a screenshot after each.
+- **Packages:** Ron uploads; it must read *Validated*.
+- **Store listings:** English (United States) comes from the package. Product name is a select (already right). Description
+  (typing with `\n` keeps paragraphs), What's new (Microsoft: leave blank on a first submission), **features**: first box, then
+  for each next one press `Tab Tab Return shift+Tab shift+Tab` (moves to Add more, adds a box, returns to it) and type;
+  screenshots and captions as in SKILL.md §3; logos: 9:16 poster `PosterArt-720x1080.png`, 1:1 box art `BoxArt-1080x1080.png`,
+  1:1 app tile icon 300 × 300 `StoreLogo-300x300.png` (each through its hidden file input); super hero art left empty; short
+  description; keywords: click the box, Escape (closes the AI suggestions), type each and Return; copyright; Developed by
+  `Ron Eaglin` ▸ **Save**.
+- **Supplemental info ▸ Additional Testing Information:** §10 ▸ Save description.
+- **Submit for certification** (Ron's word). A free app is not held by the tax/payout review.
+
+## App — update (an existing product)
+
+Overview ▸ **Start update** (wait ~10 s; a "Submission N" draft copies the live one). Usually only:
+- **Age ratings ▸ Edit** if the release adds a purchase (digital goods Yes, loot boxes No) ▸ Preview ▸ Ron's box.
+- **Packages:** Ron uploads the new `.msixupload` in place of the old.
+- **Store listings:** What's new, description, short description, features, screenshots (replace) and captions; check the
+  search terms (one 1.0.0 shipped with none).
+- **Additional Testing Information** if the release changes what testers should try (it is per product, not per submission).
+
+## Things that went wrong once
+
+- A file upload of ten screenshots in one call kept one.
+- Caption dialogs opened in quick succession: some never opened, the typed text went nowhere and an OK click landed in
+  another field. One dialog per step, `find` its textbox and OK refs, wait 2 s after OK.
+- Coordinates go stale after each added feature or uploaded image; prefer refs from `find`.
+- Closing your last tab removes the tab group; call `tabs_context_mcp` with `createIfEmpty` again.

@@ -10,4 +10,6 @@
 !.claude/
 .claude/*
 !.claude/PLAYSTORE.md
+!.claude/skills/
+!.claude/skills/**
 # never: brevo-info.txt (credentials), .claude/settings.local.json (machine-local), app repos
