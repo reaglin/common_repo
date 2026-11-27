@@ -393,6 +393,13 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   (21 modules; pilot Module 11, four-part writing; 12 questions). **Ron, 2026-11-25:** name reserved (identity
   `DeanEaglin.MusicTheory`, Store ID 9P7CFSCB51T4, https://apps.microsoft.com/detail/9P7CFSCB51T4); a reviewer he is recruiting; every question
   "yes to this plan"; start the notation and audio trial; private repo `github.com/reaglin/MusicTheoryPlus`. **The shell and the notation and audio trial built 2026-11-25**: HumanAnatomy+'s window with a music workspace (the grand staff on Bravura, Play with the lit chord, Voices, Volume, Narrator reading the notes), Start here 0.1–0.3, Modules 1–21 In development; `Music.Core` with the part-writing checker naming each mistake; the book's own synthesized piano through NAudio (no SoundFont yet); UX review (6 major, 11 minor) fixed; 104 tests. ⚠️ Ron: hand-test round 1 (`manual-test\MusicTheoryPlus.exe`), question 13 answered: the simple piano for now (Ron, 2026-11-25). **All of Part I written 2026-11-25/26** (Modules 1–11, rounds 2–6 passed); **1.0.0 submitted for certification 2026-11-26** (icon A; public, discoverable, free, 3+); **1.0.0 live on the Microsoft Store 2026-11-26** (tagged `v1.0.0`; its softwareplus.ai page and home tile link to the Store). **Start with its `CLAUDE.md`.**
+- **`CollegeCalculusPlus\`** — **CollegeCalculus+** (Ron, 2026-11-27: "we can start on that product"; name to reserve): the
+  next **PlusBook** on the engineering prerequisites road, built on CollegeAlgebra+'s math engine. **Part I · Limits and Derivatives**
+  (MAC2311, free), **Part II · Integration and Series** (MAC2312), **Part III · Calculus in Several Variables** (MAC2313) and
+  **Part IV · Differential Equations** (MAP2302, added 2026-11-27), each later Part a $14.99 add-on; about 40 modules; pilot Module 5
+  (the chain rule). Phase 0 read; the work starts on the plan's recommended answers; private repo
+  `github.com/reaglin/CollegeCalculusPlus`. A Part added later reaches learners as an ordinary update (`LearningCore\docs\PAID-PARTS.md`
+  §8). **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
