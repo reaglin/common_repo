@@ -73,6 +73,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | **Retirement+** (`EasyPeasyRetirement`) | 1.0.0 | | | In development |
 | **WebDevelopment+** (`WebDevelopmentPlus`), 9NSV6R442B0M | 1.0.0 |  2026-11-23 | | In certification (public, discoverable, free; the whole book) |
 | **GeneralChemistry+** (`GeneralChemistryPlus`), 9NL69VCNG1G1 | 1.0.0 | 2026-11-25 | 2026-11-26 | Live — changed since (tagged `v1.0.0`; Start here and all of Part I, Modules 1–12, free, public; since: Part II's heading says $14.99 from the Store later) |
+| **GeneralChemistry+** (`GeneralChemistryPlus`), 9NL69VCNG1G1 | 1.1.0 | | | Prepared, waiting for the add-on's Store ID (2026-11-27: Part II · Energy, Equilibrium and Change, Modules 13–25 with three optional, a $14.99 durable add-on; the whole book in American spelling; ten screenshots with three from Part II; softwareplus.ai/chemistry, its help, privacy Purchases section and testers' guide deployed; Ron: the add-on in Partner Center, then the package, WACK, round 7, submit) |
 | **CollegeAlgebra+** (`CollegeAlgebraPlus`), 9N9PJMBVZ42L | 1.0.0 | 2026-11-25 | | In certification (both Parts, Modules 1–27, the placement check; marked "still in testing" in the program and the listing; free; public) |
 
 ## Google Play
