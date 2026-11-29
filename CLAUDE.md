@@ -400,8 +400,8 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   (the chain rule). Phase 0 read; the work starts on the plan's recommended answers; private repo
   `github.com/reaglin/CollegeCalculusPlus`. A Part added later reaches learners as an ordinary update (`LearningCore\docs\PAID-PARTS.md`
   §8). **Parts I–III written by 2026-11-28** (Modules 1–30, each batch with calculus and UX reviews fixed; 3D views for Part III);
-  **Part IV in progress** (Modules 31–34 written and reviewed, 35–38 being written, 2026-11-29); Part II stays "in development" in
-  1.0 until 1.1 ships its add-on (Ron, 2026-11-28). ⚠️ Ron: hand-test rounds 4–11. **Start with its `CLAUDE.md`.**
+  **Part IV written 2026-11-29** (Modules 31–40, reviews fixed), so **all 40 modules are written**; Part II stays "in development" in
+  1.0 until 1.1 ships its add-on (Ron, 2026-11-28). ⚠️ Ron: hand-test rounds 4–13, then the 1.0 Store package. **Start with its `CLAUDE.md`.**
 - **`PhysicsPlus\`** — **Physics+** (Ron, 2026-11-29; **reserved in Partner Center** the same day); identity `DeanEaglin.Physics`, Store ID 9P5W6WSV0PBG (https://apps.microsoft.com/detail/9P5W6WSV0PBG): the PlusBook for the last engineering
   prerequisite, four Parts with their labs (outcomes from https://floridacourserepo.com/browse/physics/phy): **Part I · Motion, Forces
   and Energy** (General Physics I, PHY1053/1053C, free), **Part II · Electricity, Magnetism, Light and the Atom** (PHY1054/1054C,
