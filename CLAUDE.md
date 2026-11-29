@@ -406,7 +406,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   prerequisite, four Parts with their labs (outcomes from https://floridacourserepo.com/browse/physics/phy): **Part I · Motion, Forces
   and Energy** (General Physics I, PHY1053/1053C, free), **Part II · Electricity, Magnetism, Light and the Atom** (PHY1054/1054C,
   $14.99 add-on), **Part III · Mechanics with Calculus** (PHY2048/2048C, free), **Part IV · Electricity, Magnetism and Light with
-  Calculus** (PHY2049/2049C, $14.99 add-on); **Part V · Modern Physics** (PHY3101) added after the first publication as a paid add-on (Ron, 2026-11-29; its guide being prepared; modules from 69). How a published PlusBook grows as requirements shift: `LearningCore\docs\GROWING-A-PLUSBOOK.md`. The calculus Parts are their own modules sharing every machine. The subject's half:
+  Calculus** (PHY2049/2049C, $14.99 add-on); **Part V · Modern Physics** (PHY3101) added after the first publication as a paid add-on (Ron, 2026-11-29; its guide being prepared; modules from 81 — the book leaves numbering gaps between Parts for modules added later, a rule for every upcoming book). How a published PlusBook grows as requirements shift: `LearningCore\docs\GROWING-A-PLUSBOOK.md`. The calculus Parts are their own modules sharing every machine. The subject's half:
   answers with units (GeneralChemistry+'s quantity checker), symbolic answers with a dimension check, vectors, **free-body diagrams**
   checked, deterministic simulations ("predict, then see"), a circuit builder, an optics bench, fields in 2D/3D, the lab bench and My
   lab data. Proposed: GeneralChemistry+'s quantity checker and bench and CollegeAlgebra+'s math move into Learning Core packages first;
