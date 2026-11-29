@@ -414,7 +414,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   (`docs/PLAN.md` D1–D15, `LEARNING-PATH.md` 68 modules, `DEVELOPMENT-PLAN.md` with 10 questions); Ron answered the same day: **two physics professors
   review**; the two levels, shared engines first, the Module 6 pilot and the release order agreed; Part V **not listed in the book before the
   update that brings it** (the test of how a new Part is received; Learning Core 1.13.0 built *What's new in this version* for it); private repo
-  `github.com/reaglin/PhysicsPlus`. ⚠️ Ron: questions 2 (bundle), 6 (the lab), 8 (order), 9 (thermodynamics). **Start with its `CLAUDE.md`.**
+  `github.com/reaglin/PhysicsPlus`. **Phase 1** (Learning Core 1.15–1.17: `Eaglin.Learning.Quantities`, `.Mathematics` (+ Checking, Graphing, Graphing.Wpf), `.Bench`) and **phase 2** (the physics trial: answers in symbols with units first, vectors, free-body diagrams, Show my work, 2,600 problems with SymPy agreeing, check sets; UX review fixed) built 2026-11-29. ⚠️ Ron: trial round 1 (`manual-test\trials\PhysicsTrial.exe`); ask the professors about the lab. **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
