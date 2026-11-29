@@ -402,7 +402,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   §8). **Parts I–III written by 2026-11-28** (Modules 1–30, each batch with calculus and UX reviews fixed; 3D views for Part III);
   **Part IV in progress** (Modules 31–34 written and reviewed, 35–38 being written, 2026-11-29); Part II stays "in development" in
   1.0 until 1.1 ships its add-on (Ron, 2026-11-28). ⚠️ Ron: hand-test rounds 4–11. **Start with its `CLAUDE.md`.**
-- **`PhysicsPlus\`** — **Physics+** (Ron, 2026-11-29; name to reserve in Partner Center): the PlusBook for the last engineering
+- **`PhysicsPlus\`** — **Physics+** (Ron, 2026-11-29; **reserved in Partner Center** the same day): the PlusBook for the last engineering
   prerequisite, four Parts with their labs (outcomes from https://floridacourserepo.com/browse/physics/phy): **Part I · Motion, Forces
   and Energy** (General Physics I, PHY1053/1053C, free), **Part II · Electricity, Magnetism, Light and the Atom** (PHY1054/1054C,
   $14.99 add-on), **Part III · Mechanics with Calculus** (PHY2048/2048C, free), **Part IV · Electricity, Magnetism and Light with
@@ -411,8 +411,10 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   checked, deterministic simulations ("predict, then see"), a circuit builder, an optics bench, fields in 2D/3D, the lab bench and My
   lab data. Proposed: GeneralChemistry+'s quantity checker and bench and CollegeAlgebra+'s math move into Learning Core packages first;
   pilot Module 6 (Applying Newton's laws); release Part I → III → II → IV. **Phase 0 (the plan) written 2026-11-29**
-  (`docs/PLAN.md` D1–D15, `LEARNING-PATH.md` 68 modules, `DEVELOPMENT-PLAN.md` with 10 questions); local repo only. ⚠️ Ron: the
-  questions, the name, physics reviewers. **Start with its `CLAUDE.md`.**
+  (`docs/PLAN.md` D1–D15, `LEARNING-PATH.md` 68 modules, `DEVELOPMENT-PLAN.md` with 10 questions); Ron answered the same day: **two physics professors
+  review**; the two levels, shared engines first, the Module 6 pilot and the release order agreed; Part V **not listed in the book before the
+  update that brings it** (the test of how a new Part is received; Learning Core 1.13.0 built *What's new in this version* for it); private repo
+  `github.com/reaglin/PhysicsPlus`. ⚠️ Ron: questions 2 (bundle), 6 (the lab), 8 (order), 9 (thermodynamics). **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
