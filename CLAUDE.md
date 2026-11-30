@@ -421,8 +421,9 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   Electrical Systems for Engineers** (EGN3373/3373C, $14.99 add-on); more circuits courses after publication on demand (from Module 61). The
   subject's half: a circuit bench (schematic and breadboard, the book's own solver, DMM, supply, generator and oscilloscope), troubleshooting,
   phasors, Show my work; the solver proposed as a shared Learning Core package Physics+'s Parts II and IV use. **Phase 0 (the plan) written
-  2026-11-29** (`docs/PLAN.md`, `LEARNING-PATH.md` 48 modules, `DEVELOPMENT-PLAN.md` with questions; pilot Module 7 Series-parallel). ⚠️ Ron:
-  answer the questions. Private repo `github.com/reaglin/CircuitsPlus`. **Start with its `CLAUDE.md`.**
+  2026-11-29** (`docs/PLAN.md`, `LEARNING-PATH.md` 48 modules, `DEVELOPMENT-PLAN.md` with questions; pilot Module 7 Series-parallel); Ron answered every
+  question the same day (as proposed; reviewers Ali for all Parts and Rafael for Parts I–II). **Phase 1 built 2026-11-29**: the shared
+  circuit engine `Eaglin.Learning.Circuits` in Learning Core 1.26.0 (300 random circuits agree with SymPy); Physics+ plan 9.1 moves to it. Private repo `github.com/reaglin/CircuitsPlus`. **Start with its `CLAUDE.md`.**
 - **Upcoming PlusBooks, after the current projects** (Ron, 2026-11-29; all **fully free**, topics and outcomes from the floridacourserepo.com
   guides, each as topic-complete as possible; the courses listed are those with several offerings in Florida): **Instrumentation+** (ETM1010C,
   https://floridacourserepo.com/courses/etm1010c/guide); **FluidMechanics+** (ETM2310, ETM2314C, ETM2315, ETM3311, ETM3312, ETM4331; how they
