@@ -53,8 +53,8 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | **BMPFast Plus** (`BMPFast_2`) | 2.0.3 | 2026-10-29 | — | Superseded |
 | | 2.0.4 | 2026-11-02 | by 2026-11-12 | Superseded |
 | | 2.0.5 | 2026-11-12 | 2026-11-20 | Superseded |
-| | 2.0.6 | 2026-11-20 | | In certification |
-| | 2.0.7 | | | Prepared, not submitted (Help ▸ Features and the features page, Help ▸ Send feedback; no calculation changes; if 2.0.6 never went live, 2.0.7 carries its changes too) |
+| | 2.0.6 | 2026-11-20 | by 2026-11-30 | Superseded |
+| | 2.0.7 | 2026-11-30 | | In certification (Help ▸ Features and the features page, Help ▸ Send feedback; no calculation changes) |
 | **AppliedDatabase+** (`AppliedDatabasePlus`) | 1.0.0 | — | 2026-11-19 | Superseded |
 | | 1.1.0 | — | 2026-11-19 | Live — changed since (Part II, the window, Send feedback) |
 | | 1.2.0 | 2026-11-24 | | In certification (Part II, the Python and Document labs) |
