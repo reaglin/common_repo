@@ -416,8 +416,13 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   update that brings it** (the test of how a new Part is received; Learning Core 1.13.0 built *What's new in this version* for it); private repo
   `github.com/reaglin/PhysicsPlus`. **Phase 1** (Learning Core 1.15–1.17: `Eaglin.Learning.Quantities`, `.Mathematics` (+ Checking, Graphing, Graphing.Wpf), `.Bench`) and **phase 2** (the physics trial: answers in symbols with units first, vectors, free-body diagrams, Show my work, 2,600 problems with SymPy agreeing, check sets; UX review fixed) built 2026-11-29. **The book's window, Start here and Module 6 (the pilot) built the same day** (Learning Core 1.18.0; unit converter and vector calculator Tools; a UX review and a physics instructor's review all fixed; 4,200 problems; 160 tests). ⚠️ Ron: **book round 1** (`manual-test\PhysicsPlus.exe`, `docs/MANUAL-TESTING.md`), the trial round, the six rulings (`docs/REVIEW-LIST.md` item 7); ask the professors about the lab. **Start with its `CLAUDE.md`.**
 - **`CircuitsPlus\`** — **Circuits+** (Ron, 2026-11-29; **name reserved in Partner Center**); identity `DeanEaglin.Circuits`, Store ID 9P586RKRC9TC
-  (https://apps.microsoft.com/detail/9P586RKRC9TC): the next **PlusBook**, started while Physics+ waits for Ron's round. Ron's directions for
-  the book are to follow; private repo `github.com/reaglin/CircuitsPlus`. **Start with its `CLAUDE.md`.**
+  (https://apps.microsoft.com/detail/9P586RKRC9TC): the PlusBook for circuits (https://floridacourserepo.com/browse/engineering_technolo/eet) and the first
+  for **technicians**: **Part I · DC Circuits** (EET1011, EET1015/1015C, free), **Part II · AC Circuits** (EET1021/1021C, free), **Part III ·
+  Electrical Systems for Engineers** (EGN3373/3373C, $14.99 add-on); more circuits courses after publication on demand (from Module 61). The
+  subject's half: a circuit bench (schematic and breadboard, the book's own solver, DMM, supply, generator and oscilloscope), troubleshooting,
+  phasors, Show my work; the solver proposed as a shared Learning Core package Physics+'s Parts II and IV use. **Phase 0 (the plan) written
+  2026-11-29** (`docs/PLAN.md`, `LEARNING-PATH.md` 48 modules, `DEVELOPMENT-PLAN.md` with questions; pilot Module 7 Series-parallel). ⚠️ Ron:
+  answer the questions. Private repo `github.com/reaglin/CircuitsPlus`. **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
