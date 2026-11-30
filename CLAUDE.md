@@ -640,6 +640,16 @@ rename, a new icon, a new one-line summary) and deploys it (`.\deploy.ps1 -Only 
 program that floridacourserepo.com's home-page panel shows at random (CIATLE-REPO plan Phase 10, 2026-11-21). Icons and
 pages must be on `https://softwareplus.ai`, Store links on `https://apps.microsoft.com`, or the panel leaves the program out.
 
+## Every announcement email: the MailChimp template (decided 2026-11-30)
+
+Ron: *"this was a very good format/template for the email."* **`BMPFast_2\docs\release\announcement-mailchimp.html`** is the
+model for every program's release or announcement email. Ron pastes it into a MailChimp **Code (HTML) block**. Shape: one
+600 px column of inline-styled `div`s, **each section its own coloured block** — a colourful *Introducing* banner (gradient with a
+solid fallback, the Store button); *It works with…* and *What's new* as light tints with a coloured left bar; **the links (features
+page, examples) as the brightest block with big buttons — the main call to action**; *Getting started* as numbered steps (circles
+beside white boxes, a table for alignment); then about us, licenses and contact in grey. Keep the words as written (the text lives
+in the release's `ANNOUNCEMENT-*.md`); swap the colours to the program's own.
+
 ## Every program: the "+" names (decided 2026-09-26)
 
 Ron likes the **Gamify+ / Author+** naming and is moving the Store programs to it. A rename is an
