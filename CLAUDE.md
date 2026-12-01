@@ -430,8 +430,14 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   II · Instrumentation (ETS1520C, ETS4538/L), III · Process Control (ETS1535C, ETS2535C); guides in `docs/sources/`. The measurement
   side of SPC (uncertainty, gauge R&R, an introduction to control charts and Cp/Cpk) is here, full SPC in QualityAssurance+; PLC
   programming stays in PLC+. Pilot: Module 8, calipers and micrometers on drawn instruments with misreadings named. **Phase 0 (the
-  plan) written 2026-11-30** (`docs/PLAN.md` D1–D16, `LEARNING-PATH.md` 49 modules + lab finals 20, 40, 60); ⚠️ Ron: open questions
-  7–16. Private repo `github.com/reaglin/InstrumentationPlus`. **Start with its `CLAUDE.md`.**
+  plan) written 2026-11-30**; Ron answered every question (accuracy before coverage; the 10:1 rule on the ± figure; run rules
+  introduced here). **Part I written 2026-11-30/12-01** (Modules 1–20: 146 items, 878 questions, 32 problem sets; every batch with two
+  accuracy reviews and a UX review; drawn calipers, micrometers, indicators and height gauges with misreadings named; My lab data).
+  **Readiness round 2026-12-01**: Learning Core 1.39.0 with the Print tab (W.12), W.8–W.14 in the code, Parts II–III shown in
+  development (D3), every recorded default accepted (D4), icon candidates (a caliper closed on the "+"; A steel blue in use),
+  **softwareplus.ai/instrumentation live** (page, help, privacy); 211 tests. ⚠️ Ron: book round 6, the icon choice; no Store package
+  yet. Then Parts II (21–38, 40) and III (41–55, 60) are written and ship as updates. Private repo
+  `github.com/reaglin/InstrumentationPlus`. **Start with its `CLAUDE.md`.**
 - **Upcoming PlusBooks, after the current projects** (Ron, 2026-11-29; all **fully free**, topics and outcomes from the floridacourserepo.com
   guides, each as topic-complete as possible; the courses listed are those with several offerings in Florida): **Instrumentation+** (started 2026-11-30, above); **FluidMechanics+** (ETM2310, ETM2314C, ETM2315, ETM3311, ETM3312, ETM4331; how they
   split into Parts still to decide); **QualityAssurance+** (ETI1110, ETI1110C). FluidMechanics+ and QualityAssurance+ not started: no names reserved, no repos.
