@@ -879,9 +879,19 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   (`ContentPackage.OutcomeMap`), draws the module page's section **The courses these outcomes meet** (`OutcomeMap.Markdown`, a table
   under *What you will be able to do*, one column per course guide) and checks it in the content check. The format and the steps:
   `LearningCore\docs\OUTCOME-MAP.md`.
-- **Not retrofitted**: each PlusBook adds it as it is prepared and published, with its next release (Learning Core plan W.13; item 11
-  of `PLUSBOOK-FEATURES.md`). A new PlusBook has it from its first version. **Circuits+ is the model** (`tools/make_outcomes.py`).
+- **Every book in development has it before its first release; every published book adds it with its next version** (Ron,
+  2026-11-30: *"extend W.13 to everything in development and mark it as something to complete in new versions of already published
+  books"*; Learning Core plan W.13; item 11 of `PLUSBOOK-FEATURES.md`). A new PlusBook has it from its first version. **Circuits+ is
+  the model** (`tools/make_outcomes.py`).
 - **With W.12, a Print tab** (a text-based printable version of the module), these are the two PlusBook features added 2026-11-30.
+  Both are rows W.12 and W.13 in every PlusBook's plan.
+
+| PlusBook | W.13 (2026-11-30) |
+|---|---|
+| Circuits+ | built (Learning Core 1.35.0), the model; ⚠️ Ron's book round |
+| Accounting+, CollegeCalculus+ | in development: being built 2026-11-30 (each its own `tools/make_outcomes.py` against the course guides) |
+| Physics+, Instrumentation+ | in development: in their plans; their own sessions build it before the first release (Physics+ after Part V's reviews; Instrumentation+ with each module's content) |
+| PLC+, Statistics+, AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+, CollegeAlgebra+, HumanAnatomy+, GeneralChemistry+, MusicTheory+ | published: W.12 and W.13 rows in each plan, with the next version |
 
 ## Every Store program: the usability checklist (decided 2026-10-31)
 
