@@ -37,7 +37,8 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | | 1.2.0 | — | 2026-11-09 | Live — no changes |
 | **Statistle → Statistics+** (`Statistle`) | 1.x | — | — | Superseded |
 | | 2.0.0 | | | ❌ uploaded to draft Submission 2 (2026-11-12), never submitted; superseded by 2.1.0 |
-| | 2.1.0 | 2026-11-23 | 2026-11-24 | Live — no changes (the first Statistics+ release: the PlusBooks' window, Parts I and III written, Part II in development, Send feedback; WACK PASS 23/24) |
+| | 2.1.0 | 2026-11-23 | 2026-11-24 | Live — changed since (tagged `v2.1.0`; the first Statistics+ release: the PlusBooks' window, Parts I and III written, Part II in development, Send feedback; WACK PASS 23/24; since: the readiness round and Module 15, 2026-12-01, all in 2.2.0) |
+| | 2.2.0 | | | Prepared, not submitted (2026-12-01): `Statsitle\artifacts\Statistle_2.2.0.0_x64_bundle.msixupload` (78.3 MB; identity `DeanEaglin.statistle` 2.2.0.0, family name checked); W.8–W.14 (the window's room, the Print tab, the course tables for EGN3443, STA2023 and STA3032, 1280 × 720); Part II's Module 15 Advanced Regression and Experimental Design with Nonlinear regression and Two-level factorial design in the Workbench (16–18 in development); Learning Core 1.40.1; **free, no add-ons**; 816 tests; ten new screenshots; softwareplus.ai/statistle deployed. Ron: WACK and upload; then Claude the rest of the update in Partner Center |
 | **SEAGit** (`SeaGit\SEAGit`) | 1.0.5 | — | — | Live — changed since (to 2026-10-31) |
 | | 1.0.6 | | | Prepared, not submitted |
 | **SMADA** (`SMADA10`) | 1.0.0 | 2026-09-09 | 2026-10-13 | Superseded |
