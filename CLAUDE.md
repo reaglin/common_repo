@@ -421,7 +421,12 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   tab and W.14 every screen at 1280 × 720 built (UX review fixed); the recommended answers accepted; the book listed for MAC2311–2313, MAP2302
   **and MAC2281–2283** (their guides requested on floridacourserepo.com, waiting); reviewers the CollegeAlgebra+ math faculty with free codes;
   softwareplus.ai/collegecalculus current with a testers' guide and its privacy policy. ⚠️ Ron: hand-test rounds 4–15, send the testers' guide,
-  confirm the book is ready; then the 1.0 Store package (plan phase 4, not built). **Start with its `CLAUDE.md`.**
+  confirm the book is ready. **2.0.0 prepared for the Store 2026-12-01** (`PLUSBOOK-2.0-PACKAGE.md`; the first release, from 0.1.0):
+  Learning Core 1.40.1; Start here and Part I free, **Parts II–IV held back** as *in development* while their add-on IDs are placeholders
+  (`HeldBackParts`); `packaging/` ported from Physics+; the icon **candidate A** (the integral sign with its "+", on burnt orange) until Ron
+  chooses among A–C; nine screenshots; `docs/release/STORE-SUBMISSION.md`; `artifacts\store\CollegeCalculusPlus_2.0.0.0_x64_bundle.msixupload`
+  (73.9 MB). ⚠️ Ron: WACK and upload, the icon, round 16; then Claude: the rest of the submission, then the add-ons (Parts II, III, IV,
+  $14.99 each) once it is live. **Start with its `CLAUDE.md`.**
 - **`PhysicsPlus\`** — **Physics+** (Ron, 2026-11-29; **reserved in Partner Center** the same day); identity `DeanEaglin.Physics`, Store ID 9P5W6WSV0PBG (https://apps.microsoft.com/detail/9P5W6WSV0PBG): the PlusBook for the last engineering
   prerequisite, four Parts with their labs (outcomes from https://floridacourserepo.com/browse/physics/phy): **Part I · Motion, Forces
   and Energy** (General Physics I, PHY1053/1053C, free), **Part II · Electricity, Magnetism, Light and the Atom** (PHY1054/1054C,
