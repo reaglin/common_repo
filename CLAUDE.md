@@ -885,6 +885,12 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   the model** (`tools/make_outcomes.py`).
 - **With W.12, a Print tab** (a text-based printable version of the module), these are the two PlusBook features added 2026-11-30.
   Both are rows W.12 and W.13 in every PlusBook's plan.
+- **W.14, every screen fits 1280 × 720** (Ron, 2026-11-30: *"All the screens should fit the 1280x720"*): the window, every dialog,
+  pop-out and Tool fully usable in a 1280 × 720 screen (a 1920 × 1080 laptop at 150 %, or 1366 × 768 at 100 %; work area about
+  1280 × 680), and no window ever placed or restored off-screen. The books' MinWidth 1100 / MinHeight 640 ran off a TV at 300 %.
+  **Instrumentation+ is the model** (`ScreenFit`, tested at 1280 × 680); it moves into `Eaglin.Learning.Wpf` (Learning Core plan
+  W.14, `PLUSBOOK-FEATURES.md` item 12). Books in development meet it before their first release; published books with their
+  next version. A row W.14 in every PlusBook's plan.
 
 | PlusBook | W.13 (2026-11-30) |
 |---|---|
