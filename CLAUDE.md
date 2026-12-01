@@ -895,7 +895,8 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 | PlusBook | W.13 (2026-11-30) |
 |---|---|
 | Circuits+ | built (Learning Core 1.35.0), the model; ⚠️ Ron's book round |
-| Accounting+, CollegeCalculus+ | in development: being built 2026-11-30 (each its own `tools/make_outcomes.py` against the course guides) |
+| CollegeCalculus+ | built 2026-11-30 (Learning Core 1.35.0; MAC2311, MAC2312, MAC2313, MAP2302; 238 outcomes, 5 optional gaps); ⚠️ Ron: the mapping and a module page |
+| Accounting+ | built 2026-11-30 (Learning Core 1.35.0; ACG2021, ACG2071; 164 outcomes, 8 gaps); 1.0.0 was already in certification, so it ships with the next version; ⚠️ Ron: the mapping and a module page |
 | Physics+, Instrumentation+ | in development: in their plans; their own sessions build it before the first release (Physics+ after Part V's reviews; Instrumentation+ with each module's content) |
 | PLC+, Statistics+, AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+, CollegeAlgebra+, HumanAnatomy+, GeneralChemistry+, MusicTheory+ | published: W.12 and W.13 rows in each plan, with the next version |
 
