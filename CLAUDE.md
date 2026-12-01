@@ -899,7 +899,8 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 | Circuits+ | built (Learning Core 1.35.0), the model; ⚠️ Ron's book round |
 | CollegeCalculus+ | built 2026-11-30 (Learning Core 1.35.0; MAC2311, MAC2312, MAC2313, MAP2302; 238 outcomes, 5 optional gaps); ⚠️ Ron: the mapping and a module page |
 | Accounting+ | built 2026-11-30 (Learning Core 1.35.0; ACG2021, ACG2071; 164 outcomes, 8 gaps); 1.0.0 was already in certification, so it ships with the next version; ⚠️ Ron: the mapping and a module page |
-| Physics+, Instrumentation+ | in development: in their plans; their own sessions build it before the first release (Physics+ after Part V's reviews; Instrumentation+ with each module's content) |
+| Physics+ | built by its session (d152b57, on 1.36.1; each page shows its own Part's courses; 20 guide outcomes left to the course, listed for the instructor); moves to 1.37.1 with its Store package |
+| Instrumentation+ | in development: in its plan; its session adds the mapping with each module's content |
 | PLC+, Statistics+, AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+, CollegeAlgebra+, HumanAnatomy+, GeneralChemistry+, MusicTheory+ | published: W.12 and W.13 rows in each plan, with the next version |
 
 ## Every Store program: the usability checklist (decided 2026-10-31)
