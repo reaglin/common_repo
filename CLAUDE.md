@@ -433,9 +433,9 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   plan) written 2026-11-30**; Ron answered every question (accuracy before coverage; the 10:1 rule on the ± figure; run rules
   introduced here). **Part I written 2026-11-30/12-01** (Modules 1–20: 146 items, 878 questions, 32 problem sets; every batch with two
   accuracy reviews and a UX review; drawn calipers, micrometers, indicators and height gauges with misreadings named; My lab data).
-  **Readiness round 2026-12-01**: Learning Core 1.39.0 with the Print tab (W.12), W.8–W.14 in the code, Parts II–III shown in
+  **Readiness round 2026-12-01**: Learning Core 1.39.1 with the Print tab (W.12), W.8–W.14 in the code, Parts II–III shown in
   development (D3), every recorded default accepted (D4), icon candidates (a caliper closed on the "+"; A steel blue in use),
-  **softwareplus.ai/instrumentation live** (page, help, privacy); 211 tests. ⚠️ Ron: book round 6, the icon choice; no Store package
+  **softwareplus.ai/instrumentation live** (page, help, privacy); its UX review fixed, with Ask the AI (optional) on (question 14) and Learning Core 1.39.1; 212 tests. ⚠️ Ron: book round 6, the icon choice; no Store package
   yet. Then Parts II (21–38, 40) and III (41–55, 60) are written and ship as updates. Private repo
   `github.com/reaglin/InstrumentationPlus`. **Start with its `CLAUDE.md`.**
 - **Upcoming PlusBooks, after the current projects** (Ron, 2026-11-29; all **fully free**, topics and outcomes from the floridacourserepo.com
