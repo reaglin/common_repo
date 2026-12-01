@@ -922,7 +922,7 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 | GeneralChemistry+ | built 2026-12-01 in its readiness round (Learning Core 1.39.1; CHM2045/C/L, CHM2046/C/L; 129 outcomes, 23 guide outcomes left to the course); W.12 and W.14 too; ⚠️ Ron: round 10 |
 | PLC+ | built 2026-12-01 in its readiness round (Learning Core 1.40.0; ETS1542C, ETS2542C, ETS1542, ETS2544C, the four Florida PLC courses offered most; 42 outcomes, 5 guide outcomes left to the course; ETS1540's guide requested); W.8–W.12 and W.14 too; ships in 1.2.0; ⚠️ Ron: hand-test 19 |
 | Statistics+ | built 2026-12-01 in its readiness round (Learning Core 1.40.0; EGN3443 and STA2023, the guides for Ron's course and the most offered; 108 outcomes, 2 optional EGN3443 outcomes left to the course; STA3032's guide requested); W.8, W.10–W.12 and W.14 too; ships in 2.2.0; ⚠️ Ron: round 2026-12-01 |
-| AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+ | published: W.12 and W.13 rows in each plan, with the next version |
+| PythonProgramming+, DataStructures+, WebDevelopment+ | published: W.12 and W.13 rows in each plan, with the next version |
 | CollegeAlgebra+ | built 2026-12-01 (readiness round, Learning Core 1.40.1; MAC1105 and MAT1033 per Miami Dade's competencies until the repository's guides, requested, exist); ⚠️ Ron: round 9 |
 
 ## Every Store program: the usability checklist (decided 2026-10-31)
