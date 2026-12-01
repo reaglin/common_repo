@@ -223,7 +223,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   the privacy policy and the instructors' testing guide; ⚠️ Ron: the Package/Identity/Name and Store ID from Partner Center, WACK, then submit
   (hidden, direct link). ⚠️ Ron: hand-tests 4–10, the outcomes, the instructors' review of modules 1–5; send reviewers the
   review address ending `?user=yes`. Question 15 waits for the faculty's use cases (Ron).
-  **1.1.0 live on the Microsoft Store 2026-11-24** (submitted 2026-11-23; the PlusBooks' window, Send feedback, 1.0.1's features; tagged `v1.1.0`).
+  **1.1.0 live on the Microsoft Store 2026-11-24** (submitted 2026-11-23; the PlusBooks' window, Send feedback, 1.0.1's features; tagged `v1.1.0`). **Readiness round 2026-12-01** (next version **1.2.0**, no package until Ron confirms): Learning Core 1.40.0 with `Eaglin.Learning.Wpf`; W.8–W.14 built in the code (the plan had claimed W.8–W.10 without them); **the five free Tools** (D8: a free ladder editor on any of the book's machines, the number converter, the truth table and logic rung, Ohm's law, Check a report); **the outcome map** (D9: ETS1542C, ETS2542C, ETS1542, ETS2544C; ETS1540's guide requested); question 15 (a) and 13.14's close calls accepted (D4); softwareplus.ai/plcplus updated; 379 tests; modules 9, 10 and 12 stay in development and are written next (D3). ⚠️ Ron: hand-test 19.
   **Start with its `CLAUDE.md`.**
 - **`AppliedDatabasePlus\`** — **AppliedDatabase+** (name reserved on the Microsoft Store by Ron; started 2026-11-16): the third
   **PlusBook**, after PLC+ and Statistics+. Follows **Applied Database I** (COP4708, https://reaglin.github.io/COP4708/, 16 modules
@@ -919,7 +919,9 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 | HumanAnatomy+ | built 2026-12-01 (readiness round, Learning Core 1.39.1; BSC1085C, BSC1085L, BSC1086C, BSC1086L; 203 outcomes, 14 guide outcomes left to the course); ships in 1.1.0; ⚠️ Ron: round 11 |
 | MusicTheory+ | built 2026-12-01 (readiness round, Learning Core 1.39.1, with W.12 and W.14; MUT1111, MUT1112, MUT1241, MUT1242; 94 outcomes, mapped to the topics the colleges' descriptions share until the guides exist, 2 gaps: sight singing); ships in the rebuilt 1.1.0; ⚠️ Ron: round 12 |
 | GeneralChemistry+ | built 2026-12-01 in its readiness round (Learning Core 1.39.1; CHM2045/C/L, CHM2046/C/L; 129 outcomes, 23 guide outcomes left to the course); W.12 and W.14 too; ⚠️ Ron: round 10 |
-| PLC+, Statistics+, AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+, CollegeAlgebra+ | published: W.12 and W.13 rows in each plan, with the next version |
+| PLC+ | built 2026-12-01 in its readiness round (Learning Core 1.40.0; ETS1542C, ETS2542C, ETS1542, ETS2544C, the four Florida PLC courses offered most; 42 outcomes, 5 guide outcomes left to the course; ETS1540's guide requested); W.8–W.12 and W.14 too; ships in 1.2.0; ⚠️ Ron: hand-test 19 |
+| Statistics+ | built 2026-12-01 in its readiness round (Learning Core 1.40.0; EGN3443 and STA2023, the guides for Ron's course and the most offered; 108 outcomes, 2 optional EGN3443 outcomes left to the course; STA3032's guide requested); W.8, W.10–W.12 and W.14 too; ships in 2.2.0; ⚠️ Ron: round 2026-12-01 |
+| AppliedDatabase+, PythonProgramming+, DataStructures+, WebDevelopment+, CollegeAlgebra+ | published: W.12 and W.13 rows in each plan, with the next version |
 
 ## Every Store program: the usability checklist (decided 2026-10-31)
 
