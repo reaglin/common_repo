@@ -333,7 +333,10 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   in front of math professors, marked "still in testing" in the program and the listing): the placement check (0.5), `docs/OUTCOMES.md`,
   icon B (Ron's choice: a parabola on thin axes, the amber "+", on blue), `.msixupload`, softwareplus.ai/collegealgebra with a faculty testers' guide
   (/collegealgebra/testing/); **WACK passed and 1.0.0 submitted for certification 2026-11-25** (public, free); ⚠️ Ron: say when it is
-  live (then the home page tile, `apps.json`, tag `v1.0.0`). Store identity
+  live (then the home page tile, `apps.json`, tag `v1.0.0`). **2.0.0.0 prepared 2026-12-01** (replaces 1.1.0, never submitted; Learning Core 1.40.1;
+  the free equation solver and matrix calculator, W.11–W.14; **Part II stays free, as in 1.0.0** — no add-on exists yet and a placeholder would have
+  locked Part II for 1.0.0's learners, so the paid Part II is a 2.0.x, a decision for Ron, plan 13.6; `artifacts\store\CollegeAlgebraPlus_2.0.0.0_x64_bundle.msixupload`,
+  76.3 MB); ⚠️ Ron: WACK and upload, then Claude the rest of the submission. Store identity
   `DeanEaglin.CollegeAlgebra`, Store ID 9N9PJMBVZ42L (https://apps.microsoft.com/detail/9N9PJMBVZ42L). **Readiness round 2026-12-01** (1.1.0, no Store package): Learning Core 1.12.0 → 1.40.1; W.11 Fold the parts, W.12 the Print tab, W.13 the courses on each module's page, W.14 every screen at 1280 × 720 built; floridacourserepo.com has no guide for MAC1105, MAT1033, MAT0018, MAT0028 or MAT0022 (all requested 2026-12-01), so `tools/make_outcomes.py` maps to Miami Dade's competencies: Part II → MAC1105, all 37 met; Part I → MAT1033, 43 of 43 (three in part); matrices out by design; the move to the shared math package (plan 12.1) left as its own round; site page updated; ⚠️ Ron: round 9. **Start with its `CLAUDE.md`.**
 - **`HumanAnatomyPlus\`** — **HumanAnatomy+** (name reserved on the Microsoft Store by Ron, 2026-11-24; identity
   `DeanEaglin.HumanAnatomy`, Store ID 9P18W6QBG8R1, https://apps.microsoft.com/detail/9P18W6QBG8R1): the eighth **PlusBook**, chosen
