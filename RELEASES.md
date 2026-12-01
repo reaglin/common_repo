@@ -55,7 +55,7 @@ Sessions keep this file current (rule in `CLAUDE.md`, "Every Store submission: R
 | | 2.0.4 | 2026-11-02 | by 2026-11-12 | Superseded |
 | | 2.0.5 | 2026-11-12 | 2026-11-20 | Superseded |
 | | 2.0.6 | 2026-11-20 | by 2026-11-30 | Superseded |
-| | 2.0.7 | 2026-11-30 | | In certification (Help ▸ Features and the features page, Help ▸ Send feedback; no calculation changes) |
+| | 2.0.7 | 2026-11-30 | 2026-12-01 | Live — no changes (Help ▸ Features and the features page, Help ▸ Send feedback; no calculation changes) |
 | **AppliedDatabase+** (`AppliedDatabasePlus`) | 1.0.0 | — | 2026-11-19 | Superseded |
 | | 1.1.0 | — | 2026-11-19 | Superseded |
 | | 1.2.0 | 2026-11-24 | 2026-12-01 | Live — changed since (Part II, the Python and Document labs; tagged `v1.2.0`; since: the readiness round and 2.0.0, 2026-12-01) |

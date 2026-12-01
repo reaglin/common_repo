@@ -493,7 +493,8 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   candidate into the commercial release, **target mid-November 2026**; significant changes make the next candidate (2.0.3, …).
   **Named BMPFast Plus on the Microsoft Store** (identity `DeanEaglin.BMPFastPlus`, Store ID 9N19ZF13ML3X): **2.0.3 submitted
   for certification 2026-10-29** (WACK PASS 23/24; packaging ported from TrafficLab+; privacy `softwareplus.ai/bmpfast/privacy/`;
-  release docs in `docs/release/`). **Start with its `CLAUDE.md`.**
+  release docs in `docs/release/`). **2.0.7 live on the Microsoft Store 2026-12-01** (tagged `v2.0.7`; Help ▸ Features with
+  softwareplus.ai/bmpfast/features/, Help ▸ Send feedback). **Start with its `CLAUDE.md`.**
 
 ## The website: SoftwarePlus.ai
 
