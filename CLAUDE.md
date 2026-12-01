@@ -875,6 +875,8 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   items that teach each one and the questions that test it, the gaps found, and **the mapping** — every outcome, objective and lab of
   each course guide the book follows, with the book's outcomes (or Lab items) that meet it. The mapping is written by hand, once, in
   the script, which stops on any id the content does not have; what a book leaves to the course is said on the page, in Ron's words.
+- **A PlusBook accompanies a real course** (Ron, 2026-11-30): *"the books are meant to accompany an actual course that has a professor and is guiding the course. There will be situations where we do not meet all the outcomes, and there will also be situations where we have gaps in the learning. That is not a big issue because we do expect that the professor is in charge of the course will be able to identify these and steer the course in the direction that they need to go. This is an accompaniment to a real course."* So a gap is listed in `OUTCOMES.md` for the
+  instructor to see and steer by, not treated as a fault the book must close; content is written to fill one only when Ron asks.
 - **The same script writes `outcome-map.json`** into the content package; the **Learning Core** (1.35.0) reads it
   (`ContentPackage.OutcomeMap`), draws the module page's section **The courses these outcomes meet** (`OutcomeMap.Markdown`, a table
   under *What you will be able to do*, one column per course guide) and checks it in the content check. The format and the steps:
