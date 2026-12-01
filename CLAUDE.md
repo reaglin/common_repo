@@ -401,7 +401,11 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   `github.com/reaglin/CollegeCalculusPlus`. A Part added later reaches learners as an ordinary update (`LearningCore\docs\PAID-PARTS.md`
   §8). **Parts I–III written by 2026-11-28** (Modules 1–30, each batch with calculus and UX reviews fixed; 3D views for Part III);
   **Part IV written 2026-11-29** (Modules 31–40, reviews fixed), so **all 40 modules are written**; Part II stays "in development" in
-  1.0 until 1.1 ships its add-on (Ron, 2026-11-28). ⚠️ Ron: hand-test rounds 4–13, then the 1.0 Store package. **Start with its `CLAUDE.md`.**
+  1.0 until 1.1 ships its add-on (Ron, 2026-11-28). **Readiness round 2026-12-01** (Ron's D4, D6): Learning Core 1.39.1, W.12 the Print
+  tab and W.14 every screen at 1280 × 720 built (UX review fixed); the recommended answers accepted; the book listed for MAC2311–2313, MAP2302
+  **and MAC2281–2283** (their guides requested on floridacourserepo.com, waiting); reviewers the CollegeAlgebra+ math faculty with free codes;
+  softwareplus.ai/collegecalculus current with a testers' guide and its privacy policy. ⚠️ Ron: hand-test rounds 4–15, send the testers' guide,
+  confirm the book is ready; then the 1.0 Store package (plan phase 4, not built). **Start with its `CLAUDE.md`.**
 - **`PhysicsPlus\`** — **Physics+** (Ron, 2026-11-29; **reserved in Partner Center** the same day); identity `DeanEaglin.Physics`, Store ID 9P5W6WSV0PBG (https://apps.microsoft.com/detail/9P5W6WSV0PBG): the PlusBook for the last engineering
   prerequisite, four Parts with their labs (outcomes from https://floridacourserepo.com/browse/physics/phy): **Part I · Motion, Forces
   and Energy** (General Physics I, PHY1053/1053C, free), **Part II · Electricity, Magnetism, Light and the Atom** (PHY1054/1054C,
@@ -903,7 +907,7 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 | PlusBook | W.13 (2026-11-30) |
 |---|---|
 | Circuits+ | built (Learning Core 1.35.0), the model; ⚠️ Ron's book round |
-| CollegeCalculus+ | built 2026-11-30 (Learning Core 1.35.0; MAC2311, MAC2312, MAC2313, MAP2302; 238 outcomes, 5 optional gaps); ⚠️ Ron: the mapping and a module page |
+| CollegeCalculus+ | built 2026-11-30 (now on Learning Core 1.39.1; MAC2311, MAC2312, MAC2313, MAP2302; 243 outcomes, 5 optional gaps kept for the instructor; MAC2281–2283 requested 2026-12-01, columns when published); ⚠️ Ron: the mapping and a module page |
 | Accounting+ | built 2026-11-30 (now on Learning Core 1.39.1; ACG2021, ACG2071; 164 outcomes, 8 gaps kept for the instructor, Ron 2026-12-01); ships with 1.1.0, with W.12 and W.14 (readiness round 2026-12-01); ⚠️ Ron: round 13 |
 | Physics+ | built by its session (d152b57, on 1.36.1; each page shows its own Part's courses; 20 guide outcomes left to the course, listed for the instructor); moves to 1.37.1 with its Store package |
 | Instrumentation+ | in development: in its plan; its session adds the mapping with each module's content |
