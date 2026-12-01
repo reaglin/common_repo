@@ -51,7 +51,12 @@ Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages f
   course topic by topic (Learn / Example / Exercise / Reference, about 100 items), with the calculator kept as the
   Workbench. PLC+'s `Learning.Core` becomes a shared package. Planned in its `docs/LEARNING-PATH.md` and
   `docs/DEVELOPMENT-PLAN.md` phases 7–16. **2.1.0, the first as Statistics+, live on the Microsoft Store 2026-11-24**
-  (submitted 2026-11-23; tagged `v2.1.0`; https://apps.microsoft.com/detail/9MV608S7M9X6). **Started 2026-09-08** from a copy
+  (submitted 2026-11-23; tagged `v2.1.0`; https://apps.microsoft.com/detail/9MV608S7M9X6). **Readiness round 2026-12-01 (version 2.2.0)**:
+  Learning Core 1.10.2 → 1.40.0; W.8 (the path hides left, F2, a Go menu), W.10 (feedback about a page), W.11 (Fold the parts), W.12
+  (the Print tab), W.13 (EGN3443 and STA2023 guides mapped, Part III's outcomes added to `OUTCOMES.md`; STA3032's guide requested),
+  W.14 (ScreenFit); W.8–W.10 had been marked built in the plan but were not in the code (corrected); W.9 n/a (no AI); UX review 0/3/9
+  fixed; 753 tests; softwareplus.ai/statistle deployed; Part II "in development", Module 15 (Regression and DOE) its pilot next (D7);
+  ⚠️ Ron: hand-test round 2026-12-01, then the Store package. **Started 2026-09-08** from a copy
   of SMADA's core (`StatistleObject`, `Analysis`, the generic editor with help panel).
   `docs/PLAN.md`, `docs/DEVELOPMENT-PLAN.md`, `docs/METHODS-AND-SOURCES.md` (every statistic
   with its formula, source, Python and R). **Start with its `CLAUDE.md`.**
@@ -816,7 +821,7 @@ A **new** Store program has it from its first version (Author+, LMS-2-Website an
 | Gamify+ (`GamifyPlus`) | `4da1205` (plan 9.26); a button in its About section (it has no Help menu) |
 | CourseBuilder+ (`PreseMaker`) | `922c259` (plan 20.17); a button in its About window (no menu bar); in the 2.0.2 notes |
 | Assessment+ (`CIATLE`) | `8eacb68` (plan 45.8); in both Help menus (main window and course editor). One test fails on the new EGN3214 FA26 export in Downloads (27 items, the test expects more than 40) — not this change |
-| Statistle | `29fb5ee` (plan 5.7; 5.8 Pkcs audit fix). ⚠️ Its privacy policy says it "makes no network connections … checks for updates": Ron to decide the wording before the release that ships it |
+| Statistle | `29fb5ee` (plan 5.7; 5.8 Pkcs audit fix). Its privacy wording settled by F.3: the live policy's *Network use* names Check for a new version (closed 2026-12-01) |
 | SEAGit (`SeaGit\SEAGit`) | `1d33aee` (no plan file, no tests). ⚠️ The next Store build must be 1.0.6 (the 1.0.5.0 .msixupload in `AppPackages` was rebuilt with this change); the untracked Inno Setup script still points at `bin\Release\net8.0-windows`; its privacy page and About say it makes no connection |
 | SMADA (`SMADA10`) | `3ea38d7` (plan 7.11); its Store listing says "no network use" — soften at the next release (the check goes online only when asked) |
 | TrafficLab+ (`TrafficLabPlus`) | `2e251e9` (plan 9.3) |
