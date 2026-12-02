@@ -478,7 +478,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   Parts may come. A 3D robot cell with a teach pendant, programs in a **vendor-neutral** language (DSC's lab is mostly UR) checked
   by running them; the small robot in a **C-like language with a Python version in a note block**; **all three Parts before 1.0**;
   safety review on every batch; reviewers Sam Ajlani and Wayne Sharp expected. **Phase 0 (the plan) 2026-12-02**, Ron answered all
-  ten questions the same day; private repo `github.com/reaglin/RoboticsPlus`. ⚠️ Ron: read the topic list. **Start with its `CLAUDE.md`.**
+  ten questions the same day; private repo `github.com/reaglin/RoboticsPlus`. Ron approved the topic list. **Phases 1–2 built 2026-12-02**: the robot cell trial (a 3D cell, the neutral language, a checker that runs programs in the cell, in T1 and in hidden tests, the pendant, the two-link calculator, the makers' styles) and the book's window from Instrumentation+ with the program bench, Start here 0.1–0.6 and three Tools; 161 tests; UX review fixed. ⚠️ Ron: trial round 1 and book round 1 (`manual-test\RoboticsPlus.exe`). Next: the Module 9 pilot. **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
