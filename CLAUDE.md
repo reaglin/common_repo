@@ -466,6 +466,19 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
 - **Upcoming PlusBooks, after the current projects** (Ron, 2026-11-29; all **fully free**, topics and outcomes from the floridacourserepo.com
   guides, each as topic-complete as possible; the courses listed are those with several offerings in Florida): **Instrumentation+** (started 2026-11-30, above); **FluidMechanics+** (ETM2310, ETM2314C, ETM2315, ETM3311, ETM3312, ETM4331; how they
   split into Parts still to decide); **QualityAssurance+** (ETI1110, ETI1110C). FluidMechanics+ and QualityAssurance+ not started: no names reserved, no repos.
+  **Updated 2026-12-02 (Ron): the manufacturing support sequence**, supporting Florida's ASET robotics, automation and mechatronics
+  programs and certificates; **every book or Part of it free**; names reserved: **Robotics+** (first, below), **Mechatronics+**,
+  **IndustrialAutomation+**, **Microcontrollers+**, **ManufacturingFundamentals+**, **EngineeringQuality+** (QualityAssurance+
+  renamed: ETI/EIN/ESI quality courses; survey in `EngineeringQualityPlus\docs\sources\COURSE-SURVEY.md`, plan after Ron's guides)
+  and **FluidMechanics+** (owns hydraulics and pneumatics). Guide requests for all of them: `MANUFACTURING-GUIDE-REQUESTS.md`.
+- **`RoboticsPlus\`** — **Robotics+** (Ron, 2026-12-02; identity `DeanEaglin.Robotics`, Store ID 9MWB1TX4NMVJ,
+  https://apps.microsoft.com/detail/9MWB1TX4NMVJ; **free**): the **robotics-specific** courses only (Ron) — **Part I · Fundamentals
+  of Robotics** (ETS1603C, 9 colleges; ETS1603, ETS2540C), **Part II · Industrial Robot Applications** (ETS2604/2604C/2604L,
+  ETS2606C, ETS1633C), **Part III · Robot Platforms, Sensing and Simulation** (ETS2676, the Robotics and Simulation CCC 07–08); more
+  Parts may come. A 3D robot cell with a teach pendant, programs in a **vendor-neutral** language (DSC's lab is mostly UR) checked
+  by running them; the small robot in a **C-like language with a Python version in a note block**; **all three Parts before 1.0**;
+  safety review on every batch; reviewers Sam Ajlani and Wayne Sharp expected. **Phase 0 (the plan) 2026-12-02**, Ron answered all
+  ten questions the same day; private repo `github.com/reaglin/RoboticsPlus`. ⚠️ Ron: read the topic list. **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
