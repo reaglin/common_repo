@@ -66,6 +66,17 @@ Overview ▸ **Start update** (wait ~10 s; a "Submission N" draft copies the liv
 
 ## Things that went wrong once
 
+- (2026-12-02) Several 2.0 uploads: the search-terms box of a live listing was sometimes **empty** although 1.0 had keywords; read
+  `he-select` values before assuming they carried over.
+- (2026-12-02) Uploading screenshots one after another through the tabpanel's empty input, one of ten was silently dropped. Check
+  the order afterwards: each `img` in the tabpanel is a data URL, and `src.length*3/4` is the file size + ~18 bytes — compare with
+  the files on disk, then re-seat slots through their own hidden inputs (image ref + 1) to restore the order.
+- (2026-12-02) Replacing an existing slot's image (its hidden input) drops that slot's caption: re-caption every replaced slot.
+- (2026-12-02) Features in a live listing: focus each input by script (`input[type=text]`[i]`.focus(); .select()`) and type over
+  it; then `Tab Tab Return shift+Tab shift+Tab` from the last to add more.
+- (2026-12-02) IARC by script: `document.querySelector('input[name="question#1193"][value="2629"]').click()` (Yes to online
+  content) etc.; the sub-questions 775/789/817/805 appear only after 1193 Yes. The terms box is at the summary page's foot.
+
 - A file upload of ten screenshots in one call kept one.
 - Caption dialogs opened in quick succession: some never opened, the typed text went nowhere and an OK click landed in
   another field. One dialog per step, `find` its textbox and OK refs, wait 2 s after OK.
