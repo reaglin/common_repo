@@ -953,6 +953,14 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   **Instrumentation+ is the model** (`ScreenFit`, tested at 1280 × 680); it moves into `Eaglin.Learning.Wpf` (Learning Core plan
   W.14, `PLUSBOOK-FEATURES.md` item 12). Books in development meet it before their first release; published books with their
   next version. A row W.14 in every PlusBook's plan.
+- **W.13b, where each outcome is met** (Ron, 2026-12-03: "in the Book Outcomes, we should note if the outcome is met with another book, a later module, planned for {book/part}, included … You could use that code mf=ManufacturingFundamentals+, plc = PLC+, c=Circuits+ to denote if met in another book."): `OUTCOMES.md` marks each guide outcome as met here, in module `M24`, in
+  another book (`plc:M5`), `planned: mf/Part V`, or left to the course; the book codes are in `LearningCore\docs\OUTCOME-MAP.md`.
+- **W.16, a Feedback tab** (Ron, 2026-12-03: *"We are going to give feedback its own tab … We want to encourage feedback. We will only give
+  feedback back to the program that has been addressed and it can simply be opening a page from the website that is a summary of feedback
+  and resolution. (We want to keep it simple)"*): the tab holds Send feedback about this page and opens softwareplus.ai's page of what was
+  changed from feedback and in which version (SoftwarePlus plan 9.9). Most books now enter **continuous improvement** from feedback.
+- **W.17, the start-up fix into the Learning Core** (Robotics+'s `docs/STARTUP-PERFORMANCE.md`), done when the next program is prepared
+  for release (Ron, 2026-12-03).
 - **W.15, a splash screen while the book loads** (Ron, 2026-12-03: *"a lightweight screen that pops up when the user runs the program … The
   screen would disappear when the main screen is complete"*; *"we will add to all new versions of existing and all future PlusBooks. We will
   also need a good PlusBook logo"*): WPF's own `SplashScreen`, shown at once, closed when the first window has rendered (or before a start-up
