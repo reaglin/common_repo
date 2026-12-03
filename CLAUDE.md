@@ -939,6 +939,12 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   **Instrumentation+ is the model** (`ScreenFit`, tested at 1280 × 680); it moves into `Eaglin.Learning.Wpf` (Learning Core plan
   W.14, `PLUSBOOK-FEATURES.md` item 12). Books in development meet it before their first release; published books with their
   next version. A row W.14 in every PlusBook's plan.
+- **W.15, a splash screen while the book loads** (Ron, 2026-12-03: *"a lightweight screen that pops up when the user runs the program … The
+  screen would disappear when the main screen is complete"*; *"we will add to all new versions of existing and all future PlusBooks. We will
+  also need a good PlusBook logo"*): WPF's own `SplashScreen`, shown at once, closed when the first window has rendered (or before a start-up
+  error); the book's color and mark, "Loading the book…" and **the PlusBook logo** (candidates for Ron). **Robotics+ is the model**; the helper
+  moves into `Eaglin.Learning.Wpf` (Learning Core plan W.15, `PLUSBOOK-FEATURES.md` item 13). Every published PlusBook adds it with its next
+  version, every new one has it from its first. A row W.15 in every PlusBook's plan.
 
 | PlusBook | W.13 (2026-11-30) |
 |---|---|
