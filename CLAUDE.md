@@ -491,7 +491,9 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   lock-in), one G-code engine for CNC and printers, a teaching slicer. Pilot **Module 6, Lockout/tagout**. **Phase 0 (the plan) 2026-12-03**,
   28 guides in `docs/sources/`; Ron answered the twelve questions the same day (his defaults but 1, 9, 10): all four Parts before 1.0, a
   safety review on every batch, reviewers each review several Parts (⚠️ Ron: their names, plan 0.7). Private repo
-  `github.com/reaglin/ManufacturingFundamentalsPlus`. Next: the trials (the lockout bench and the drawing viewer). **Start with its `CLAUDE.md`.**
+  `github.com/reaglin/ManufacturingFundamentalsPlus`. **Part V · Areas of Manufacturing** after the first publication (Ron, 2026-12-03: an overview of the requirements of each field —
+  aerospace, semiconductor, medical, …; Modules 81–100, free; plan phase 9). Next: the trials (the lockout bench and the drawing viewer).
+  **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
   close to it **on the cochlea** (range, gap and spacing in mm along the inner ear, Greenwood map — Ron: near means
@@ -954,7 +956,8 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
 - **W.15, a splash screen while the book loads** (Ron, 2026-12-03: *"a lightweight screen that pops up when the user runs the program … The
   screen would disappear when the main screen is complete"*; *"we will add to all new versions of existing and all future PlusBooks. We will
   also need a good PlusBook logo"*): WPF's own `SplashScreen`, shown at once, closed when the first window has rendered (or before a start-up
-  error); the book's color and mark, "Loading the book…" and **the PlusBook logo** (candidates for Ron). **Robotics+ is the model**; the helper
+  error); the book's color and mark, "Loading the book…" and **the PlusBook logo**: **candidate B** (Ron, 2026-12-03), an open book on a tile with the amber "+" at its
+  upper right, in `LearningCore\branding\plusbook-logo\candidate-B\`. **Robotics+ is the model**; the helper
   moves into `Eaglin.Learning.Wpf` (Learning Core plan W.15, `PLUSBOOK-FEATURES.md` item 13). Every published PlusBook adds it with its next
   version, every new one has it from its first. A row W.15 in every PlusBook's plan.
 
