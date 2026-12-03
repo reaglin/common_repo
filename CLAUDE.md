@@ -492,7 +492,7 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   28 guides in `docs/sources/`; Ron answered the twelve questions the same day (his defaults but 1, 9, 10): all four Parts before 1.0, a
   safety review on every batch, reviewers each review several Parts (⚠️ Ron: their names, plan 0.7). Private repo
   `github.com/reaglin/ManufacturingFundamentalsPlus`. **Part V · Areas of Manufacturing** after the first publication (Ron, 2026-12-03: an overview of the requirements of each field —
-  aerospace, semiconductor, medical, …; Modules 81–100, free; plan phase 9). Next: the trials (the lockout bench and the drawing viewer).
+  aerospace, semiconductor, medical, …; Modules 81–100, free; plan phase 9). **Phase 1 (the engine trial) built 2026-12-03**: the lockout bench (five machines, 22 named mistakes cited to 1910.147), the plant walk (hazards cited to 29 CFR 1910), the drawing engine (views from CSG solids, sections, isometric, dimensions and tolerance stacks) and the reading check; 248 tests; UX review fixed; ⚠️ Ron: trial round 1 (`manual-test	rials\MfTrial.exe`). Next: phase 2, the window.
   **Start with its `CLAUDE.md`.**
 - **`TinnitusPlus\`** — **Tinnitus+** (Ron, 2026-11-11; renamed from tinnitusStop the same day; claim: may help, no guarantee): Ron's tinnitus experiment.
   Part 1 finds the ringing's frequency (move a tone until it matches; several per profile); part 2 plays tones
