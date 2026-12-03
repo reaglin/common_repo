@@ -959,7 +959,7 @@ PlusBooks. Getting the features correct early will save us a lot of work later d
   error); the book's color and mark, "Loading the book…" and **the PlusBook logo**: **candidate B** (Ron, 2026-12-03), an open book on a tile with the amber "+" at its
   upper right, in `LearningCore\branding\plusbook-logo\candidate-B\`. **Robotics+ is the model**; the helper
   moves into `Eaglin.Learning.Wpf` (Learning Core plan W.15, `PLUSBOOK-FEATURES.md` item 13). Every published PlusBook adds it with its next
-  version, every new one has it from its first. A row W.15 in every PlusBook's plan.
+  version, every new one has it from its first. A row W.15 in every PlusBook's plan. **Feedback within 3 seconds** (Ron, 2026-12-03: "A user will typically wait 3 seconds when launching a program for some form of feedback. Any more than that then they will likely try to load it again. The form of feedback is not as important as simply having something to indicate to them that the program is loading."): the splash, or any first screen, appears well within 3 s of launch, cold launches included; then the load is shortened or hidden behind the learner screen (Ron: "bring up the opening screen faster so that the user is occupied with logging in or creating themselves as a user").
 
 | PlusBook | W.13 (2026-11-30) |
 |---|---|
