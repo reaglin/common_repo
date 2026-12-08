@@ -14,6 +14,7 @@ Start a session here when the work spans more than one app.
 | `NaViViewer\` | `com.eaglin.naviviewer` | 1.0 (6) submitted to Production | |
 | `PunchMonkey\` | `com.eaglin.punchmonkey` (+ `.designer`) | 1.22 (22) built, upload pending | two apps over one core; server is `PunchMonkeyServer\` |
 | `AppOpenerAndTimer\` | `com.eaglin.appopenerandtimer` | in development (net9.0, not yet on Play) | |
+| `TinnitusPlus` (`src/TinnitusPlus.Mobile`) | `com.eaglin.tinnitusplus` | 0.1 (1) first build 2026-12-08: sound check only (plan 3.1a), not yet on Play | the Windows Tinnitus+ on the same Core; Play steps are its plan 3.3 |
 
 Non-Play repos here: `PunchMonkeyServer` (Blazor server + privacy-policy pages for all apps),
 `CIATLE*`, `PreseMaker`, `SeaGit`, `ValidationCodeManager`, `WindowsFormManager`, `reaglin`.
