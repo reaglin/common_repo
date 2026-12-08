@@ -472,6 +472,8 @@ eview\`); 130 tests. **Phase 3 (the ladder editor) built 2026-11-04**: "My progr
   **IndustrialAutomation+**, **Microcontrollers+**, **ManufacturingFundamentals+**, **EngineeringQuality+** (QualityAssurance+
   renamed: ETI/EIN/ESI quality courses; survey in `EngineeringQualityPlus\docs\sources\COURSE-SURVEY.md`, plan after Ron's guides)
   and **FluidMechanics+** (owns hydraulics and pneumatics). Guide requests for all of them: `MANUFACTURING-GUIDE-REQUESTS.md`.
+  **ArtificialIntelligence+** (Ron, 2026-12-08): a PlusBook **in the queue**; Ron provides its guidelines later. Nothing started:
+  no name reserved, no repo, no plan until his guidelines arrive.
 - **`RoboticsPlus\`** — **Robotics+** (Ron, 2026-12-02; identity `DeanEaglin.Robotics`, Store ID 9MWB1TX4NMVJ,
   https://apps.microsoft.com/detail/9MWB1TX4NMVJ; **free**): the **robotics-specific** courses only (Ron) — **Part I · Fundamentals
   of Robotics** (ETS1603C, 9 colleges; ETS1603, ETS2540C), **Part II · Industrial Robot Applications** (ETS2604/2604C/2604L,
