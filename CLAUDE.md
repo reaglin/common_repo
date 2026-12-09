@@ -20,7 +20,7 @@ effort is going and will say what to keep (Ron, 2026-12-09).
 
 1. **Complete and publish ManufacturingFundamentals+**: address its `REVIEW_NOTES.md`, check the program, Ron's
    manual-test, then prepare the release.
-2. **ArtificialIntelligence+**: define its scope (a requested PlusBook) and start work on it.
+2. **ArtificialIntelligence+**: Phase 0 plan approved (2026-12-09), name reserved; ready for Claude Code Phases 1–9.
 3. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
 
 **Every release on the new Learning Core (3.x) is numbered 3.x.x.x** (Ron, 2026-12-09).
@@ -70,10 +70,10 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `RoboticsPlus\` | Robotics+ | ETS1603C, ETS2604… 1.0.0 submitted 2026-12-03 |
 | `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. All Parts written; QA audit fixed; 3.0.0 awaits Ron's round 22 |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
+| `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). Name reserved; Phase 0 plan approved 2026-12-09 |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
-hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md`;
-ArtificialIntelligence+ waits for Ron's guidelines. Hydrology+ set aside.
+hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md`. Hydrology+ set aside.
 
 ## Index: Android / Google Play apps (.NET MAUI)
 
