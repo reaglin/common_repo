@@ -7,6 +7,8 @@
 !maui_publish_to_google_play_guide.html
 !USABILITY-CHECKLIST.md
 !RELEASES.md
+!docs/
+!docs/**
 !.claude/
 .claude/*
 !.claude/PLAYSTORE.md
