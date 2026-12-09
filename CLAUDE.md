@@ -68,7 +68,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `CircuitsPlus\` | Circuits+ | EET1015/1021, EGN3373. 2.0.0 prepared (first release) |
 | `InstrumentationPlus\` | Instrumentation+ | ETM1010C, ETS15xx. 2.0.0 prepared (first release) |
 | `RoboticsPlus\` | Robotics+ | ETS1603C, ETS2604… 1.0.0 submitted 2026-12-03 |
-| `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. All Parts written; on Learning Core 3.1.1 |
+| `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. All Parts written; QA audit fixed; 3.0.0 awaits Ron's round 22 |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
