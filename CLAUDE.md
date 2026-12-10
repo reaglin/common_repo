@@ -74,6 +74,8 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
 hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md`. Hydrology+ set aside.
+**Cybersecurity+** queued (Ron, 2026-12-10): applied, Florida `CET`/`CTS` courses, Unix/Linux taught inside the book; first step
+the guide survey and requests, `CYBERSECURITY-GUIDE-REQUESTS.md`.
 
 ## Index: Android / Google Play apps (.NET MAUI)
 
