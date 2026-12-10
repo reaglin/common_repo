@@ -58,7 +58,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `PythonPlus\` | PythonProgramming+ | EGN3214, CPython inside (renamed from Python+ for the PSF). 1.0.0 live; 2.0.0 prepared |
 | `DataStructuresPlus\` | DataStructures+ | COP3530 in Python/JavaScript. 1.0.0 live; 2.0.0 prepared |
 | `WebDevelopmentPlus\` | WebDevelopment+ | COP4813/COP4834, WebView2. 1.0.0 live; 2.0.0 prepared |
-| `CollegeAlgebraPlus\` | CollegeAlgebra+ | MAC1105 (+ Part I foundations). 2.0.0 prepared |
+| `CollegeAlgebraPlus\` | CollegeAlgebra+ | MAC1105 (+ Part I foundations). 2.0.0 live; 3.0.0 submitted 2026-12-10, in certification |
 | `HumanAnatomyPlus\` | HumanAnatomy+ | BSC1085/1086. 1.0.0 live; 2.0.0 prepared (Part II add-on) |
 | `GeneralChemistryPlus\` | GeneralChemistry+ | CHM2045/2046. 1.0.0 live; 2.0.0 prepared |
 | `AccountingPlus\` | Accounting+ | ACG2021/2071. 1.0.0 live; 2.0.0 prepared (Part II add-on) |
