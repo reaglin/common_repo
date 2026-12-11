@@ -30,9 +30,9 @@
 | [PhysicsPlus](./PhysicsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `5fae1e6` | 9 / 9 | 21 / 21 | 11 / 11 | 41 / 41 | Pending | Round 1 complete |
 | [PythonPlus](./PythonPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `30b1034` | 5 / 5 | 20 / 20 | 12 / 12 | 37 / 37 | Pending | Round 1 complete (0 PSF leaks) |
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | [Done (102 · 16/16 written)](./CircuitsPlus/docs/RESOURCES.md) (`a818e1b`) | Round 1 complete |
-| [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Pending | Round 1 complete |
+| [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | [Done (105 · 21/21 written)](./InstrumentationPlus/docs/RESOURCES.md) (`cfb0c27`) | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Pending | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **8 / 16 PlusBooks (1,235)** | **9 verified fixed** |
+| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **9 / 16 PlusBooks (1,340)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
