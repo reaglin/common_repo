@@ -35,6 +35,9 @@ Never guess state adoption status or code identifiers. Verify current official s
 
 ## 3. Collect & Archive Authoritative Standards (`docs/standards/`)
 
+**Start from the shared link registry** [`references/state-standards-links.md`](./references/state-standards-links.md) (Ron, 2026-12-11): every state's official standards pages by subject, kept for all the K–12 PlusBooks. Re-check the links you use and add new ones there.
+
+
 Inside the target PlusBook repository (or during Phase 0 planning before repo creation), produce:
 
 1. **`docs/standards/STATE-STANDARDS-SURVEY.md`:**
