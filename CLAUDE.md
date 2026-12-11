@@ -170,7 +170,8 @@ W.n in every book's plan, added to published books with their next version and t
 - **Every PlusBook is a Course Resource on floridacourserepo.com for every course it can serve** (Ron, 2026-12-11: *"The
   PlusBooks are resources for a large number of courses in the FloridaCourseRepo.com - these should be added in every case as
   a resource on the site whenever they can be used as a resource."*). Each book's softwareplus.ai page is listed on the courses
-  in its outcome map and on related catalog courses (those open "Developed for <course> with application to this course").
+  in its outcome map and on related catalog courses (those open "Developed for <course> with application to this course"); a course may list
+  several books.
   The list is `CIATLE-REPO\Tools\resources\plusbooks.json`; `python resources\plusbook_listings.py check` / `apply` (from
   `CIATLE-REPO\Tools`). Checked at every release (`plusbook-release` go-live step 7) and monthly by the Task Scheduler task
   "FCR PlusBook listings (monthly)" (report in `CIATLE-REPO\Tools\logs\`). A new book gets its entry when it is written.
