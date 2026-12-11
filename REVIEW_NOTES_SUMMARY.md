@@ -21,7 +21,7 @@
 | [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | [Done (92 · 16/16)](./DataStructuresPlus/docs/RESOURCES.md) (`256024e`) | Round 1 complete |
 | [GeneralChemistryPlus](./GeneralChemistryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `f8f6eca` | 8 / 8 | 32 / 32 | 6 / 6 | 46 / 46 | [Done (149 · 26/26)](./GeneralChemistryPlus/docs/RESOURCES.md) (`f7ecce5`) | Round 1 complete |
 | [HumanAnatomyPlus](./HumanAnatomyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `7984f46` | 10 / 10 | 20 / 20 | 4 / 4 | 34 / 34 | [Done (188 · 30/30)](./HumanAnatomyPlus/docs/RESOURCES.md) (`ed2b3e3`) | Round 1 complete |
-| [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | Pending | Round 1 complete |
+| [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | [Done (102 · 22/22)](./MusicTheoryPlus/docs/RESOURCES.md) (`4368921`) | Round 1 complete |
 | [BMPTrains](./BMPTrains/REVIEW_NOTES.md) | Desktop (WinForms / .NET 4.8) | `bmpfast-review (R2)` | 2026-12-05 | `fc2b190` | 7 / 10 | 9 / 9 | 8 / 8 | 24 / 27 | N/A | Round 2: 3 fixed, 5 partial |
 | [BMPFast_V2](./BMPFast_V2/REVIEW_NOTES.md) | Desktop (WPF / .NET 10) + v1/v2 Parity | `bmpfast-review (R2)` | 2026-12-05 | `0ff0779` | 3 / 6 | 10 / 13 | 6 / 6 | 19 / 25 | N/A | Round 2: 6 fixed, 4 partial |
 | [LearningCore](./LearningCore/REVIEW_NOTES.md) | Shared Library (13 NuGet packages / .NET 10) | `4-pillar audit (R1)` | 2026-12-05 | `a1ed2e5` | 17 / 17 | 36 / 36 | 12 / 12 | 65 / 65 | N/A | Round 1 complete (high cross-book leverage) |
@@ -32,7 +32,7 @@
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | [Done (102 · 16/16 written)](./CircuitsPlus/docs/RESOURCES.md) (`a818e1b`) | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | [Done (105 · 21/21 written)](./InstrumentationPlus/docs/RESOURCES.md) (`cfb0c27`) | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | [Done (334 · 79/79)](./ManufacturingFundamentalsPlus/docs/RESOURCES.md) (`54dc71b`) | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **10 / 16 PlusBooks (1,674)** | **9 verified fixed** |
+| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **11 / 16 PlusBooks (1,776)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
