@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import datetime
+import http.cookiejar
 import json
 import re
 import sys
@@ -265,11 +266,14 @@ def parse_established_year(val: Any) -> int | None:
 def check_http_url(url: str, timeout: float = 12.0) -> tuple[str, int | None, str]:
     """Return (status_kind, http_code, detail) where status_kind in {'ok', 'warn', 'error'}."""
     headers = {"User-Agent": USER_AGENT, "Accept": "text/html,application/json,*/*;q=0.8"}
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())
+    )
 
     def _attempt(method: str) -> tuple[str, int | None, str]:
         req = urllib.request.Request(url, headers=headers, method=method)
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            with opener.open(req, timeout=timeout) as resp:
                 code = resp.getcode()
                 if method == "GET":
                     resp.read(256)
@@ -288,7 +292,9 @@ def check_http_url(url: str, timeout: float = 12.0) -> tuple[str, int | None, st
     if kind == "ok":
         return (kind, code, detail)
     if code in {400, 403, 405, 406, 500, 501} or code is None:
-        return _attempt("GET")
+        kind, code, detail = _attempt("GET")
+        if kind == "error" and code is None:
+            kind, code, detail = _attempt("GET")
     return (kind, code, detail)
 
 
@@ -550,7 +556,7 @@ def validate_resources(
     if check_links:
         unique_urls = list(urls_to_check.keys())
         link_stats["checked"] = len(unique_urls)
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
             http_futures = {pool.submit(check_http_url, u): u for u in unique_urls}
             for fut in concurrent.futures.as_completed(http_futures):
                 u = http_futures[fut]
