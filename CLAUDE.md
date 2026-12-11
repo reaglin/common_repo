@@ -53,7 +53,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 
 | Repo | Product | Courses · now |
 |---|---|---|
-| `PLCPlus\` | PLC+ | PLC programming with simulated machines (Store ID 9NK6K23SSR27). 2.0.0 live; 3.0.0.0 (Learning Core 3.x) to publish soon |
+| `PLCPlus\` | PLC+ | PLC programming with simulated machines (Store ID 9NK6K23SSR27). 2.0.0 live; next 3.1.0.0, waits for the Resources tab (W.19) |
 | `AppliedDatabasePlus\` | AppliedDatabase+ | COP4708/4709, SQLite inside. 1.2.0 live; 2.0.0 prepared |
 | `PythonPlus\` | PythonProgramming+ | EGN3214, CPython inside (renamed from Python+ for the PSF). 1.0.0 live; 2.0.0 prepared |
 | `DataStructuresPlus\` | DataStructures+ | COP3530 in Python/JavaScript. 1.0.0 live; 2.0.0 prepared |
