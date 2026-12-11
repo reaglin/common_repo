@@ -19,5 +19,13 @@ Example: HumanAnatomy+ 1.0.0, 2026-11-27 (SoftwarePlus commit "HumanAnatomy+ 1.0
 6. **Records:** `..\RELEASES.md` (Approved date — "by <date>" when Ron only noticed it later — and Status "Live — no changes";
    the previous version Superseded), the book's plan row and `CLAUDE.md`, the portfolio `..\CLAUDE.md` entry, `STORE-SUBMISSION.md`
    §12 boxes ☑.
-7. **Ron:** Help ▸ Check for a new version in the Store copy; for a paid Part, the promotional codes for reviewers
+7. **floridacourserepo.com Course Resources** (portfolio rule, Ron, 2026-12-11): the book is listed as a resource on every
+   course it serves. In `CIATLE-REPO\Tools\resources\plusbooks.json`: the book's entry exists (a new book gets one: page,
+   title, summary saying who offers it and what is free or $14.99, `developedFor`, `mapped` = its outcome map's courses,
+   `related` = other catalog courses it serves); its summary still matches the release (paid Parts, what it covers); new
+   outcome-map courses added. Then from `CIATLE-REPO\Tools`: `python resources\plusbook_listings.py check --book "<Name>"`, and
+   `python resources\plusbook_listings.py apply --book "<Name>"` for what it reports. Commit `plusbooks.json` in CIATLE-REPO.
+   A changed summary needs the listings updated too: `POST /api/v1/resources` again with the same courses refreshes them
+   (`Tools\RESOURCE_API.md`).
+8. **Ron:** Help ▸ Check for a new version in the Store copy; for a paid Part, the promotional codes for reviewers
    (`..\LearningCore\docs\REVIEWER-RECRUITING.md`) and a test purchase and refund.
