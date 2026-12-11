@@ -291,7 +291,7 @@ def check_http_url(url: str, timeout: float = 12.0) -> tuple[str, int | None, st
     kind, code, detail = _attempt("HEAD")
     if kind == "ok":
         return (kind, code, detail)
-    if code in {400, 403, 405, 406, 500, 501} or code is None:
+    if code in {400, 403, 404, 405, 406, 500, 501} or code is None:
         kind, code, detail = _attempt("GET")
         if kind == "error" and code is None:
             kind, code, detail = _attempt("GET")

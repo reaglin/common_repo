@@ -14,7 +14,7 @@
 | Repository | Type | Skill / Round | Last Reviewed | Report Commit | Critical (Open/Tot) | Major (Open/Tot) | Minor (Open/Tot) | Open / Total | References | Notes |
 |---|---|---|---|---|---:|---:|---:|---:|---|---|
 | [AccountingPlus](./AccountingPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `d60cf64` | 6 / 6 | 25 / 25 | 14 / 14 | 45 / 45 | [Done (173 · 30/30)](./AccountingPlus/docs/RESOURCES.md) (`cacfadb`) | Round 1 complete |
-| [AppliedDatabasePlus](./AppliedDatabasePlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `bbaac1a` | 11 / 11 | 21 / 21 | 6 / 6 | 38 / 38 | Pending | Round 1 complete |
+| [AppliedDatabasePlus](./AppliedDatabasePlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `bbaac1a` | 11 / 11 | 21 / 21 | 6 / 6 | 38 / 38 | [Done (174 · 31/31)](./AppliedDatabasePlus/docs/RESOURCES.md) (`7c92b4e`) | Round 1 complete |
 | [CollegeAlgebraPlus](./CollegeAlgebraPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `c53a383` | 12 / 12 | 17 / 17 | 5 / 5 | 34 / 34 | Pending | Round 1 complete |
 | [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | Pending | Round 1 complete |
 | [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | Pending | Round 1 complete |
@@ -31,7 +31,7 @@
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | Pending | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Pending | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Pending | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (18 repos)** | | | | | **153 / 159** | **368 / 371** | **142 / 142** | **663 / 672** | **2 / 15 PlusBooks (361)** | **9 verified fixed** |
+| **Total (18 repos)** | | | | | **153 / 159** | **368 / 371** | **142 / 142** | **663 / 672** | **3 / 15 PlusBooks (535)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
