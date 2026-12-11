@@ -18,7 +18,7 @@
 | [ArtificialIntelligencePlus](./ArtificialIntelligencePlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-11 | `808228b` | 8 / 8 | 22 / 22 | 15 / 15 | 45 / 45 | Pending | Round 1 complete (100 modules, 6 Parts) |
 | [CollegeAlgebraPlus](./CollegeAlgebraPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `c53a383` | 12 / 12 | 17 / 17 | 5 / 5 | 34 / 34 | [Done (154 · 28/28)](./CollegeAlgebraPlus/docs/RESOURCES.md) (`d8968a7`) | Round 1 complete |
 | [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | [Done (203 · 41/41)](./CollegeCalculusPlus/docs/RESOURCES.md) (`c78228f`) | Round 1 complete |
-| [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | Pending | Round 1 complete |
+| [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | [Done (92 · 16/16)](./DataStructuresPlus/docs/RESOURCES.md) (`256024e`) | Round 1 complete |
 | [GeneralChemistryPlus](./GeneralChemistryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `f8f6eca` | 8 / 8 | 32 / 32 | 6 / 6 | 46 / 46 | Pending | Round 1 complete |
 | [HumanAnatomyPlus](./HumanAnatomyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `7984f46` | 10 / 10 | 20 / 20 | 4 / 4 | 34 / 34 | [Done (188 · 30/30)](./HumanAnatomyPlus/docs/RESOURCES.md) (`ed2b3e3`) | Round 1 complete |
 | [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | Pending | Round 1 complete |
@@ -32,7 +32,7 @@
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | [Done (102 · 16/16 written)](./CircuitsPlus/docs/RESOURCES.md) (`a818e1b`) | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Pending | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Pending | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **6 / 16 PlusBooks (994)** | **9 verified fixed** |
+| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **7 / 16 PlusBooks (1,086)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
