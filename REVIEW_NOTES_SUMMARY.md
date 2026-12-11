@@ -27,12 +27,12 @@
 | [LearningCore](./LearningCore/REVIEW_NOTES.md) | Shared Library (13 NuGet packages / .NET 10) | `4-pillar audit (R1)` | 2026-12-05 | `a1ed2e5` | 17 / 17 | 36 / 36 | 12 / 12 | 65 / 65 | N/A | Round 1 complete (high cross-book leverage) |
 | [RoboticsPlus](./RoboticsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `e5e02a8` | 8 / 8 | 20 / 20 | 8 / 8 | 36 / 36 | Pending | Round 1 complete |
 | [WebDevelopmentPlus](./WebDevelopmentPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `0e546e0` | 8 / 8 | 22 / 22 | 8 / 8 | 38 / 38 | Pending | Round 1 complete |
-| [PhysicsPlus](./PhysicsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `5fae1e6` | 9 / 9 | 21 / 21 | 11 / 11 | 41 / 41 | Pending | Round 1 complete |
+| [PhysicsPlus](./PhysicsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `5fae1e6` | 9 / 9 | 21 / 21 | 11 / 11 | 41 / 41 | [Done (311 · 72/72)](./PhysicsPlus/docs/RESOURCES.md) (`9694f97`) | Round 1 complete |
 | [PythonPlus](./PythonPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `30b1034` | 5 / 5 | 20 / 20 | 12 / 12 | 37 / 37 | Pending | Round 1 complete (0 PSF leaks) |
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | [Done (102 · 16/16 written)](./CircuitsPlus/docs/RESOURCES.md) (`a818e1b`) | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | [Done (105 · 21/21 written)](./InstrumentationPlus/docs/RESOURCES.md) (`cfb0c27`) | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | [Done (334 · 79/79)](./ManufacturingFundamentalsPlus/docs/RESOURCES.md) (`54dc71b`) | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **11 / 16 PlusBooks (1,776)** | **9 verified fixed** |
+| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **12 / 16 PlusBooks (2,087)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
