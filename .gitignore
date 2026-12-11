@@ -3,6 +3,8 @@
 *
 !.gitignore
 !CLAUDE.md
+!GEMINI.md
+!REVIEW_NOTES_SUMMARY.md
 !README.md
 !maui_publish_to_google_play_guide.html
 !USABILITY-CHECKLIST.md
@@ -14,4 +16,8 @@
 !.claude/PLAYSTORE.md
 !.claude/skills/
 !.claude/skills/**
+!.agents/
+.agents/*
+!.agents/skills/
+!.agents/skills/**
 # never: brevo-info.txt (credentials), .claude/settings.local.json (machine-local), app repos
