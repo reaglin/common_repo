@@ -1,6 +1,6 @@
 # Portfolio Review Notes Summary
 
-**Last updated:** 2026-12-09
+**Last updated:** 2026-12-11
 **Purpose:** Master tracker of QA, UI/UX, domain/math, and parity reviews across repositories in `C:\Users\Ron\Source\repos\`. Update checkboxes (`[x]`) and status/commit notes as issues are fixed and re-verified.
 
 ## Status Legend
@@ -11,27 +11,27 @@
 
 ## Reviewed Repositories Dashboard
 
-| Repository | Type | Skill / Round | Last Reviewed | Report Commit | Critical (Open/Tot) | Major (Open/Tot) | Minor (Open/Tot) | Open / Total | Notes |
-|---|---|---|---|---|---:|---:|---:|---:|---|
-| [AccountingPlus](./AccountingPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `d60cf64` | 6 / 6 | 25 / 25 | 14 / 14 | 45 / 45 | Round 1 complete |
-| [AppliedDatabasePlus](./AppliedDatabasePlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `bbaac1a` | 11 / 11 | 21 / 21 | 6 / 6 | 38 / 38 | Round 1 complete |
-| [CollegeAlgebraPlus](./CollegeAlgebraPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `c53a383` | 12 / 12 | 17 / 17 | 5 / 5 | 34 / 34 | Round 1 complete |
-| [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | Round 1 complete |
-| [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | Round 1 complete |
-| [GeneralChemistryPlus](./GeneralChemistryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `f8f6eca` | 8 / 8 | 32 / 32 | 6 / 6 | 46 / 46 | Round 1 complete |
-| [HumanAnatomyPlus](./HumanAnatomyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `7984f46` | 10 / 10 | 20 / 20 | 4 / 4 | 34 / 34 | Round 1 complete |
-| [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | Round 1 complete |
-| [BMPTrains](./BMPTrains/REVIEW_NOTES.md) | Desktop (WinForms / .NET 4.8) | `bmpfast-review (R2)` | 2026-12-05 | `fc2b190` | 7 / 10 | 9 / 9 | 8 / 8 | 24 / 27 | Round 2: 3 fixed, 5 partial |
-| [BMPFast_V2](./BMPFast_V2/REVIEW_NOTES.md) | Desktop (WPF / .NET 10) + v1/v2 Parity | `bmpfast-review (R2)` | 2026-12-05 | `0ff0779` | 3 / 6 | 10 / 13 | 6 / 6 | 19 / 25 | Round 2: 6 fixed, 4 partial |
-| [LearningCore](./LearningCore/REVIEW_NOTES.md) | Shared Library (13 NuGet packages / .NET 10) | `4-pillar audit (R1)` | 2026-12-05 | `a1ed2e5` | 17 / 17 | 36 / 36 | 12 / 12 | 65 / 65 | Round 1 complete (high cross-book leverage) |
-| [RoboticsPlus](./RoboticsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `e5e02a8` | 8 / 8 | 20 / 20 | 8 / 8 | 36 / 36 | Round 1 complete |
-| [WebDevelopmentPlus](./WebDevelopmentPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `0e546e0` | 8 / 8 | 22 / 22 | 8 / 8 | 38 / 38 | Round 1 complete |
-| [PhysicsPlus](./PhysicsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `5fae1e6` | 9 / 9 | 21 / 21 | 11 / 11 | 41 / 41 | Round 1 complete |
-| [PythonPlus](./PythonPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `30b1034` | 5 / 5 | 20 / 20 | 12 / 12 | 37 / 37 | Round 1 complete (0 PSF leaks) |
-| [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | Round 1 complete |
-| [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Round 1 complete |
-| [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (18 repos)** | | | | | **153 / 159** | **368 / 371** | **142 / 142** | **663 / 672** | **9 verified fixed** |
+| Repository | Type | Skill / Round | Last Reviewed | Report Commit | Critical (Open/Tot) | Major (Open/Tot) | Minor (Open/Tot) | Open / Total | References | Notes |
+|---|---|---|---|---|---:|---:|---:|---:|---|---|
+| [AccountingPlus](./AccountingPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `d60cf64` | 6 / 6 | 25 / 25 | 14 / 14 | 45 / 45 | [Done (173 · 30/30)](./AccountingPlus/docs/RESOURCES.md) (`cacfadb`) | Round 1 complete |
+| [AppliedDatabasePlus](./AppliedDatabasePlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `bbaac1a` | 11 / 11 | 21 / 21 | 6 / 6 | 38 / 38 | Pending | Round 1 complete |
+| [CollegeAlgebraPlus](./CollegeAlgebraPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `c53a383` | 12 / 12 | 17 / 17 | 5 / 5 | 34 / 34 | Pending | Round 1 complete |
+| [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | Pending | Round 1 complete |
+| [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | Pending | Round 1 complete |
+| [GeneralChemistryPlus](./GeneralChemistryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `f8f6eca` | 8 / 8 | 32 / 32 | 6 / 6 | 46 / 46 | Pending | Round 1 complete |
+| [HumanAnatomyPlus](./HumanAnatomyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `7984f46` | 10 / 10 | 20 / 20 | 4 / 4 | 34 / 34 | [Done (188 · 30/30)](./HumanAnatomyPlus/docs/RESOURCES.md) (`ed2b3e3`) | Round 1 complete |
+| [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | Pending | Round 1 complete |
+| [BMPTrains](./BMPTrains/REVIEW_NOTES.md) | Desktop (WinForms / .NET 4.8) | `bmpfast-review (R2)` | 2026-12-05 | `fc2b190` | 7 / 10 | 9 / 9 | 8 / 8 | 24 / 27 | N/A | Round 2: 3 fixed, 5 partial |
+| [BMPFast_V2](./BMPFast_V2/REVIEW_NOTES.md) | Desktop (WPF / .NET 10) + v1/v2 Parity | `bmpfast-review (R2)` | 2026-12-05 | `0ff0779` | 3 / 6 | 10 / 13 | 6 / 6 | 19 / 25 | N/A | Round 2: 6 fixed, 4 partial |
+| [LearningCore](./LearningCore/REVIEW_NOTES.md) | Shared Library (13 NuGet packages / .NET 10) | `4-pillar audit (R1)` | 2026-12-05 | `a1ed2e5` | 17 / 17 | 36 / 36 | 12 / 12 | 65 / 65 | N/A | Round 1 complete (high cross-book leverage) |
+| [RoboticsPlus](./RoboticsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `e5e02a8` | 8 / 8 | 20 / 20 | 8 / 8 | 36 / 36 | Pending | Round 1 complete |
+| [WebDevelopmentPlus](./WebDevelopmentPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `0e546e0` | 8 / 8 | 22 / 22 | 8 / 8 | 38 / 38 | Pending | Round 1 complete |
+| [PhysicsPlus](./PhysicsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `5fae1e6` | 9 / 9 | 21 / 21 | 11 / 11 | 41 / 41 | Pending | Round 1 complete |
+| [PythonPlus](./PythonPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `30b1034` | 5 / 5 | 20 / 20 | 12 / 12 | 37 / 37 | Pending | Round 1 complete (0 PSF leaks) |
+| [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | Pending | Round 1 complete |
+| [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Pending | Round 1 complete |
+| [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Pending | Round 1 complete (first LC 3.1.1 audit) |
+| **Total (18 repos)** | | | | | **153 / 159** | **368 / 371** | **142 / 142** | **663 / 672** | **2 / 15 PlusBooks (361)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
