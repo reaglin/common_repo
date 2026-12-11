@@ -5,7 +5,9 @@ description: >-
   reputable YouTube videos, books, lab/topic equipment, simulations, OER,
   standards/datasheets, free software/datasets, audio/podcasts, and
   professional societies) for a PlusBook's modules, producing docs/resources.json
-  and docs/RESOURCES.md for the Resources tab (W.19).
+  and docs/RESOURCES.md for the Resources tab (W.19). Use when asked to "find
+  resources for", "create resource file for", "research resources for", or
+  build docs/RESOURCES.md / docs/resources.json for a PlusBook or module.
 ---
 
 # PlusBook External Resources Research Workflow (`W.19`)
