@@ -15,6 +15,7 @@
 |---|---|---|---|---|---:|---:|---:|---:|---|---|
 | [AccountingPlus](./AccountingPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `d60cf64` | 6 / 6 | 25 / 25 | 14 / 14 | 45 / 45 | [Done (173 · 30/30)](./AccountingPlus/docs/RESOURCES.md) (`cacfadb`) | Round 1 complete |
 | [AppliedDatabasePlus](./AppliedDatabasePlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `bbaac1a` | 11 / 11 | 21 / 21 | 6 / 6 | 38 / 38 | [Done (174 · 31/31)](./AppliedDatabasePlus/docs/RESOURCES.md) (`7c92b4e`) | Round 1 complete |
+| [ArtificialIntelligencePlus](./ArtificialIntelligencePlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-11 | `808228b` | 8 / 8 | 22 / 22 | 15 / 15 | 45 / 45 | Pending | Round 1 complete (100 modules, 6 Parts) |
 | [CollegeAlgebraPlus](./CollegeAlgebraPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `c53a383` | 12 / 12 | 17 / 17 | 5 / 5 | 34 / 34 | Pending | Round 1 complete |
 | [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | Pending | Round 1 complete |
 | [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | Pending | Round 1 complete |
@@ -31,7 +32,7 @@
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | Pending | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | Pending | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | Pending | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (18 repos)** | | | | | **153 / 159** | **368 / 371** | **142 / 142** | **663 / 672** | **3 / 15 PlusBooks (535)** | **9 verified fixed** |
+| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **3 / 16 PlusBooks (535)** | **9 verified fixed** |
 
 ## Pending Repositories Queue
 
@@ -52,8 +53,8 @@ Issues appearing across multiple repositories that can be resolved systematicall
 - **WPF event-listener, timer, and WinRT/native resource leaks:** `MainWindow` (`PreProcessInput` / static delegates) / `Reader` (WinRT `MediaSource` & `InMemoryRandomAccessStream`, unbounded `Heard`) across PlusBooks (`CircuitsPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `MusicTheoryPlus`, `DataStructuresPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, `WebDevelopmentPlus`, etc.); unstopped `DispatcherTimer`s in `ManufacturingFundamentalsPlus`; `MagnifierView` `DependencyPropertyDescriptor.AddValueChanged` in `InstrumentationPlus`; `RoutingWindow` / `LicenseManager` / `MachineFingerprint` / `PlotWindow` in `BMPFast_V2`.
 - **Startup `OnClosing` NRE, `StoreUpdates` unsaved edits, `Your course` navigation breaks, and `PopOut` margin/tooltip/Stretch bugs (PlusBooks):** Shared shell bugs appearing across `AccountingPlus`, `CircuitsPlus`, `CollegeAlgebraPlus`, `CollegeCalculusPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `ManufacturingFundamentalsPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, and `WebDevelopmentPlus` (`Your course` filtering breaks `Next ▸`/`Continue`/`ModuleStartButton`/`Glossary` in `PhysicsPlus`, `CircuitsPlus`, `InstrumentationPlus`, and `ManufacturingFundamentalsPlus`).
 - **Glossary auto-linking false hits, YAML apostrophe/comma-splitting, alias collisions & `status: draft` (PlusBooks):** Overly broad bare English terms/single-letter aliases (`A`, `I`, `N`, `c`, `f`, `h`, `y`, `X`, `@`, `At`, `COM`, `with`, `load`, `try`, `key`, `a`, `as`, `is`, `s`, `S`, `FOR`, `DO`, `IF`, `!`, `image`, `new`, `1`, `2` from `2,3-BPG`/`1,25-...` comma-splitting, `close`, `measure`, `step`, `top`, `path`, `balance`, `work`, `parts`, `chain`, `block`, `space`, `run`, `program`, `form`, `ground`, `turned`, `supports`, `source`, `release`, `scale`, `zone`), unquoted apostrophes in YAML `terms: [...]` collapsing key-term chips (`PhysicsPlus` 11 pages, `PythonPlus` 3 pages, `CircuitsPlus` 3 pages, `InstrumentationPlus` 3 pages — fixed in `LearningCore 3.1.1`), alphabetical `TryAdd` hijacks (`Beta particle` → `Electron`, `Heart sounds` → `S1`/`S2`, `Nest`/`Robot controller`/`Work cell`), and shipped 1.0/2.0 modules still marked `status: draft` (`AccountingPlus`, `CircuitsPlus`, `CollegeCalculusPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, `WebDevelopmentPlus`).
-- **Learning Core 3.x reading themes vs. book-local custom benches:** `ManufacturingFundamentalsPlus` (first LC 3.1.1 audit) shows that while LC 3.1.1 eliminates `\|` table corruption, `0,0` comma-splitting, `terms:` apostrophe splits, and `Reader`/`PreProcessInput` leaks, book-local benches/canvases (`Ui.cs`), `_workedBox`, `LearnerScreen`, and `ShellViewModel.Brush` still hardcode Light-mode colors that become unreadable under Dark/High Contrast reading themes.
-- **Paid/held-back Part leaks into `ReportsView`, `ShellViewModel` & `GlossaryPanel` (PlusBooks):** Locked/held-back Part II/IV checks or terms leaking into Hand in a report, totals, or Glossary (`HumanAnatomyPlus`, `MusicTheoryPlus`, `PhysicsPlus` 203 held-back terms, latent in `GeneralChemistryPlus` for 2.0.1).
+- **Learning Core 3.x reading themes vs. book-local custom benches & WPF `TabControl`/`Expander` foreground inheritance:** `ManufacturingFundamentalsPlus` (first LC 3.1.1 audit) shows that while LC 3.1.1 eliminates `\|` table corruption, `0,0` comma-splitting, `terms:` apostrophe splits, and `Reader`/`PreProcessInput` leaks, book-local benches/canvases (`Ui.cs`), `_workedBox`, `LearnerScreen`, and `ShellViewModel.Brush` still hardcode Light-mode colors that become unreadable under Dark/High Contrast reading themes; `ArtificialIntelligencePlus` (LC 3.1.1) themed all custom benches cleanly, yet Aero2 `TabControl` (`ItemTabs`) and `<Expander>` (`PlusBook Learning`) still reset `Foreground` to black, making every `Learn` tab and `"In this item"` band unreadable in Dark and High Contrast themes.
+- **Paid/held-back Part leaks into `ReportsView`, `ShellViewModel`, Learning Core 3 exports & `GlossaryPanel` (PlusBooks):** Locked/held-back Part II–VI checks, Study Guide, Gamify+ Deck, Quick Search, Daily Review, Portfolio/Certificate, or terms leaking (`HumanAnatomyPlus`, `MusicTheoryPlus`, `PhysicsPlus` 203 held-back terms, latent in `GeneralChemistryPlus` for 2.0.1, and `ArtificialIntelligencePlus` across 6 LC3/Report surfaces once real add-on IDs are added).
 - **Shared `Algebra.*` engine bugs (`CollegeAlgebraPlus` → `CollegeCalculusPlus`):** `Viewport.Ticks` infinite zoom loop, `GraphCheck.Shade` vertical line, `MathParser` recursion depth & `⁻¹` offset bug, `±` (`pm`) evaluation, `Steps.cs` `0 = 0` / `EmptySet` false positives.
 - **Shared `DomainCode` engine fixes & remaining shared items (`BMPTrains` ↔ `BMPFast_V2`):** Round 2 verified **fixed in both repos**: `LookupTable` upper-bound cliff & ROC `V2MaxRow = 98`, `Catchment.CalculateRequiredPTreatmentEfficiency`, `CalculateRunoffTotals()` + `TotalGWVolume = totalGW`, `Swale`/`TreeWell`/`Greenroof`/`Storage`/`MultipleBMP` core math, and 2-decimal `Meets()` precision. **Remaining shared items:** disabled catchments inside `CalculateRunoffTotals()`, uncapped `pond.Calculate(EffectiveResidenceTime)` in `RouteRetentionToWetDetention`, Detention `TreeWell` calling `CalculateGroundwaterDischarge()`, and `Strand` `c.PostArea` / M11 TD Allocation.
 - **Manual secret transfer requirement (`BMPTrains` & `BMPFast_V2`):** Gitignored `LicenseSecrets.cs` must still be copied manually onto any new build machine; Round 2 verified `BmpFast.Licensing.csproj` now auto-probes both `..\BMPTrains` and `..\reaglin\BMPTrains` and blocks placeholder Release builds.
@@ -894,4 +895,60 @@ Issues appearing across multiple repositories that can be resolved systematicall
 - [ ] `MF-m8` `[CODE]` Second-half `Manufacturing.Core` edge-case nits (`Materials`, `GCode`, `Slicing`)
 - [ ] `MF-m9` `[CODE]` `Manufacturing.Wpf` & `Manufacturing.App` minor input, canvas, scaling, and error-reporting nits
 - [ ] `MF-m10` `[CODE]` `WindowTests.Every_item_opens_on_every_tab_without_a_problem` takes >3 minutes on the 856-item sweep and retains stale `module-6-in-development` shot name
+
+---
+
+## ArtificialIntelligencePlus
+- **Full Report:** [ArtificialIntelligencePlus/REVIEW_NOTES.md](./ArtificialIntelligencePlus/REVIEW_NOTES.md) · **Reviewed:** 2026-12-11 · **Commit:** `808228b` (audited `4b5aeeb`) · **Skill:** `plusbook-audit (R1)`
+
+### Critical (8 open / 8 total)
+- [ ] `AI-C1` `[UI/UX]` Dark and High-Contrast reading themes render every `Learn` tab, `"In this item"` band, and `"PlusBook Learning"` header as black text on dark/black (unreadable)
+- [ ] `AI-C2` `[CODE]` Packaging scripts crash on literal `\x07` (BEL) path corruption AND `pack.ps1` never bundles `runtime\python\` into the Store MSIX (plus `manual-test\GenericTensor.dll` corrupted at 940 MB)
+- [ ] `AI-C3` `[CODE]` Paid Parts III–VI leak through five Learning Core 3 surfaces (Study Guide, Gamify+ Deck, Quick Search, Daily Review, Portfolio/Certificate)
+- [ ] `AI-C4` `[CODE]` Reports (`ReportPackage`) leak unpurchased paid Parts III–VI and never refresh after Store entitlements load/change
+- [ ] `AI-C5` `[CODE]` `ClassicalCase.Tolerance` evaluates to `1.0` when `Places == 0`, accepting off-by-1 wrong integer answers as correct across 18 shipped Part V cases
+- [ ] `AI-C6` `[CODE]` Unhandled `ArgumentException` crash in `AuditBenchPanel.Select()` when switching audit cases with different group names
+- [ ] `AI-C7` `[CODE]` Unhandled `ArgumentOutOfRangeException` crash in `BaseRatePanel` on percentages outside `[0%, 100%]` or `NaN%`/`Infinity%`
+- [ ] `AI-C8` `[CODE]` Unhandled `OverflowException` crash in `TokensPanel` / `ContextBudget` on large token counts
+
+### Major (22 open / 22 total)
+- [ ] `AI-M1` `[FEATURE]` Three planned free standalone Tools (`T.4`, `T.5`, `T.6`) are missing from the Tools page
+- [ ] `AI-M2` `[FEATURE]` `TotalsWords()` misrepresents held-back paid Parts III–VI as `"coming as free updates"`
+- [ ] `AI-M3` `[FEATURE]` `Your course` (`Lecture only` / `Lab only`) parity gaps in totals, Module page, and completion next-item suggestion (D14)
+- [ ] `AI-M4` `[FEATURE]` `NextInOrder` / `PreviousInOrder` / `NextTarget` do not guard against locked paid Parts
+- [ ] `AI-M5` `[CONTENT/FEATURE]` `BookPages.PagePattern` regex uses `\d{1,2}`, breaking all 86 clickable cross-references to Modules 100–120
+- [ ] `AI-M6` `[CODE]` Bench check runs twice on every button click (double neural-network training in Playground mode)
+- [ ] `AI-M7` `[FEATURE]` Pressing F6 on Python ML Labs re-scores stale `_last` result instead of re-running Python
+- [ ] `AI-M8` `[UI/UX]` Horizontal clipping & sideways scrolling at 1280×720 on Learn pages (`0.1`), `My progress`, and wide Neural/Classical Canvases
+- [ ] `AI-M9` `[UI/UX]` Remaining Dark & High-Contrast reading theme gaps (`ReportsView` CheckBox, `FormWindow` dialogs, open Tools, `Lock()` in OS High Contrast, `LearnerScreen.xaml`)
+- [ ] `AI-M10` `[CODE]` Event-listener/memory leaks (`_store.Changed`, static `BookWorkspace.ModuleWritten`) and unsaved-work gaps on Store update
+- [ ] `AI-M11` `[CODE]` `PythonAiPanel` async handlers lack `finally` / general `catch` / re-entrancy guard and re-enable `Hint` when no hints exist
+- [ ] `AI-M12` `[CODE]` `Numbers.TryRead` + `AuditChecker`/`BaseRate` misclassify negative numbers and `NaN`/`Infinity` as `"is more than 1"` (`PercentWithoutSign`)
+- [ ] `AI-M13` `[CODE]` `BpeTokenizer` splits by UTF-16 `char` instead of Unicode `Rune`, corrupting astral/emoji input into lone surrogates
+- [ ] `AI-M14` `[CODE]` `LeakageDiagnostics` static-analysis false positives/negatives (`#` in strings, multi-line/reassigned `X =`, `_rest` with `_test`, culture-sensitive `:P0`)
+- [ ] `AI-M15` `[CODE]` `Rag.Grounding` crashes (`OverflowException`) on large citation numbers, mishandles multi-citation sentences & colon numbers, and emits misleading coverage messages
+- [ ] `AI-M16` `[CODE]` `BinaryCrossEntropy` produces `NaN` at `p == 0`/`1`, and `ClassicalCase.BuildBayes`/`BuildGame`/`BuildMdp` lack zero-denominator and range guards
+- [ ] `AI-M17` `[CODE]` Outdated `LearningCore 3.1.1` (missing W.18 `EducationLevel.College`) and pending Store identity (`StoreId`, `AppxManifest.xml` name mismatch)
+- [ ] `AI-M18` `[CONTENT/EXAMPLE]` Literal `\"` backslash-quote escapes render verbatim in 47 frontmatter `takeaways:` across 41 lessons
+- [ ] `AI-M19` `[CONTENT/EXAMPLE]` Unstripped `\*` Markdown escapes break bold/italic formatting and render raw backslashes (19 occurrences across 6 files)
+- [ ] `AI-M20` `[CONTENT/EXAMPLE]` Broken Markdown table row from unescaped `|w|` in `compression-robustness.md:27`
+- [ ] `AI-M21` `[CONTENT/EXAMPLE]` Overly broad bare single-word glossary aliases (`leaves`, `greedy`, `subcategory`/`subcategories`, `cosine`, `vulnerable`) cause cross-part mis-linking across up to 41 modules
+- [ ] `AI-M22` `[CONTENT/EXAMPLE]` Stale `"in development"` copy in Start Here / `tabs.md` / `manifest.json`, stale `docs/LINKS.md` (missing 239 of 553 items), and broken section/row pointer in `m44-check.json`
+
+### Minor (15 open / 15 total)
+- [ ] `AI-m1` `[CONTENT/UI/UX]` Copy-paste leftovers from sister PlusBooks & unused dead files
+- [ ] `AI-m2` `[UI/UX]` Missing `TextWrapping="Wrap"` on Help panel subheadings & orphaned `"+"` wrap on `"How to use ArtificialIntelligence+"`
+- [ ] `AI-m3` `[FEATURE]` `PythonScratchpadPanel` ComboBox cancel bug, F5 re-entrancy, and eager 103-CSV loading
+- [ ] `AI-m4` `[UI/UX]` `ConfusionCalculatorPanel` hardcodes `"people"` & leaves stale ROC curve on manual `Compute()`, and `RmfChecklistPanel.Copy()` appends repeatedly
+- [ ] `AI-m5` `[UI/UX]` Stale `_result` feedback after Reset/Clear in `NeuralVizPanel` and `SchemaPanel`
+- [ ] `AI-m6` `[UI/UX]` Duplicate `Alt+A` access key and double search re-entrancy in `RagPanel`
+- [ ] `AI-m7` `[UI/UX]` Unwrapped CheckBox in `EvalPanel`, clipped schema `TextBox`es, null gap shown as `"0 points"`, and diverging loss axis overflow
+- [ ] `AI-m8` `[CODE]` `SchemaTask.Claims` hedge filter brittle negation & `JsonSchemaLite` unclosed-JSON misclassification
+- [ ] `AI-m9` `[CODE]` Minor Core/Wpf edge cases, accessibility, and culture-invariance nits
+- [ ] `AI-m10` `[CODE]` Unnecessary `async void MakeReport()`, missing `JsonException` catch in `NewLearnerWindow`, uncached `BookContent` disk reads, and unexposed `Advanced` filter
+- [ ] `AI-m11` `[FEATURE]` Dashboard `ReviewSuggested`/`Submissions` counts unfiltered for locked Parts & Module 31 print labels hardcode `"source text"`
+- [ ] `AI-m12` `[CONTENT/EXAMPLE]` Wrong-option `why[]` pointers leak answer keywords via section titles in 4 quiz questions (D4/D21)
+- [ ] `AI-m13` `[CONTENT/EXAMPLE]` Module 44 `minutes` mismatch (`300` vs item sum `305`) and stale Part III/V/VI headings in `docs/OUTCOMES.md`
+- [ ] `AI-m14` `[CONTENT/EXAMPLE]` 31 technical Reference pages omit `## Sources` sections (F.5)
+- [ ] `AI-m15` `[CODE]` Twelve test-only fixture JSONs ship inside production `content/ai/`
 
