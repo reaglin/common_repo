@@ -77,8 +77,29 @@ Overview ▸ **Start update** (wait ~10 s; a "Submission N" draft copies the liv
 - (2026-12-02) IARC by script: `document.querySelector('input[name="question#1193"][value="2629"]').click()` (Yes to online
   content) etc.; the sub-questions 775/789/817/805 appear only after 1193 Yes. The terms box is at the summary page's foot.
 
+- (2026-12-03, Robotics+ new product) The IARC questionnaire has **no Save draft once every question is answered**: the button
+  becomes *Preview ratings*, and leaving the summary page without its terms box and Save may lose the answers (the overview shows
+  Age ratings *In Progress*). Leave Ron's box on the summary page in its own tab, and do the other sections in a second tab.
+  *Edit* on the summary keeps the answers within the session.
+- (2026-12-03) IARC question ids for a new app: 1109 type (2558 All other), 1152 downloaded No 2618, 1188 user sharing No 2628,
+  1193 online Yes 2629 (→ 775 No 1835, 789 No 1863, 817 No 1919, 805 No 1895), 1037 age-restricted No 2370, 1194 location No
+  2632, 1195 digital goods No 2334 (Yes 2333), 1375 cash rewards No 2940, 1196 browser No 2223, 1197 educational Yes 2633.
+  Select inputs with `input[name="question#1193"][value="2629"]` (the `#` in the name breaks an unquoted selector).
+- (2026-12-03) Properties' subcategory select fills only after the category changes; set category, then subcategory value
+  `InstructionalTools` with `form_input`. Recommended memory is `select[name=RamRecSelect]`, value `m04` (4 GB).
+- (2026-12-03) A new listing's screenshots render lazily: images below the fold are not in the DOM as `img` until scrolled to,
+  so the size check reads fewer than were uploaded. Scroll the tabpanel through (script: `scrollTo` in steps with pauses) before
+  reading `src.length*3/4 - 18`. Uploading one file per call to the tabpanel's own file input (the ref stays the same after each
+  upload) with 4–5 s between kept all ten in order this time.
+- (2026-12-03) Captions by script worked cleanly: `[...tabpanel.querySelectorAll('he-button')].filter(b=>/Add image caption/.test(b.textContent))[0].click()`
+  opens the first uncaptioned slot's dialog; `find` its textbox and OK (OK = textbox ref + 1), type, OK, wait 2 s; check the image
+  in the dialog against the caption with a screenshot.
+- (2026-12-03) Testing information: `ctrl+a` pressed in the empty textarea typed a literal "a" at the start. Check the first
+  characters after typing; fix with `setSelectionRange(0,1)` and Delete. Saved text shows no "Successfully saved"; reload the
+  page to confirm it stayed.
 - A file upload of ten screenshots in one call kept one.
 - Caption dialogs opened in quick succession: some never opened, the typed text went nowhere and an OK click landed in
   another field. One dialog per step, `find` its textbox and OK refs, wait 2 s after OK.
 - Coordinates go stale after each added feature or uploaded image; prefer refs from `find`.
 - Closing your last tab removes the tab group; call `tabs_context_mcp` with `createIfEmpty` again.
+- (2026-12-12, AI+) Keywords: Partner Center silently refuses a keyword that repeats the product name ("artificial intelligence" for ArtificialIntelligence+). The first keyword typed right after clicking the box can also be lost; check the chips. Screenshot captions: open each dialog by script with the leaf span: `[...panel.querySelectorAll('span')].filter(e=>!e.children.length&&e.textContent.trim()==='Add image caption')[0].click()` (clicking the he-button wrapper does nothing). The Store listing language appears only after a package is uploaded. Keep the IARC preview open in its own tab for Ron while working in a second tab.
