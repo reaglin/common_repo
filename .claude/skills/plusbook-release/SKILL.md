@@ -91,7 +91,9 @@ Pre-processing) and report it.
 
 `references/go-live.md`: the book's softwareplus.ai page says it is on the Store; the home page's PlusBooks tile; `site/apps.json`;
 deploy only with `SoftwarePlus\deploy.ps1 -Status` first, then `-Only <folder>,apps.json,index.html -Reason "…"`; tag the
-submitted commit `vX.Y.Z` and push the tag; `RELEASES.md` Live; plan, `CLAUDE.md` and `..\CLAUDE.md`. For a paid Part also the
+submitted commit `vX.Y.Z` and push the tag; `RELEASES.md` Live; plan, `CLAUDE.md` and `..\CLAUDE.md`; the book listed as a
+Course Resource on every course it serves on floridacourserepo.com (`CIATLE-REPO\Tools\resources\plusbook_listings.py`, step 7
+of go-live.md). For a paid Part also the
 promotional codes for reviewers (Ron orders them in Partner Center).
 
 ## What Ron does, always

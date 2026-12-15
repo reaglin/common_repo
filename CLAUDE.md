@@ -53,7 +53,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 
 | Repo | Product | Courses · now |
 |---|---|---|
-| `PLCPlus\` | PLC+ | PLC programming with simulated machines. 1.1.0 live; 2.0.0 prepared |
+| `PLCPlus\` | PLC+ | PLC programming with simulated machines (Store ID 9NK6K23SSR27). 2.0.0 live; next 3.1.0.0, waits for the Resources tab (W.19) |
 | `AppliedDatabasePlus\` | AppliedDatabase+ | COP4708/4709, SQLite inside. 1.2.0 live; 2.0.0 prepared |
 | `PythonPlus\` | PythonProgramming+ | EGN3214, CPython inside (renamed from Python+ for the PSF). 1.0.0 live; 2.0.0 prepared |
 | `DataStructuresPlus\` | DataStructures+ | COP3530 in Python/JavaScript. 1.0.0 live; 2.0.0 prepared |
@@ -167,6 +167,14 @@ W.n in every book's plan, added to published books with their next version and t
   (model Robotics+); W.16 a Feedback tab; W.17 the start-up fix into the Learning Core.
 - Ron reviews every 4–6 modules; each batch gets a UX and a subject-accuracy review first. The `plusbook-release` skill
   covers taking a book to the Store.
+- **Every PlusBook is a Course Resource on floridacourserepo.com for every course it can serve** (Ron, 2026-12-11: *"The
+  PlusBooks are resources for a large number of courses in the FloridaCourseRepo.com - these should be added in every case as
+  a resource on the site whenever they can be used as a resource."*). Each book's softwareplus.ai page is listed on the courses
+  in its outcome map and on related catalog courses (those open "Developed for <course> with application to this course"); a course may list
+  several books.
+  The list is `CIATLE-REPO\Tools\resources\plusbooks.json`; `python resources\plusbook_listings.py check` / `apply` (from
+  `CIATLE-REPO\Tools`). Checked at every release (`plusbook-release` go-live step 7) and monthly by the Task Scheduler task
+  "FCR PlusBook listings (monthly)" (report in `CIATLE-REPO\Tools\logs\`). A new book gets its entry when it is written.
 
 ## Conventions shared by all the MAUI apps
 
