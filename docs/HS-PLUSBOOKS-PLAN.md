@@ -1,7 +1,18 @@
 # High School PlusBooks — shared plan and status
 
-**For Claude (Claude Code), Neon (Antigravity) and Astra (Codex).** Every tool reads this file before working on an HS
-PlusBook and updates its own rows. Ron owns the plan; started 2026-12-15 from Ron's overview.
+**The one set of instructions for the High School PlusBooks, for Ron and for every AI on the project: GPT-Astra (Codex),
+Gemini Neon (Antigravity) and Claude Opus (Claude Code).** All three work on the project at the same time. Every tool reads
+this file before working on an HS PlusBook and updates its own rows. Ron owns the plan (started 2026-12-15 from Ron's
+`HSPlusBooks.txt`).
+
+**Objective: improve the quality, accuracy and usefulness of all the PlusBooks.**
+
+**Prompts for another AI.** Any tool may give Ron a prompt for one of the other AIs, for clarification or for something it
+needs. Ron hands prompts over, but **the information itself must be in files the other AI can read**: every prompt says
+exactly where the answer is to be written (file path and section), and the asking tool reads it from there. Image prompts
+are queued in `docs/HS-IMAGE-PROMPTS.md`.
+
+**If you are not sure, stop and ask Ron.**
 
 > **Note: the Microsoft Store is limiting the rate at which we can upload the completed books.** At most **one Store
 > submission per day** (a new app, an update or an add-on). If Microsoft sends another warning, the spacing widens.
