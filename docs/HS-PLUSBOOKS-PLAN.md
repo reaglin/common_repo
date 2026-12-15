@@ -61,6 +61,11 @@ improvements are finished, in the order they finish → each app's add-ons, one 
 
 ## 3. How the three tools work together
 
+**Why every book is reviewed by all three AIs (Ron, 2026-12-15).** Experience shows the different AIs find different
+issues. So each book gets its own review from each of the three tools, one after another. A tool does not skip a review
+because another tool has already reviewed the book. Even a review that finds only one error or one improvement is worth
+running, and that change is worth making.
+
 - **Have the latest first.** `git pull` the book's repo (and `LearningCore` when it matters) before starting.
 - **Make sure the other two tools are finished with that book before you start yours.** Check: the claims table below; the repo's
   open branches (`git branch -a`) and uncommitted changes (`git status`); the book's review files (`REVIEW_NOTES.md`,
