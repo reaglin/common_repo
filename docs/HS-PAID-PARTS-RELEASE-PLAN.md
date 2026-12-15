@@ -69,6 +69,25 @@ final Submit). **Claude** = code, documents, art, and the Partner Center forms f
 
 ### 5. Submit the apps (Ron)
 
+**Pacing (Ron, 2026-12-15): at most one Store submission per day** (app, update or add-on). HSPhysics+ 3.0.0 was rejected on
+2026-12-15 under policy 1000.2.4, "repeated excessive submissions" (no fault in the book; new apps allowed again from 2026-12-17).
+If another such message comes, widen the spacing. No deadline: the HS books are wanted by well into January 2027; quality first.
+Drafts (pricing, properties, IARC, listing) are prepared ahead; only Submit is paced.
+
+| Date (about) | Submission | Status |
+|---|---|---|
+| 2026-12-15 | HSEarthScience+ 3.0.1 (update) | live 2026-12-15 |
+| 2026-12-15 | HSBiology+ 3.0.0 | in certification |
+| 2026-12-15 | HSPhysics+ 3.0.0 | rejected (1000.2.4) |
+| 2026-12-17 | HSPhysics+ 3.0.0, the same draft resubmitted | |
+| ~2026-12-19 | HSPersonalFinance+ 3.0.0 (free, no add-ons) | package built; draft: pricing, properties, IARC answers |
+| ~2026-12-22 | HSMathematics+ 3.0.0 | package built; draft: pricing, properties, IARC answers; 3 add-ons created |
+| ~2026-12-26 | HSHistory+ 3.0.0 | package built; draft: pricing, properties, IARC answers; 2 add-ons created |
+| as each app goes live | its add-ons, one per day | |
+
+Codex Astra is reworking the interactive elements of every item (Ron, 2026-12-15; Neon's first builds were below standard). A book
+whose interactivity changes gets a new package before its submission day.
+
 | # | Step | Who |
 |---|---|---|
 | 5.1 | WACK on each package (`packaging\run-wack.ps1`, administrator) | Ron |
