@@ -1,0 +1,81 @@
+# High School PlusBooks — shared plan and status
+
+**For Claude (Claude Code), Neon (Antigravity) and Astra (Codex).** Every tool reads this file before working on an HS
+PlusBook and updates its own rows. Ron owns the plan; started 2026-12-15 from Ron's overview.
+
+> **Note: the Microsoft Store is limiting the rate at which we can upload the completed books.** At most **one Store
+> submission per day** (a new app, an update or an add-on). If Microsoft sends another warning, the spacing widens.
+> (HSPhysics+ 3.0.0 was rejected on 2026-12-15 under policy 1000.2.4, "repeated excessive submissions"; nothing was wrong
+> in the book.)
+
+**We have time.** Nothing is needed before well into January 2027. Go through each book **one topic at a time** and make
+sure of quality, accuracy, usefulness and thoroughness.
+
+## 1. Status of each book
+
+Partner Center read 2026-12-15. Store IDs are the 12-character product IDs.
+
+| Book | Repo | Store ID | Partner Center | Plan / next step |
+|---|---|---|---|---|
+| HSEarthScience+ | `HSEarthSciencePlus` | 9P8LP2JXNVFN | In the Microsoft Store | **v3.0.1 published** (2026-12-15) |
+| HSPhysics+ | `HSPhysicsPlus` | 9MXR9SW8NBXR | Attention needed (rejected 1000.2.4) | **Scheduled release Dec 17** (the same submission, resubmitted); its add-on after it is live |
+| HSBiology+ | `HSBiologyPlus` | 9NVBBW6Q7JMM | In certification | **Uploaded, waiting for status; goes to Dec 18 if denied**; its add-on after it is live |
+| HSPersonalFinance+ | `HSPersonalFinancePlus` | 9P7GW5DMGPC1 | Draft (pricing, properties, IARC answers done) | **Improvements underway (Astra).** A 3.0.0 package was built 2026-12-15; rebuild after the improvements |
+| HSMathematics+ | `HSMathematicsPlus` | 9PGXJVRNQ9XL | Draft; 3 add-ons created | **Improvements underway (Astra).** Same as above |
+| HSHistory+ | `HSHistoryPlus` | 9NLPGTSSHJS8 | Draft; 2 add-ons created | **Improvements underway (Astra).** Same as above |
+| HSGovernment+ | `HSGovernmentPlus` | 9N0JH90HWMKP | Not started | — |
+| HSChemistry+ | `HSChemistryPlus` | 9PGKNBT8MMX0 | Not started | — (Astra branch `codex/chemistry-prepublication`, work in progress 2026-12-15) |
+| HSHealth+ | `HSHealthPlus` | 9P85D6W2CBDB | Not started | — (Astra branch `codex/health-corrections`) |
+| HSEnglish+ | `HSEnglishPlus` | 9NZ992PB1BW6 | Not started | — (Astra branch `codex/english-corrections`, work in progress 2026-12-15) |
+| HSEconomics+ | `HSEconomicsPlus` | 9MTLHQSXG7VT | Not started | — (Astra branch `codex/economics-corrections`) |
+| HSComputerScience+ | `HSComputerSciencePlus` | 9P2GLLT5K97X | Not started | — (Astra branch `codex/computerscience-corrections`) |
+| HSHumanGeography+ | *(no repo)* | 9P9PV8165XKS | Not started | name reserved only (not in Ron's list) |
+| HSPsychology+ | *(no repo)* | 9MXSVLKGVPLN | Not started | name reserved only (not in Ron's list) |
+
+Submission order once a book is ready (one per day): HSPhysics+ Dec 17 → HSBiology+ Dec 18 if denied → the books whose
+improvements are finished, in the order they finish → each app's add-ons, one per day, after the app is live. Release details:
+`docs/HS-PAID-PARTS-RELEASE-PLAN.md`; versions: `RELEASES.md`.
+
+## 2. The improvements (every HS book)
+
+1. **Double-check all learning materials, examples and problems for accuracy and correctness.** Solve the problems
+   independently; check keys, distractors, hints and generated (200-seed) exercises; check the labs and module checks.
+2. **Add educational and useful animations to examples; interactivity is encouraged.** An animation must teach something the
+   student needs for the Exercise (see the `hsplusbook-topic-review` skill: work backward from the Exercise).
+3. **Improve the maps** (some are not even close): right places, right borders for the date shown, labels that do not overlap.
+4. **Improve the references.** Say where the materials come from, including material in other books or other sections of the
+   same book. **Any reference used in a topic must be in that topic's references** (and in the book's reference list).
+5. **Better images where images are used.** Neon can create excellent images. **If a prompt needs to go to another AI, stop
+   and ask for it, or queue it in `docs/HS-IMAGE-PROMPTS.md` and notify Ron** so he can pass it on.
+
+## 3. How the three tools work together
+
+- **Have the latest first.** `git pull` the book's repo (and `LearningCore` when it matters) before starting.
+- **Make sure the other two tools are finished with that book before you start yours.** Check: the claims table below; the repo's
+  open branches (`git branch -a`) and uncommitted changes (`git status`); the book's review files (`REVIEW_NOTES.md`,
+  `docs/REVIEW-LIST.md`, a topic-review tracker). If another tool is still working on the book, choose another book or wait.
+- **Claim a book before working, release it after.** Add or update your row in the claims table (who, book, scope, started);
+  when done, write the date finished and where the results are (commit, branch, tracker file).
+- **One topic at a time.** Finish, check and commit a topic before the next. Keep each book's topic tracker beside the book
+  (`docs/TOPIC-REVIEW.md` or the file the book already uses), with item ID, verdict, change and verification.
+- **Keep review and implementation apart** (see `GEMINI.md`): a QA review writes findings; changes are made on a branch,
+  tested, and merged only when the book's gates pass (quiz check, `Learning.Cli check --strict`, build with 0 warnings, all
+  tests).
+- **If you have a suggested improvement and are not sure about implementing it, stop and ask Ron** (Ron, 2026-12-15). Write
+  the question in the book's review list (`docs/REVIEW-LIST.md` or `REVIEW_NOTES.md`) and say so in your reply; do not guess.
+- **Never mark ✅** — only Ron does. Never submit to the Store; the release steps are Ron's (see section 1).
+- A book whose content or interactivity changes after its package was built gets a **new package** before its submission day.
+
+### Claims (who is working on which book)
+
+| Tool | Book | Scope | Started | Finished / results |
+|---|---|---|---|---|
+| Astra | HSPersonalFinance+ | improvements (interactivity first) | 2026-12-15 | |
+| Astra | HSMathematics+ | improvements (interactivity first) | 2026-12-15 | |
+| Astra | HSHistory+ | improvements (interactivity first) | 2026-12-15 | |
+| Claude | HSPhysics+, HSBiology+ | Store follow-up only (resubmission, add-ons) | 2026-12-15 | |
+
+## 4. softwareplus.ai
+
+Each book's page and the PlusBooks page show its status (Available / Coming soon). The status list on
+`softwareplus.ai/plusbooks/` is updated by Claude with `SoftwarePlus\deploy.ps1` when a status changes (never by hand).

@@ -12,6 +12,10 @@
    - Run the repository's full test suite before committing, update `HANDOFF.md` and plan status markers, and push the feature branch cleanly.
    - **Cross-Model QA:** Whichever agent implements a phase, the other agent (or a separate QA pass) can independently audit and verify it.
 
+## High School PlusBooks: shared plan (Ron, 2026-12-15)
+Before any work on an HS PlusBook, read `C:\Users\Ron\Source\repos\docs\HS-PLUSBOOKS-PLAN.md` (status, the improvements,
+the claims table, one Store submission per day) and claim the book there; queue image prompts in `docs/HS-IMAGE-PROMPTS.md`.
+
 ## Shared PlusBooks Architecture & Standards
 Read and enforce the shared PlusBooks conventions, architecture, and resource rules defined here:
 @CLAUDE.md
