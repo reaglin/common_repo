@@ -103,3 +103,15 @@ Overview ▸ **Start update** (wait ~10 s; a "Submission N" draft copies the liv
 - Coordinates go stale after each added feature or uploaded image; prefer refs from `find`.
 - Closing your last tab removes the tab group; call `tabs_context_mcp` with `createIfEmpty` again.
 - (2026-12-12, AI+) Keywords: Partner Center silently refuses a keyword that repeats the product name ("artificial intelligence" for ArtificialIntelligence+). The first keyword typed right after clicking the box can also be lost; check the chips. Screenshot captions: open each dialog by script with the leaf span: `[...panel.querySelectorAll('span')].filter(e=>!e.children.length&&e.textContent.trim()==='Add image caption')[0].click()` (clicking the he-button wrapper does nothing). The Store listing language appears only after a package is uploaded. Keep the IARC preview open in its own tab for Ron while working in a second tab.
+- (2026-12-15, HSBiology+/HSPhysics+/HSEarthScience+ 3.0.1) A **new IARC question 1374 (loot boxes / random items)** follows
+  1195 Yes: answer No = **2930**; then 1375 = 2940, 1196 = 2223, 1197 = 2633. Result for a book with paid Parts: 3+ / Everyone /
+  PEGI 3, "In-App Purchases".
+- (2026-12-15) `file_upload` is capped at **10 MB**: packages (80–90 MB) are always Ron's upload. Wait for his upload before the
+  listing — the English listing appears only once a package is in.
+- (2026-12-15) A screenshot that is still uploading when the next is sent can leave its slot empty (Physics slot 8). The JS size
+  check shows it missing; upload that file again through **that slot's own hidden file input** (each slot has one, listed by
+  `find` "file inputs inside the screenshot slots") — it lands in place, order kept. A wrong image in a slot (Biology slot 9) is
+  fixed the same way and kept its caption this time.
+- (2026-12-15) Creating add-ons: `addons/new?appid=<StoreID>`, click the **Durable** radio by its `find` ref (a script `click()` on
+  the radio did not select it), type the product ID (the "Windows Phone 8.1" warning about hyphens is harmless), Create add-on;
+  the new add-on's Store ID is in the URL it opens (`/products/<ID>/overview`).
