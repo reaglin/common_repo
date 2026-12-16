@@ -36,7 +36,25 @@ Each book's own `docs/standards/sources/<ST>.md` keeps the element-level codes f
 | HS physics | HS-PS2 Motion and Stability (and HS-PS3, HS-PS4) | https://www.nextgenscience.org/dci-arrangement/hs-ps2-motion-and-stability-forces-and-interactions | 2026-12-11, 200 |
 | HS environmental science | none — NGSS has no separate environmental science course; HS-ESS3 + HS-LS2 carry it | — | — |
 
-Other anchors for later books: Common Core math (CCSS-M) and ELA (CCSS-ELA), CSTA, ITEEA STEL, NCSS C3 — *add links when a book needs them.*
+### Other subjects (added 2026-12-16 from HSEnglish+, HSHealth+, HSComputerScience+)
+
+Each book's `docs/standards/sources/<ST>.md` has the codes, wording and check date; these are the official documents they came from.
+Agency sites that refuse scripts (CPALMS, VDOE; several health agencies answer 403) load in a browser; NC DPI's CS PDFs now 404
+(read from web.archive.org copies).
+
+| Subject | Jurisdiction | Title and version | URL | Checked |
+|---|---|---|---|---|
+| ELA | anchor | CCSS ELA/Literacy (2010), grade bands 9–10 and 11–12 | https://www.thecorestandards.org/ELA-Literacy/ | 2026-12-16 |
+| ELA | FL | B.E.S.T. ELA standards, per grade (`ELA.9.x`–`ELA.12.x`, `ELA.K12.EE.*`) | https://cdn.fldoe.org/core/fileparse.php/7539/urlt/elabeststandardsfinal.pdf | 2026-12-16 |
+| ELA | TX | TEKS English I–IV, 19 TAC §110.36–§110.39 (knowledge and skills in subsection (c)) | https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch110c.pdf | 2026-12-16 |
+| Health | anchor | National Health Education Standards, 2024 (SHAPE America; indicator text © SHAPE America, non-commercial educational use) | https://www.shapeamerica.org/standards/health/new-he-standards | 2026-12-16 |
+| Health | FL | Health Education standards 2023 (HE.912.PHC/CEH/CH/SUA) | https://origin.fldoe.org/core/fileparse.php/20653/urlt/6-5.pdf | 2026-12-16 |
+| Health | TX | TEKS §115.38 Health I (2020, taught from 2022–23; replaces §115.32) | https://tea.texas.gov/sites/default/files/ch115c.pdf | 2026-12-16 |
+| Health | CA | Health Education Content Standards (2008) | https://www.cde.ca.gov/be/st/ss/documents/healthstandmar08.pdf | 2026-12-16 |
+| CS | anchor | CSTA K–12 CS Standards (2017), levels 3A/3B (a revised 2026 edition exists; states adopted 2017) | https://csteachers.org/k12standards/ | 2026-12-16 |
+| CS | FL, TX, CA, NY, VA, GA, NC, OH, MA, PA | see `HSComputerSciencePlus\docs\standards\sources\` (FL 2024 `SC.912.CS-*`; TX §127.788–.789; CA 2018; NY 2020; VA 2024 SOL; GA CSP 11.47100; NC 2020; OH 2022; MA DLCS 2016; PA endorses CSTA) | — | 2026-12-16 |
+
+Still to add when a book needs them: Common Core math (CCSS-M), ITEEA STEL, NCSS C3.
 
 ## Jurisdictions (50 states + DC)
 
