@@ -60,7 +60,10 @@ def main():
     if art.exists():
         if size(art) != ART_SIZE:
             todo.append(f"{art.name} is {size(art)}, expected {ART_SIZE}")
-        hero = repo / "store" / "images" / "HeroImage-1920x1080.png"
+        # the book's own Store images folder (Statistics+ keeps them in resources/images/store)
+        folder = next((f for f in [repo / "store" / "images", repo / "resources" / "images" / "store"] if f.is_dir()),
+                      repo / "store" / "images")
+        hero = folder / "HeroImage-1920x1080.png"
         print(f"{'would copy' if dry else 'copied'} {art.name} -> {hero.relative_to(repo)}")
         if not dry:
             hero.parent.mkdir(parents=True, exist_ok=True)
@@ -73,6 +76,8 @@ def main():
         t = g.read_text(encoding="utf-8", errors="ignore")
         if re.search(r"splash\.png", t, re.I) and re.search(r"\.save\(|\.Save\(", t):
             todo.append(f"{g.relative_to(repo)} draws splash.png: make it keep Neon's image, or it will draw over it")
+        if re.search(r"HeroImage", t) and re.search(r"\.save\(|\.Save\(", t) and "Neon_Images" not in t:
+            todo.append(f"{g.relative_to(repo)} draws the hero image: make it copy Neon's art when present")
     for t in repo.glob("tests/**/*.cs"):
         s = t.read_text(encoding="utf-8", errors="ignore")
         if re.search(r"splash", s, re.I) and re.search(r"Assert\.Equal\((560|320|1200|600),", s):
