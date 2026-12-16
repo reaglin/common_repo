@@ -27,10 +27,10 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | in progress (Claude agent, 2026-12-16) |
 | 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`fceb792`); 578 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\PLCPlus.exe`); the instructors' review site needs regenerating at release |
 | 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`56cadcd`); 748 tests, strict 0; Ron: hand-test round 3.5.0; held until 3.0.0 (in certification since 2026-12-10) is live |
-| 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | in progress (Claude agent, 2026-12-16) |
+| 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`f57d5f8`); 824 tests, strict 23 → 0; Ron: hand-test round 3.5.0; decide: keep the generated Review page (step 6)? |
 | 6 | AppliedDatabase+ | `AppliedDatabasePlus` | 3.4.4 | 29 | in progress (Claude agent, 2026-12-16) |
 | 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | in progress (Claude agent, 2026-12-16) |
-| 8 | MusicTheory+ | `MusicTheoryPlus` | 3.4.4 | 131 | |
+| 8 | MusicTheory+ | `MusicTheoryPlus` | 3.4.4 | 131 | in progress (Claude agent, 2026-12-16) |
 | 9 | HumanAnatomy+ | `HumanAnatomyPlus` | 3.4.4 | 39 | |
 | 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | |
 | 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | |
