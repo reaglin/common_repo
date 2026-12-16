@@ -61,7 +61,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | ⚠️ 3.5.0 on 3.6.1 pushed (`a779cbf`); 223 tests, strict 79 → 0; Neon splash; **fixes a wrong key in live 2.0.0** (m6 q15: keyed from u_rep 0.0012, the budget says 0.0016: 0.0074 vs 0.0077 mm, checked by Claude); Ron: hand-test round 3.5.0, read 24 new check questions |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | ⚠️ 3.5.0 on 3.6.1 pushed (`aeb4c4d`); 527 tests, strict 140 → 0; Neon splash; Ron: hand-test round 3.5.0, keep the 37 Lab-outcome check questions?, subject check of m3 q13 vs 3.4 (tool length) and m4 q16; softwareplus.ai/robotics help names old Ctrl+3/4; 1.0.0 live |
 | 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
-| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | in progress (Claude agent, 2026-12-16) |
+| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`29f8654`); strict 23 → 0; Neon splash; **to do (Claude): full App test run and the hand-test copy (stopped for low memory)**; Ron: hand-test round 3.5.0; OpenDSA licence ambiguous (MIT vs "All rights reserved"); 2.0.0 never submitted |
 | 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | in progress (Claude agent, 2026-12-16) |
 | 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | in progress (Claude agent, 2026-12-16) |
 
