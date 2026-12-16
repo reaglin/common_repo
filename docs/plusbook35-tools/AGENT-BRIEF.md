@@ -60,6 +60,10 @@ The book's `CLAUDE.md`, `docs/DEVELOPMENT-PLAN.md` and `docs/COLLEGE-REVIEW.md` 
    (review.txt: one sentence for plan row C.35 — your review of Astra's college review: what you checked and found). Check the result
    reads right for this book. Add a plan row for Astra's learner-activity idea for this book (`C:\Users\Ron\Source\repos\CODEX_REVIEW\CODEX_SUGGESTIONS_COLLEGE.md`)
    marked "For later (Ron 2026-12-16)".
+6b. **Splash art from Neon** (Ron, 2026-12-16): `python C:\Users\Ron\Source\repos\docs\plusbook35-tools\neon_splash.py <RepoFolder>`.
+   If `Neon_Images\<RepoFolder>-splash.png` exists it becomes the book's splash (960 × 540) and `-splash-art.png` the Store hero
+   image (`store/images/HeroImage-1920x1080.png`); do what it lists under "Still to do" (a generator that would draw over the splash,
+   a test pinning the old size). If Neon has none yet, nothing changes; say so in the report.
 7. **UX review:** run the `ux-reviewer` agent on the window's changed screens; fix what is clearly right; report the rest.
 8. **Hand-test copy:** `dotnet publish src/<App>/<App>.csproj -c Release -o <scratch folder>`, then replace `manual-test\` with it
    (Ron: the copy lives in `manual-test\` itself, no `latest`; keep a `trials\` folder or similar the book ships beside it, rebuilt if

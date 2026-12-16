@@ -14,6 +14,14 @@ into each book's main and pushed). Each book's next release is **3.5.0** on Lear
 - **Astra's learner-activity ideas** (`CODEX_REVIEW/CODEX_SUGGESTIONS_COLLEGE.md`) go into each book's plan for later.
 - **Store:** every book prepared; submitted one a day on the schedule below (Ron submits).
 
+## Splash art from Neon (Ron, 2026-12-16)
+
+Neon is painting a splash for each PlusBook into `Neon_Images\` (`<Repo>-splash.png` 960 × 540 with the title and the "a PlusBook"
+logo drawn in; `<Repo>-splash-art.png` 1920 × 1080 without words). Each becomes the book's splash, and the art its Store hero image
+and marketing picture, as it arrives: `docs/plusbook35-tools/neon_splash.py <Repo>` (step 6b of the agents' brief). Books finished
+before their picture arrives get it at release preparation. HSFineArts+ (the first picture) waits for Astra's claim on that book
+to end.
+
 ## Tools
 
 `docs/plusbook35-tools/`: `move35.py` (versions, manifest, bundled contributions), `docs35.py` (plan rows W.21/W.22/C.35, hand-test round,
