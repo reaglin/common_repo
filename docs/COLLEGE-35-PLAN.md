@@ -50,9 +50,9 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 9 | HumanAnatomy+ | `HumanAnatomyPlus` | 3.4.4 | 39 | ⚠️ 3.5.0 on 3.6.1 pushed (`037ad79`); 108 tests, strict 39 → 0; OpenStax A&P 2e licence corrected (32); Ron: hand-test round 3.5.0; release notes: Ctrl+3/4 swapped |
 | 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | ⚠️ 3.5.0 on 3.6.1 pushed (`27afa9c`); strict 239 → 0; 93 OpenStax Calculus licences corrected; Neon splash (W.15); Ron: hand-test round 3.5.0, two new check questions (m8 q14, m16 q15); 2.0.0 live since 2026-12-15 |
 | 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | in progress (Claude agent, 2026-12-16) |
-| 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | in progress (Claude agent, 2026-12-16) |
+| 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | ⚠️ 3.5.0 on 3.6.1 pushed (`2adfc7c`); 181 tests, strict 46 → 0; Neon splash (W.15); Ron: hand-test round 3.5.0; decide: keep the 17 new Lab/optional check questions?; 2.0.0 live since 2026-12-15 |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | in progress (Claude agent, 2026-12-16) |
-| 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | |
+| 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | in progress (Claude agent, 2026-12-16) |
 | 15 | PythonProgramming+ | `PythonPlus` | 1.40.1 | 25 | |
 | 16 | DataStructures+ | `DataStructuresPlus` | 1.40.1 | 23 | |
 | 17 | WebDevelopment+ | `WebDevelopmentPlus` | 1.40.1 | 76 | |
