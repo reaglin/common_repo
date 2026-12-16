@@ -37,6 +37,30 @@ PythonProgramming+, DataStructures+, WebDevelopment+ and GeneralChemistry+ were 
 no earlier local edits beyond `__pycache__` noise and one line-ending-only change (GeneralChemistry+ `elements.json`); WebDevelopment+'s
 stash is the same noise.
 
+## Questions for Ron from the migration (2026-12-16)
+
+All 18 books are on 3.5.0 / Learning Core 3.6.1, pushed, each with a hand-test round "3.5.0" in its `docs/MANUAL-TESTING.md`.
+
+1. **Outcomes not asked in a module check (four books).** The strict release check wants every outcome in a check. Circuits+ added 17
+   questions, Instrumentation+ 24, Robotics+ 37 (lab, advanced and optional outcomes); Physics+ added 5 for optional outcomes and took
+   them out, because asking them makes them count toward mastery against its own rule (strict stays at 5). Suggested: Learning Core
+   3.6.2 lets the check skip outcomes marked optional or "assessed in the lab"; then Ron decides whether the new questions stay.
+2. **Tab rows swap at 1280 × 720** (every book): WPF moves the row holding the selected tab next to the page. Suggested fix once in
+   Learning Core 3.6.2 (tab rows that don't reorder).
+3. **"Teach with this book?…" invitation** shows to every student under each Example and Exercise: keep, or only with contributions?
+4. **The "–" mark** means "nothing for this item" on a tab and "in development" on the path: keep, or another mark?
+5. **Statistics+:** keep the generated Review page (outcomes, how to check yourself, the module check)?
+6. **Next item always opens Learn** (WebDevelopment+ found it): before, My notes or Print stayed open. Confirm.
+7. **Subject checks:** Robotics+ m3 q13 vs page 3.4 (tool length added vs "less the tool's length"), m4 q16 (lockout wording);
+   WebDevelopment+ m14 q7 (ADA Title II dates "2026 to 2027"); CollegeCalculus+ new m8 q14, m16 q15.
+8. **Licences to confirm:** javascript.info (terms say CC BY-NC-SA, GitHub says based on CC BY-NC 4.0); OpenDSA (MIT grant after "All
+   rights reserved").
+9. **A wrong key fixed:** Instrumentation+ live 2.0.0 m6 q15 (0.0074 vs 0.0077 mm), checked by Claude; fixed in 3.5.0.
+10. **Ctrl+3 / Ctrl+4 swapped** in most books (Laboratory now before Exercise): each release's What's new says so; the books' help pages
+    on softwareplus.ai (Robotics+, WebDevelopment+ named) are updated at release.
+11. **Store status before the schedule:** several 2.0.0 versions still read "In certification" in RELEASES.md (MusicTheory+,
+    HumanAnatomy+, Accounting+, PythonProgramming+, GeneralChemistry+; CollegeAlgebra+ 3.0.0): check Partner Center first.
+
 ## Tools
 
 `docs/plusbook35-tools/`: `move35.py` (versions, manifest, bundled contributions), `docs35.py` (plan rows W.21/W.22/C.35, hand-test round,
@@ -60,7 +84,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | ⚠️ 3.5.0 on 3.6.1 pushed (`2adfc7c`); 181 tests, strict 46 → 0; Neon splash (W.15); Ron: hand-test round 3.5.0; decide: keep the 17 new Lab/optional check questions?; 2.0.0 live since 2026-12-15 |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | ⚠️ 3.5.0 on 3.6.1 pushed (`a779cbf`); 223 tests, strict 79 → 0; Neon splash; **fixes a wrong key in live 2.0.0** (m6 q15: keyed from u_rep 0.0012, the budget says 0.0016: 0.0074 vs 0.0077 mm, checked by Claude); Ron: hand-test round 3.5.0, read 24 new check questions |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | ⚠️ 3.5.0 on 3.6.1 pushed (`aeb4c4d`); 527 tests, strict 140 → 0; Neon splash; Ron: hand-test round 3.5.0, keep the 37 Lab-outcome check questions?, subject check of m3 q13 vs 3.4 (tool length) and m4 q16; softwareplus.ai/robotics help names old Ctrl+3/4; 1.0.0 live |
-| 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
+| 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | ⚠️ 3.5.0 on 3.6.1 pushed (`9b100e4`); 44 tests (by class), strict 25 → 0; Neon splash; McKinney's online edition corrected (all rights reserved); Ron: hand-test round 3.5.0; 2.0.0 status to check |
 | 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`29f8654`); strict 23 → 0; Neon splash; **to do (Claude): full App test run and the hand-test copy (stopped for low memory)**; Ron: hand-test round 3.5.0; OpenDSA licence ambiguous (MIT vs "All rights reserved"); 2.0.0 never submitted |
 | 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | ⚠️ 3.5.0 on 3.6.1 pushed (`8451251`); App 49 + Browser 21 pass, strict 76 → 0; Neon splash; **to do (Claude): WebDev.Checking tests (stopped for low memory)**; Ron: hand-test round 3.5.0, REVIEW-LIST 26–28 (221 rebalanced questions, m14 q7 ADA Title II dates, javascript.info licence); softwareplus.ai/webdevelopment/help needs the new tabs and keys |
 | 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | ⚠️ 3.5.0 on 3.6.1 pushed (`af453b5`); Notation 354 + Quantities 736 pass, strict 224 → 0 (Exercise guard for 11 small pools); 66 OpenStax Chemistry 2e licences corrected; Neon splash; **to do (Claude): whole App test project**; Ron: hand-test round 3.5.0; Part II add-on still pending |
