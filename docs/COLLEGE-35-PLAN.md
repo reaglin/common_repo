@@ -1,0 +1,50 @@
+# College PlusBooks · Learning Core 3.5 migration
+
+Started 2026-12-16, after Astra's college review (`CODEX_REVIEW/College/README.md`; her branches `codex/college-review` are merged
+into each book's main and pushed). Each book's next release is **3.5.0** on Learning Core **3.6.0** or later.
+
+## Ron's decisions (2026-12-16)
+
+- **Own windows:** the college books keep their own windows and take the 3.5 parts into them (tab groups, Next/Previous flow,
+  Contribute and instructors' contributions, the promotional-code button). The parts are in Learning Core 3.6.0; how to wire them:
+  `LearningCore/docs/OWN-WINDOW-3.5.md`.
+- **Draft modules** (404 in 14 books) are marked `ready`: Astra's review plus Claude's 3.5 review count; Ron hand-tests each book.
+- **Order:** the 14 books on Learning Core 3.4.4 first, then the four on 1.40 (PythonProgramming+, DataStructures+,
+  WebDevelopment+, GeneralChemistry+).
+- **Astra's learner-activity ideas** (`CODEX_REVIEW/CODEX_SUGGESTIONS_COLLEGE.md`) go into each book's plan for later.
+- **Store:** every book prepared; submitted one a day on the schedule below (Ron submits).
+
+## Tools
+
+`docs/plusbook35-tools/`: `move35.py` (versions, manifest, bundled contributions), `docs35.py` (plan rows W.21/W.22/C.35, hand-test round,
+CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check, strict content check).
+
+## Books
+
+| # | Book | Repo | Core before | Strict findings (Astra) | Status |
+|---|---|---|---|---:|---|
+| 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | 3.5.0 on 3.6.0 pushed (`1d67410`, the pilot); moving to 3.6.1 |
+| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | |
+| 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | |
+| 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | 3.0.0 in certification since 2026-12-10 |
+| 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | |
+| 6 | AppliedDatabase+ | `AppliedDatabasePlus` | 3.4.4 | 29 | |
+| 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | |
+| 8 | MusicTheory+ | `MusicTheoryPlus` | 3.4.4 | 131 | |
+| 9 | HumanAnatomy+ | `HumanAnatomyPlus` | 3.4.4 | 39 | |
+| 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | |
+| 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | |
+| 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | |
+| 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | |
+| 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | |
+| 15 | PythonProgramming+ | `PythonPlus` | 1.40.1 | 25 | |
+| 16 | DataStructures+ | `DataStructuresPlus` | 1.40.1 | 23 | |
+| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 1.40.1 | 76 | |
+| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 1.40.1 | 224 | |
+
+Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
+GeneralChemistry+): move them off-screen before running tests.
+
+## Submission schedule
+
+Proposed when the books are ready (one a day).
