@@ -63,7 +63,10 @@ The book's `CLAUDE.md`, `docs/DEVELOPMENT-PLAN.md` and `docs/COLLEGE-REVIEW.md` 
 6b. **Splash art from Neon** (Ron, 2026-12-16): `python C:\Users\Ron\Source\repos\docs\plusbook35-tools\neon_splash.py <RepoFolder>`.
    If `Neon_Images\<RepoFolder>-splash.png` exists it becomes the book's splash (960 × 540) and `-splash-art.png` the Store hero
    image (`store/images/HeroImage-1920x1080.png`); do what it lists under "Still to do" (a generator that would draw over the splash,
-   a test pinning the old size). If Neon has none yet, nothing changes; say so in the report.
+   a test pinning the old size: change it to 960 × 540 and about 1 MB). Neon finished all 18 college books' art on 2026-12-16, so every
+   book gets it. A book with no splash resource yet adds one the way ManufacturingFundamentalsPlus does (`App.xaml.cs` Splash.Show,
+   closed on the first window's ContentRendered and before any start-up error dialog; csproj `<Resource Include="Images/splash.png" />`;
+   SplashTests: resource present, 960 × 540, under about 1 MB; no test calls Splash.Show) and plan row W.15 ⚠️. Add a hand-test step.
 6c. **Lessons from the first nine books** (2026-12-16):
    - A window whose position a test checks: Windows clamps positions at about -16384, so such a test uses -15000 (Accounting+). Check
      old `PlusBookRulesTests`/`ReadinessTests` for tool windows placed at (0,0) or on a 0,0 work area: move them off the desktop.

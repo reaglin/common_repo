@@ -22,6 +22,12 @@ and marketing picture, as it arrives: `docs/plusbook35-tools/neon_splash.py <Rep
 before their picture arrives get it at release preparation. HSFineArts+ (the first picture) waits for Astra's claim on that book
 to end.
 
+**All 18 college books' art finished 2026-12-16** (Ron: "we will use these for the Splash screens on the next release", i.e. 3.5.0).
+Checked on one sheet: every title right, each with "Loading the book…" and the "a PlusBook" logo. Neon names two files by
+product: `StatisticsPlus-*` (repo `Statsitle`) and `PythonProgrammingPlus-*` (repo `PythonPlus`); the script maps them.
+Manufacturing+, PLC+ and CollegeAlgebra+ swap their drawn splash; Statistics+, AppliedDatabase+, HumanAnatomy+ and Accounting+ had
+none (W.15) and gain one. The seven finished books are done by one agent; the books in progress do it as step 6b.
+
 ## Tools
 
 `docs/plusbook35-tools/`: `move35.py` (versions, manifest, bundled contributions), `docs35.py` (plan rows W.21/W.22/C.35, hand-test round,

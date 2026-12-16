@@ -19,6 +19,8 @@ from pathlib import Path
 ROOT = Path(r"C:\Users\Ron\Source\repos")
 NEON = ROOT / "Neon_Images"
 SPLASH_SIZE, ART_SIZE = (960, 540), (1920, 1080)
+# Neon names a few files by product, not by folder.
+NEON_NAME = {"Statsitle": "StatisticsPlus", "PythonPlus": "PythonProgrammingPlus"}
 
 
 def size(p):
@@ -33,7 +35,7 @@ def main():
     if not args:
         sys.exit(__doc__)
     repo = ROOT / args[0]
-    name = repo.name
+    name = NEON_NAME.get(repo.name, repo.name)
     splash, art = NEON / f"{name}-splash.png", NEON / f"{name}-splash-art.png"
     if not splash.exists():
         print(f"{name}: Neon has no splash yet ({splash.name} not in Neon_Images); nothing changed.")
