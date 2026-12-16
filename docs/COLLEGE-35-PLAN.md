@@ -23,10 +23,10 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 
 | # | Book | Repo | Core before | Strict findings (Astra) | Status |
 |---|---|---|---|---:|---|
-| 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | 3.5.0 on 3.6.0 pushed (`1d67410`, the pilot); moving to 3.6.1 |
-| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | |
-| 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | |
-| 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | 3.0.0 in certification since 2026-12-10 |
+| 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`ba337c9`); 971 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\ManufacturingFundamentalsPlus.exe`) |
+| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | in progress (Claude agent, 2026-12-16) |
+| 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | in progress (Claude agent, 2026-12-16) |
+| 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | in progress (Claude agent, 2026-12-16); 3.0.0 in certification since 2026-12-10 |
 | 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | |
 | 6 | AppliedDatabase+ | `AppliedDatabasePlus` | 3.4.4 | 29 | |
 | 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | |
