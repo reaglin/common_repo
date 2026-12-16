@@ -1,12 +1,34 @@
 """Record a book (HS or college)'s move to Learning Core 3.5 in its plan, hand-test guide and CLAUDE.md.
 usage: python docs35.py <repo dir> <book name> <version> <core> <review text file> <extra hand-test steps file or ->"""
 import re, sys
+
+def site_folder(repo, content_folder):
+    """The book's folder on softwareplus.ai: LearningProgram.SiteFolder in its source, else the content folder."""
+    import re as _re
+    for cs in repo.glob("src/**/*.cs"):
+        if "/obj/" in cs.as_posix() or "/bin/" in cs.as_posix():
+            continue
+        m = _re.search(r'SiteFolder\s*=\s*"([^"]+)"', cs.read_text(encoding="utf-8", errors="ignore"))
+        if m:
+            return m.group(1)
+    return content_folder
+
+def exe_name(repo):
+    """The program's exe name: the AssemblyName (or project name) of the WinExe project under src/."""
+    import re as _re
+    for cs in sorted(repo.glob("src/*/*.csproj")):
+        t = cs.read_text(encoding="utf-8", errors="ignore")
+        if "WinExe" in t:
+            m = _re.search(r"<AssemblyName>([^<]+)<", t)
+            return m.group(1) if m else cs.stem
+    return None
 from pathlib import Path
 
 repo, name, ver, core, review_file, extra_file = Path(sys.argv[1]), *sys.argv[2:7]
 review = Path(review_file).read_text(encoding="utf-8").strip()
 extra = "" if extra_file == "-" else Path(extra_file).read_text(encoding="utf-8").rstrip() + "\n"
 folder = next(repo.glob("content/*/manifest.json")).parent.name
+site = site_folder(repo, folder)
 import datetime, json as _json
 date = datetime.date.today().isoformat()
 _man = _json.loads(next(repo.glob("content/*/manifest.json")).read_text(encoding="utf-8"))
@@ -28,10 +50,12 @@ def rw(path, fn):
     t = fn(s.replace("\r\n", "\n"))
     path.write_text(t.replace("\n", nl), encoding="utf-8", newline="")
 
+asm = exe_name(repo) or asm
+
 # --- plan
 rows = [
     f"| W.21 | Tabs in three coloured groups in flow order; Next ▸ / ◂ Previous through Learn → Example → Laboratory → Exercise → Review → next topic; an empty Laboratory invites a contribution (Learning Core 3.5, Ron 2026-12-15) | inherited from Learning Core {core} | ⚠️ built {date} by Claude; Ron: hand-test round \"{ver}\" |",
-    f"| W.22 | Contribute… on the Feedback tab; instructors' contributions on their tabs, read live from `softwareplus.ai/{folder}/contributions.json` with the bundled `content/{folder}/contributions.json` as fallback; privacy page section \"Contributions from instructors\" | Learning Core {core}; privacy page in SoftwarePlus (deployed with the release) | ⚠️ built {date} by Claude; Ron: hand-test round \"{ver}\" |",
+    f"| W.22 | Contribute… on the Feedback tab; instructors' contributions on their tabs, read live from `softwareplus.ai/{site}/contributions.json` with the bundled `content/{folder}/contributions.json` as fallback; privacy page section \"Contributions from instructors\" | Learning Core {core}; privacy page in SoftwarePlus (deployed with the release) | ⚠️ built {date} by Claude; Ron: hand-test round \"{ver}\" |",
     f"| C.35 | Claude review of Astra's prepublication work (three-AI rule) before 3.5 | {review} |",
 ]
 def plan(s):
@@ -66,7 +90,7 @@ rnd = f"""
 
 ## Round — {ver} on Learning Core 3.5 ({date})
 
-Open `manual-test\\{asm}.exe` (already built: version {ver}, Learning Core {core}), sign in, open the first topic of Part I.
+Open `manual-test\\{asm}.exe` (already built: version {ver}, Learning Core {core}), sign in, open the book's first topic.
 
 1. The tabs are in three coloured groups and every word fits inside its tab: green **Learn, Example, Laboratory, Exercise,
    Review**; blue **{blue}**; amber **My notes, Feedback, Ask the AI, Print**. Hover a tab: the tooltip

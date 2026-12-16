@@ -10,6 +10,27 @@ repo, new, core = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
 site_root = Path(r"C:\Users\Ron\Source\repos\SoftwarePlus\site")
 changed = []
 
+def site_folder(repo, content_folder):
+    """The book's folder on softwareplus.ai: LearningProgram.SiteFolder in its source, else the content folder."""
+    import re as _re
+    for cs in repo.glob("src/**/*.cs"):
+        if "/obj/" in cs.as_posix() or "/bin/" in cs.as_posix():
+            continue
+        m = _re.search(r'SiteFolder\s*=\s*"([^"]+)"', cs.read_text(encoding="utf-8", errors="ignore"))
+        if m:
+            return m.group(1)
+    return content_folder
+
+def exe_name(repo):
+    """The program's exe name: the AssemblyName (or project name) of the WinExe project under src/."""
+    import re as _re
+    for cs in sorted(repo.glob("src/*/*.csproj")):
+        t = cs.read_text(encoding="utf-8", errors="ignore")
+        if "WinExe" in t:
+            m = _re.search(r"<AssemblyName>([^<]+)<", t)
+            return m.group(1) if m else cs.stem
+    return None
+
 def sub(path: Path, pattern: str, repl: str, count=0):
     s = path.read_text(encoding="utf-8")
     t, n = re.subn(pattern, repl, s, count=count)
@@ -59,10 +80,11 @@ for t in repo.glob("tests/**/*.cs"):
         continue
     sub(t, rf'Assert\.Equal\("{re.escape(old)}", ', f'Assert.Equal("{new}", ')
 
-site = site_root / folder / "contributions.json"
+sitef = site_folder(repo, folder)
+site = site_root / sitef / "contributions.json"
 dest = manifest.parent / "contributions.json"
 dest.write_text(site.read_text(encoding="utf-8") if site.exists()
-                else json.dumps({"program": folder, "contributions": []}, indent=2) + "\n", encoding="utf-8", newline="\n")
+                else json.dumps({"program": sitef, "contributions": []}, indent=2) + "\n", encoding="utf-8", newline="\n")
 changed.append(f"{dest.relative_to(repo)} (bundled)")
 print(f"{repo.name}: {old} -> {new}, core {core}, folder {folder}")
 print("\n".join("  " + c for c in changed))
