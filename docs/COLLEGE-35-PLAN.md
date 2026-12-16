@@ -47,7 +47,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | # | Book | Repo | Core before | Strict findings (Astra) | Status |
 |---|---|---|---|---:|---|
 | 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`ba337c9`); 971 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\ManufacturingFundamentalsPlus.exe`) |
-| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`0b66eba`); strict 0; Neon splash; Ron: hand-test round 3.5.0 (steps 1–9); 3.1.0 live since 2026-12-15 |
+| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`0b66eba`); strict 0; Neon splash; Ron: hand-test round 3.5.0 (steps 1–9); 3.1.0 live since 2026-12-15; full App 137 + Wpf 61 rerun by Claude, pass |
 | 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`fceb792`); 578 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\PLCPlus.exe`); the instructors' review site needs regenerating at release |
 | 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`56cadcd`); 748 tests, strict 0; Ron: hand-test round 3.5.0; held until 3.0.0 (in certification since 2026-12-10) is live |
 | 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`f57d5f8`); 824 tests, strict 23 → 0; Ron: hand-test round 3.5.0; decide: keep the generated Review page (step 6)? |
@@ -62,7 +62,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | in progress (Claude agent, 2026-12-16) |
 | 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
 | 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | in progress (Claude agent, 2026-12-16) |
-| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | |
+| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | in progress (Claude agent, 2026-12-16) |
 | 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | |
 
 Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
