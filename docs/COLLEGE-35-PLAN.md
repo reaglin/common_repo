@@ -58,10 +58,10 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | ⚠️ 3.5.0 on 3.6.1 pushed (`27afa9c`); strict 239 → 0; 93 OpenStax Calculus licences corrected; Neon splash (W.15); Ron: hand-test round 3.5.0, two new check questions (m8 q14, m16 q15); 2.0.0 live since 2026-12-15 |
 | 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | in progress (Claude agent, 2026-12-16) |
 | 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | ⚠️ 3.5.0 on 3.6.1 pushed (`2adfc7c`); 181 tests, strict 46 → 0; Neon splash (W.15); Ron: hand-test round 3.5.0; decide: keep the 17 new Lab/optional check questions?; 2.0.0 live since 2026-12-15 |
-| 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | in progress (Claude agent, 2026-12-16) |
+| 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | ⚠️ 3.5.0 on 3.6.1 pushed (`a779cbf`); 223 tests, strict 79 → 0; Neon splash; **fixes a wrong key in live 2.0.0** (m6 q15: keyed from u_rep 0.0012, the budget says 0.0016: 0.0074 vs 0.0077 mm, checked by Claude); Ron: hand-test round 3.5.0, read 24 new check questions |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | in progress (Claude agent, 2026-12-16) |
 | 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
-| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | |
+| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | in progress (Claude agent, 2026-12-16) |
 | 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | |
 | 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | |
 
