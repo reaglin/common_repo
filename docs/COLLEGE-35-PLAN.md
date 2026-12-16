@@ -25,9 +25,9 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 |---|---|---|---|---:|---|
 | 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`ba337c9`); 971 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\ManufacturingFundamentalsPlus.exe`) |
 | 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | in progress (Claude agent, 2026-12-16) |
-| 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | in progress (Claude agent, 2026-12-16) |
+| 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`fceb792`); 578 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\PLCPlus.exe`); the instructors' review site needs regenerating at release |
 | 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | in progress (Claude agent, 2026-12-16); 3.0.0 in certification since 2026-12-10 |
-| 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | |
+| 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | in progress (Claude agent, 2026-12-16) |
 | 6 | AppliedDatabase+ | `AppliedDatabasePlus` | 3.4.4 | 29 | |
 | 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | |
 | 8 | MusicTheory+ | `MusicTheoryPlus` | 3.4.4 | 131 | |
