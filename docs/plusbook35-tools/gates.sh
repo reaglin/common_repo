@@ -2,6 +2,9 @@
 # usage: gates.sh <repo dir>   — tests, quiz gate, strict content gate
 cd "$1" || exit 1
 f=$(ls -d content/*/ | head -1); f=${f%/}
-dotnet test --no-build -v q 2>&1 | grep -E "Failed |Passed!|Failed!"
+# one test project at a time (all at once made window tests fail from contention), naming any failed test
+for t in $(ls tests/*/*.csproj 2>/dev/null); do
+  dotnet test "$t" --no-build -v q -m:1 2>&1 | grep -E "^\s+Failed |Passed!|Failed!"
+done
 [ -f tools/quizlib.py ] && python tools/quizlib.py --check 2>&1 | tail -1
 dotnet run --project C:/Users/Ron/Source/repos/LearningCore/tools/Learning.Cli/Learning.Cli.csproj -- check $f --strict 2>&1 | tail -1
