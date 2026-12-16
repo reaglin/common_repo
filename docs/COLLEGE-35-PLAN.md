@@ -30,6 +30,13 @@ none (W.15) and gain one. The seven finished books are done (2026-12-16: Manufac
 `a99fb4f`, AppliedDatabase `21a8b8e`, HumanAnatomy `ac0cd1f`, Accounting `ea8e756`; hand-test copies rebuilt; each book's
 `make-store-assets.ps1` now copies Neon's hero art when present); the books in progress do it as step 6b.
 
+## The four "1.40" books (checked 2026-12-16)
+
+PythonProgramming+, DataStructures+, WebDevelopment+ and GeneralChemistry+ were already moved to Learning Core 3.4.4 by Astra's merge
+(`Connect Resources and correct college review findings`), so they follow the same brief as the other fourteen. Their folders hold
+no earlier local edits beyond `__pycache__` noise and one line-ending-only change (GeneralChemistry+ `elements.json`); WebDevelopment+'s
+stash is the same noise.
+
 ## Tools
 
 `docs/plusbook35-tools/`: `move35.py` (versions, manifest, bundled contributions), `docs35.py` (plan rows W.21/W.22/C.35, hand-test round,
@@ -40,7 +47,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | # | Book | Repo | Core before | Strict findings (Astra) | Status |
 |---|---|---|---|---:|---|
 | 1 | ManufacturingFundamentals+ | `ManufacturingFundamentalsPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`ba337c9`); 971 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\ManufacturingFundamentalsPlus.exe`) |
-| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | in progress (Claude agent, 2026-12-16) |
+| 2 | ArtificialIntelligence+ | `ArtificialIntelligencePlus` | 3.4.1 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`0b66eba`); strict 0; Neon splash; Ron: hand-test round 3.5.0 (steps 1–9); 3.1.0 live since 2026-12-15 |
 | 3 | PLC+ | `PLCPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`fceb792`); 578 tests, strict 0; Ron: hand-test round 3.5.0 (`manual-test\PLCPlus.exe`); the instructors' review site needs regenerating at release |
 | 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`56cadcd`); 748 tests, strict 0; Ron: hand-test round 3.5.0; held until 3.0.0 (in certification since 2026-12-10) is live |
 | 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`f57d5f8`); 824 tests, strict 23 → 0; Ron: hand-test round 3.5.0; decide: keep the generated Review page (step 6)? |
@@ -53,10 +60,10 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | ⚠️ 3.5.0 on 3.6.1 pushed (`2adfc7c`); 181 tests, strict 46 → 0; Neon splash (W.15); Ron: hand-test round 3.5.0; decide: keep the 17 new Lab/optional check questions?; 2.0.0 live since 2026-12-15 |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | in progress (Claude agent, 2026-12-16) |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | in progress (Claude agent, 2026-12-16) |
-| 15 | PythonProgramming+ | `PythonPlus` | 1.40.1 | 25 | |
-| 16 | DataStructures+ | `DataStructuresPlus` | 1.40.1 | 23 | |
-| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 1.40.1 | 76 | |
-| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 1.40.1 | 224 | |
+| 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra\'s merge) | 25 | |
+| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra\'s merge) | 23 | |
+| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra\'s merge) | 76 | |
+| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra\'s merge) | 224 | |
 
 Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
 GeneralChemistry+): move them off-screen before running tests.
