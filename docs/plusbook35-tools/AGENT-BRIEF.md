@@ -48,6 +48,10 @@ The book's `CLAUDE.md`, `docs/DEVELOPMENT-PLAN.md` and `docs/COLLEGE-REVIEW.md` 
      optional — then record that in the outcome map / plan instead.
    - Answer-length bias: rewrite distractors so the right answer is not usually the longest, each a plausible student mistake.
    The aim is `Learning.Cli check content/<folder> --strict` at **0 problems**.
+   - **Resource licences:** check each OpenStax (and other open textbook) title's licence in the book's `resources.json` against the
+     title's own preface page (some OpenStax books are CC BY 4.0, others CC BY-NC-SA 4.0: CollegeAlgebra+ had 61 entries wrong,
+     2026-12-16). Fix both catalogs (`content/<folder>/resources.json`, `docs/resources.json`) and `docs/RESOURCES.md` with a targeted
+     text change (don't reformat the JSON).
 4. **Tests:** the book's own, plus new ones like the pilot's `FlowTests` (tab order and groups, Ctrl+3/4, Next through a topic into
    the next and Previous back, a contributed example in the strip from a test catalog, the Contribute address with `item=` and
    `tab=`, the tabs inside the control at 1280 × 720).
