@@ -62,7 +62,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | ⚠️ 3.5.0 on 3.6.1 pushed (`aeb4c4d`); 527 tests, strict 140 → 0; Neon splash; Ron: hand-test round 3.5.0, keep the 37 Lab-outcome check questions?, subject check of m3 q13 vs 3.4 (tool length) and m4 q16; softwareplus.ai/robotics help names old Ctrl+3/4; 1.0.0 live |
 | 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
 | 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`29f8654`); strict 23 → 0; Neon splash; **to do (Claude): full App test run and the hand-test copy (stopped for low memory)**; Ron: hand-test round 3.5.0; OpenDSA licence ambiguous (MIT vs "All rights reserved"); 2.0.0 never submitted |
-| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | in progress (Claude agent, 2026-12-16) |
+| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | ⚠️ 3.5.0 on 3.6.1 pushed (`8451251`); App 49 + Browser 21 pass, strict 76 → 0; Neon splash; **to do (Claude): WebDev.Checking tests (stopped for low memory)**; Ron: hand-test round 3.5.0, REVIEW-LIST 26–28 (221 rebalanced questions, m14 q7 ADA Title II dates, javascript.info licence); softwareplus.ai/webdevelopment/help needs the new tabs and keys |
 | 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | in progress (Claude agent, 2026-12-16) |
 
 Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
