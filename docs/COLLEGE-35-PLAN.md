@@ -26,7 +26,9 @@ to end.
 Checked on one sheet: every title right, each with "Loading the book…" and the "a PlusBook" logo. Neon names two files by
 product: `StatisticsPlus-*` (repo `Statsitle`) and `PythonProgrammingPlus-*` (repo `PythonPlus`); the script maps them.
 Manufacturing+, PLC+ and CollegeAlgebra+ swap their drawn splash; Statistics+, AppliedDatabase+, HumanAnatomy+ and Accounting+ had
-none (W.15) and gain one. The seven finished books are done by one agent; the books in progress do it as step 6b.
+none (W.15) and gain one. The seven finished books are done (2026-12-16: Manufacturing `f028b76`, PLC `e8fc014`, CollegeAlgebra `bf655cd`, Statistics
+`a99fb4f`, AppliedDatabase `21a8b8e`, HumanAnatomy `ac0cd1f`, Accounting `ea8e756`; hand-test copies rebuilt; each book's
+`make-store-assets.ps1` now copies Neon's hero art when present); the books in progress do it as step 6b.
 
 ## Tools
 
@@ -48,7 +50,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 9 | HumanAnatomy+ | `HumanAnatomyPlus` | 3.4.4 | 39 | ⚠️ 3.5.0 on 3.6.1 pushed (`037ad79`); 108 tests, strict 39 → 0; OpenStax A&P 2e licence corrected (32); Ron: hand-test round 3.5.0; release notes: Ctrl+3/4 swapped |
 | 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | in progress (Claude agent, 2026-12-16) |
 | 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | in progress (Claude agent, 2026-12-16) |
-| 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | |
+| 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | in progress (Claude agent, 2026-12-16) |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | |
 | 15 | PythonProgramming+ | `PythonPlus` | 1.40.1 | 25 | |
