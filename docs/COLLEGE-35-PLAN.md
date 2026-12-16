@@ -60,10 +60,10 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | ⚠️ 3.5.0 on 3.6.1 pushed (`2adfc7c`); 181 tests, strict 46 → 0; Neon splash (W.15); Ron: hand-test round 3.5.0; decide: keep the 17 new Lab/optional check questions?; 2.0.0 live since 2026-12-15 |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | in progress (Claude agent, 2026-12-16) |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | in progress (Claude agent, 2026-12-16) |
-| 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra\'s merge) | 25 | |
-| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra\'s merge) | 23 | |
-| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra\'s merge) | 76 | |
-| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra\'s merge) | 224 | |
+| 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
+| 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | |
+| 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | |
+| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | |
 
 Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
 GeneralChemistry+): move them off-screen before running tests.
