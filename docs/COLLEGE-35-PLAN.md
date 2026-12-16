@@ -63,7 +63,7 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 15 | PythonProgramming+ | `PythonPlus` | 3.4.4 (Astra's merge) | 25 | in progress (Claude agent, 2026-12-16) |
 | 16 | DataStructures+ | `DataStructuresPlus` | 3.4.4 (Astra's merge) | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`29f8654`); strict 23 → 0; Neon splash; **to do (Claude): full App test run and the hand-test copy (stopped for low memory)**; Ron: hand-test round 3.5.0; OpenDSA licence ambiguous (MIT vs "All rights reserved"); 2.0.0 never submitted |
 | 17 | WebDevelopment+ | `WebDevelopmentPlus` | 3.4.4 (Astra's merge) | 76 | ⚠️ 3.5.0 on 3.6.1 pushed (`8451251`); App 49 + Browser 21 pass, strict 76 → 0; Neon splash; **to do (Claude): WebDev.Checking tests (stopped for low memory)**; Ron: hand-test round 3.5.0, REVIEW-LIST 26–28 (221 rebalanced questions, m14 q7 ADA Title II dates, javascript.info licence); softwareplus.ai/webdevelopment/help needs the new tabs and keys |
-| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | in progress (Claude agent, 2026-12-16) |
+| 18 | GeneralChemistry+ | `GeneralChemistryPlus` | 3.4.4 (Astra's merge) | 224 | ⚠️ 3.5.0 on 3.6.1 pushed (`af453b5`); Notation 354 + Quantities 736 pass, strict 224 → 0 (Exercise guard for 11 small pools); 66 OpenStax Chemistry 2e licences corrected; Neon splash; **to do (Claude): whole App test project**; Ron: hand-test round 3.5.0; Part II add-on still pending |
 
 Four books still have window tests that open on the desktop (Statistics+, CollegeAlgebra+, CollegeCalculus+,
 GeneralChemistry+): move them off-screen before running tests.
