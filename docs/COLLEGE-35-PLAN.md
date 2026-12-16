@@ -37,11 +37,11 @@ CLAUDE.md), `privacy35.py` (privacy page section), `gates.sh` (tests, quiz check
 | 4 | CollegeAlgebra+ | `CollegeAlgebraPlus` | 3.4.4 | 0 | ⚠️ 3.5.0 on 3.6.1 pushed (`56cadcd`); 748 tests, strict 0; Ron: hand-test round 3.5.0; held until 3.0.0 (in certification since 2026-12-10) is live |
 | 5 | Statistics+ | `Statsitle` | 3.4.4 | 23 | ⚠️ 3.5.0 on 3.6.1 pushed (`f57d5f8`); 824 tests, strict 23 → 0; Ron: hand-test round 3.5.0; decide: keep the generated Review page (step 6)? |
 | 6 | AppliedDatabase+ | `AppliedDatabasePlus` | 3.4.4 | 29 | ⚠️ 3.5.0 on 3.6.1 pushed (`293d96c`); 666 tests, strict 29 → 0; Ron: hand-test round 3.5.0; release notes: Ctrl+3 is now Laboratory, Ctrl+4 Exercise |
-| 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | in progress (Claude agent, 2026-12-16) |
+| 7 | Accounting+ | `AccountingPlus` | 3.4.4 | 147 | ⚠️ 3.5.0 on 3.6.1 pushed (`183b882`); 729 tests, strict 147 → 0 (the Exercise never repeats a problem shown as an Example); Ron: hand-test round 3.5.0; 2.0.0 status to check |
 | 8 | MusicTheory+ | `MusicTheoryPlus` | 3.4.4 | 131 | in progress (Claude agent, 2026-12-16) |
 | 9 | HumanAnatomy+ | `HumanAnatomyPlus` | 3.4.4 | 39 | ⚠️ 3.5.0 on 3.6.1 pushed (`037ad79`); 108 tests, strict 39 → 0; OpenStax A&P 2e licence corrected (32); Ron: hand-test round 3.5.0; release notes: Ctrl+3/4 swapped |
 | 10 | CollegeCalculus+ | `CollegeCalculusPlus` | 3.4.4 | 239 | in progress (Claude agent, 2026-12-16) |
-| 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | |
+| 11 | Physics+ | `PhysicsPlus` | 3.4.4 | 83 | in progress (Claude agent, 2026-12-16) |
 | 12 | Circuits+ | `CircuitsPlus` | 3.4.4 | 46 | |
 | 13 | Instrumentation+ | `InstrumentationPlus` | 3.4.4 | 79 | |
 | 14 | Robotics+ | `RoboticsPlus` | 3.4.4 | 140 | |

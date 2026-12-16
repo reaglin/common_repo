@@ -64,6 +64,13 @@ The book's `CLAUDE.md`, `docs/DEVELOPMENT-PLAN.md` and `docs/COLLEGE-REVIEW.md` 
    If `Neon_Images\<RepoFolder>-splash.png` exists it becomes the book's splash (960 × 540) and `-splash-art.png` the Store hero
    image (`store/images/HeroImage-1920x1080.png`); do what it lists under "Still to do" (a generator that would draw over the splash,
    a test pinning the old size). If Neon has none yet, nothing changes; say so in the report.
+6c. **Lessons from the first nine books** (2026-12-16):
+   - A window whose position a test checks: Windows clamps positions at about -16384, so such a test uses -15000 (Accounting+). Check
+     old `PlusBookRulesTests`/`ReadinessTests` for tool windows placed at (0,0) or on a 0,0 work area: move them off the desktop.
+   - Shared Example/Exercise IDs where the problem space is small: the Exercise must never set a problem the learner was shown as
+     an Example (Accounting+ redraws up to 50 times); `examplesAndExercisesDrawDifferentProblems` only quiets the gate, it proves nothing.
+   - If Astra hand-edited generated files, fold the edits into the generators before regenerating (HumanAnatomy+, AppliedDatabase+).
+   - Write files with the repo's own line endings (docs35.py writes LF; a CRLF repo keeps CRLF).
 7. **UX review:** run the `ux-reviewer` agent on the window's changed screens; fix what is clearly right; report the rest.
 8. **Hand-test copy:** `dotnet publish src/<App>/<App>.csproj -c Release -o <scratch folder>`, then replace `manual-test\` with it
    (Ron: the copy lives in `manual-test\` itself, no `latest`; keep a `trials\` folder or similar the book ships beside it, rebuilt if
