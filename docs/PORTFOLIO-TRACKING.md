@@ -1,6 +1,6 @@
 # Portfolio tracking: which program has which shared feature
 
-The per-program tables that used to sit in `CLAUDE.md` (moved 2026-12-09, word for word). The rules themselves are summarised in `CLAUDE.md`; the full wording of each decision is here with its table. **Keep these tables up to date here**: a session that moves a program to a new AI Manager, ships About links, Check for a new version, Send feedback, W.13, or renames a program updates its row in this file.
+The per-program tables that used to sit in `CLAUDE.md` (moved 2026-12-09, word for word). The rules themselves are summarised in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md` (moved out of `CLAUDE.md` 2026-12-17); the full wording of each decision is here with its table. **Keep these tables up to date here**: a session that moves a program to a new AI Manager, ships About links, Check for a new version, Send feedback, W.13, or renames a program updates its row in this file.
 
 ## Every AI program: the latest AI Manager with every release (decided 2026-10-11)
 

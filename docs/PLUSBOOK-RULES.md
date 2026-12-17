@@ -1,0 +1,39 @@
+# Rules every PlusBook follows
+
+Moved out of the root `CLAUDE.md` on 2026-12-17, word for word (Ron: the root file routes; the rules live here). A PlusBook
+also follows every rule in `docs/PROGRAM-RULES.md`.
+
+**Every release on the new Learning Core (3.x) is numbered 3.x.x.x** (Ron, 2026-12-09).
+
+## The rules
+
+PlusBooks are free on the Store (some Parts are paid add-ons), accompany a real course taught by a professor, and use only
+original content (CC BY-NC-SA sources are linked, never copied or given to the AI). The window requirements, each a row
+W.n in every book's plan, added to published books with their next version and to new books from their first
+(details in `LearningCore\docs\PLUSBOOK-FEATURES.md`):
+
+- W.1–W.5 the window's room (parts that fold, PlusBook Tools row, path and help fold, colours per part); W.8 the path
+  hides left; W.9 My notes and Ask the AI (optional) on separate tabs; W.10 feedback about a page; W.11 Fold the parts;
+  **W.12 a Print tab**; **W.13 the outcomes mapped to the course guides** (`docs/OUTCOMES.md` and `outcome-map.json` from the
+  book's outcomes script; model Circuits+ `tools/make_outcomes.py`; gaps are listed for the instructor, not treated as
+  faults); W.13b where each outcome is met (book codes in `LearningCore\docs\OUTCOME-MAP.md`); **W.14 every screen fits
+  1280 × 720** (model Instrumentation+'s `ScreenFit`); **W.15 a splash screen within 3 s** with the PlusBook logo candidate B
+  (model Robotics+); W.16 a Feedback tab; W.17 the start-up fix into the Learning Core.
+- Ron reviews every 4–6 modules; each batch gets a UX and a subject-accuracy review first. The `plusbook-release` skill
+  covers taking a book to the Store.
+- **Every PlusBook is a Course Resource on floridacourserepo.com for every course it can serve** (Ron, 2026-12-11: *"The
+  PlusBooks are resources for a large number of courses in the FloridaCourseRepo.com - these should be added in every case as
+  a resource on the site whenever they can be used as a resource."*). Each book's softwareplus.ai page is listed on the courses
+  in its outcome map and on related catalog courses (those open "Developed for <course> with application to this course"); a course may list
+  several books.
+  The list is `CIATLE-REPO\Tools\resources\plusbooks.json`; `python resources\plusbook_listings.py check` / `apply` (from
+  `CIATLE-REPO\Tools`). Checked at every release (`plusbook-release` go-live step 7) and monthly by the Task Scheduler task
+  "FCR PlusBook listings (monthly)" (report in `CIATLE-REPO\Tools\logs\`). A new book gets its entry when it is written.
+
+## Florida course guides (floridacourserepo.com)
+
+Every PlusBook follows the Florida course guides. A course without a guide is requested on the site (public
+`POST /api/v1/guide-requests`, 5 per hour per IP; the site drafts them at 4 AM Eastern, held ones go to Ron's
+`CIATLE-REPO\decide-requests.cmd`). Save each guide as `docs/sources/<CODE>.md` with a `docs/sources/COURSE-SURVEY.md`
+(models: `ArtificialIntelligencePlus\docs\sources\`; `EducationFoundationsPlus\tools\request_guides.sh` and
+`save_guides.sh` request and save them). The site's own rules: `CIATLE-REPO\Tools\CLAUDE.md`.
