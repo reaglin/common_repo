@@ -29,12 +29,14 @@ repo's `CLAUDE.md` and plan; Store versions in `RELEASES.md`; per-program featur
 the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entry is a line: what it is, the repo, a short
 "now". Before cutting more, ask Ron: he says what to keep. Old long version: `docs/CLAUDE-ARCHIVE-2026-12-09.md`.
 
-## Current priorities (Ron, 2026-12-09)
+## Current priorities (Ron, 2026-12-09; updated 2026-12-17)
 
 1. **Complete and publish ManufacturingFundamentals+**: address its `REVIEW_NOTES.md`, check the program, Ron's
    manual-test, then prepare the release.
-2. **ArtificialIntelligence+**: Phase 0 plan approved (2026-12-09), name reserved; ready for Claude Code Phases 1–9.
-3. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
+2. **EducationFoundations+ is the next PlusBook in development** (Ron, 2026-12-17), on **Learning Core 3.6.x from branch
+   `phase-j-tab-flow`**. Phase 0: learning path out to Ron's reviewers; guides being requested and saved.
+3. **ArtificialIntelligence+**: 3.1.0 in certification; Parts III–VI add-ons after go-live.
+4. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
 
 **Every release on the new Learning Core (3.x) is numbered 3.x.x.x** (Ron, 2026-12-09).
 
@@ -84,12 +86,12 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 submitted 2026-12-09, in certification |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 | `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). 3.1.0 submitted 2026-12-12, in certification (Parts III–VI add-ons after go-live) |
-| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). Name reserved 2026-12-17; Phase 0: survey and guide requests in its `docs/sources/COURSE-SURVEY.md` |
+| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). Next PlusBook in development; Learning Core 3.6.x (`phase-j-tab-flow`). Phase 0: its `docs/LEARNING-PATH.md` with reviewers |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
-hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (not in git). Hydrology+ set aside.
+hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (allowlisted 2026-12-17; commit it from the machine that has it). Hydrology+ set aside.
 **Cybersecurity+** queued (Ron, 2026-12-10): applied, Florida `CET`/`CTS` courses, Unix/Linux taught inside the book; first step
-the guide survey and requests, `CYBERSECURITY-GUIDE-REQUESTS.md` (not in git).
+the guide survey and requests, `CYBERSECURITY-GUIDE-REQUESTS.md` (allowlisted; commit it from the machine that has it).
 
 ## Index: High School PlusBooks (Learning Core 3.5)
 
