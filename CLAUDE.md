@@ -31,12 +31,11 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 
 ## Current priorities (Ron, 2026-12-09; updated 2026-12-17)
 
-1. **Complete and publish ManufacturingFundamentals+**: address its `REVIEW_NOTES.md`, check the program, Ron's
-   manual-test, then prepare the release.
-2. **EducationFoundations+ is the next PlusBook in development** (Ron, 2026-12-17), on **Learning Core 3.6.x from branch
-   `phase-j-tab-flow`**. Phase 0: learning path out to Ron's reviewers; guides being requested and saved.
-3. **ArtificialIntelligence+**: 3.1.0 in certification; Parts III–VI add-ons after go-live.
-4. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
+1. **EducationFoundations+ is the next PlusBook in development** (Ron, 2026-12-17), on **Learning Core 3.6.x from branch
+   `phase-j-tab-flow`**, using the shared **`PlusBookWindow`**. Phase 0: learning path out to Ron's reviewers; guides being
+   requested and saved. (ManufacturingFundamentals+ is published, Ron 2026-12-17.)
+2. **ArtificialIntelligence+**: 3.1.0 in certification; Parts III–VI add-ons after go-live.
+3. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
 
 **Every release on the new Learning Core (3.x) is numbered 3.x.x.x** (Ron, 2026-12-09).
 
@@ -83,10 +82,10 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `CircuitsPlus\` | Circuits+ | EET1015/1021, EGN3373. 2.0.0 prepared (first release) |
 | `InstrumentationPlus\` | Instrumentation+ | ETM1010C, ETS15xx. 2.0.0 prepared (first release) |
 | `RoboticsPlus\` | Robotics+ | ETS1603C, ETS2604… 1.0.0 submitted 2026-12-03 |
-| `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 submitted 2026-12-09, in certification |
+| `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 live (seen 2026-12-15); published (Ron, 2026-12-17) |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 | `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). 3.1.0 submitted 2026-12-12, in certification (Parts III–VI add-ons after go-live) |
-| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). Next PlusBook in development; Learning Core 3.6.x (`phase-j-tab-flow`). Phase 0: its `docs/LEARNING-PATH.md` with reviewers |
+| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). Next PlusBook in development; Learning Core 3.6.x (`phase-j-tab-flow`), shared `PlusBookWindow`. Phase 0: its `docs/LEARNING-PATH.md` with reviewers |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
 hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (allowlisted 2026-12-17; commit it from the machine that has it). Hydrology+ set aside.
