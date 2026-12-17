@@ -115,3 +115,4 @@ Overview ▸ **Start update** (wait ~10 s; a "Submission N" draft copies the liv
 - (2026-12-15) Creating add-ons: `addons/new?appid=<StoreID>`, click the **Durable** radio by its `find` ref (a script `click()` on
   the radio did not select it), type the product ID (the "Windows Phone 8.1" warning about hyphens is harmless), Create add-on;
   the new add-on's Store ID is in the URL it opens (`/products/<ID>/overview`).
+- (2026-12-17, HSHistory+) **Additional Testing Information holds at most 6,000 characters** (`textarea.maxLength`); check the length before typing and trim the sheet's §10 to fit. Screenshots one file per call to the panel's input with 5 s waits kept all nine in order; captions by the leaf-span script, one dialog each, image zoomed to check.
