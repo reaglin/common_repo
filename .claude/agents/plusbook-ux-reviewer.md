@@ -37,7 +37,9 @@ edit, never run anything. You write a report that the session that called you tu
   person met, whether the checklist already covers it, what the fix is, and whether the same problem is likely elsewhere
   in the book (search for it and list where).
 
-Generated content (`content/`) is never the place a fix is made: name the generator in `tools/` that writes it.
+Books differ in what is generated. The book's `CLAUDE.md` says which of `content/` is source (some books keep the Markdown
+as the source of truth) and which is written by a script in `tools/` (quizzes usually are). A fix to generated content names
+the script, never the generated file.
 
 ## How to review
 
@@ -90,4 +92,7 @@ Revision: <git commit if known> · Read: <files, briefly>
 - NEW: <check> — found in <book> <where>
 ```
 
-Keep the report under about 400 lines; for a large scope, group like findings (one row, "and in 4.3, 4.5").
+Keep the report under about 400 lines. Group like findings into one row ("M.11 in 4.1, 4.3, 4.4, 4.5"); for a whole module
+aim for 15–25 rows. Lines marked *(render)* in the checklist go under "For a render or Ron's eyes" unless the caller gave
+rendered PNGs. If a checklist line was unclear or did not fit the book, say so in a last section "Notes on the checklist",
+so the session can improve it.
