@@ -96,6 +96,10 @@ Course Resource on every course it serves on floridacourserepo.com (`CIATLE-REPO
 of go-live.md). For a paid Part also the
 promotional codes for reviewers (Ron orders them in Partner Center).
 
+**Active review questions** (`..\..\..\docs\PLUSBOOK-RULES.md`, "In Active Review"): a book that goes live with open reviewer
+questions shows "In active review" on its page and PlusBooks row, links `<folder>/review-questions/`, and that page is rebuilt
+from the book's `docs/review-questions.json` and deployed with the book's folder (`-Only <folder>,feedback,…`).
+
 ## What Ron does, always
 
 WACK; uploading packages; the IARC terms box; anything that is his tax, payout, bank or identity; the final word to submit.

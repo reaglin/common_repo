@@ -30,6 +30,34 @@ W.n in every book's plan, added to published books with their next version and t
   `CIATLE-REPO\Tools`). Checked at every release (`plusbook-release` go-live step 7) and monthly by the Task Scheduler task
   "FCR PlusBook listings (monthly)" (report in `CIATLE-REPO\Tools\logs\`). A new book gets its entry when it is written.
 
+## In Active Review: open questions go on the website (Ron, 2026-12-18)
+
+Ron: *"It is unlikely that there will be unanimous consent to any of the possible decisions. We will use your recommendations in
+all cases, but we will keep the questions open … none of the books is ever 100% complete. All the books are subject to
+improvement and revision and we have a mechanism to provide that feedback already built into the books … This will be part of
+the rules of the website, that as we produce the books, we also leave the unanswered reviewer questions on the website. We did
+this with BMPFast and it was successful."* And: *"We are going to need to have a review questions page for each book. We will
+make the active questions public, and point out that there are active questions on each book in the feedback form."*
+
+- **A question no one reviewer can settle does not hold the book up.** The book applies Claude's recommendation (the choice
+  marked *How the book does it now*), and the question **stays open**: it says how the book presents it and that this is a
+  decision point that can change. The book's `docs/REVIEW-LIST.md` row reads "In active review: applied <choice>; website
+  question N", not "Decided".
+- **Every PlusBook has a public page of active review questions**, `softwareplus.ai/<folder>/review-questions/`, made from
+  the book's `docs/review-questions.json` by `SoftwarePlus\tools\review-questions\build_review_questions.py` (its docstring
+  gives the file's shape). Each question: what it asks, where in the book, the background, the choices with the one the book
+  uses now marked, and an **Answer** button that opens the feedback form with the book, the page and "Review question N: "
+  filled in. A question's number is never reused; a settled one moves to "Questions settled" with who decided and when.
+- **"In active review" is a book status**: a published book with open questions. No book is ever 100% complete; every page
+  says so and points to the book's own Feedback tab. The book's softwareplus.ai page and its PlusBooks row show the status and
+  link the questions page.
+- **The feedback form points to them**: when it is opened for a book with open questions, it says how many and links the page
+  (`site/feedback/review-questions.js`, written by the same script).
+- **With every batch** (and every release), new open questions go into `review-questions.json` with the batch, the page is
+  rebuilt and deployed (`SoftwarePlus\deploy.ps1 -Only <folder>,feedback`), and answers that come in through the feedback inbox
+  are weighed at the next batch. Questions only Ron can answer (prices, Store, his own hand tests) stay on the REVIEW-LIST and off
+  the page.
+
 ## Florida course guides (floridacourserepo.com)
 
 Every PlusBook follows the Florida course guides. A course without a guide is requested on the site (public
