@@ -66,16 +66,20 @@ make the active questions public, and point out that there are active questions 
 - **Every PlusBook has a public page of active review questions**, `softwareplus.ai/<folder>/review-questions/`, made from
   the book's `docs/review-questions.json` by `SoftwarePlus\tools\review-questions\build_review_questions.py` (its docstring
   gives the file's shape). Each question: what it asks, where in the book, the background, the choices with the one the book
-  uses now marked, and an **Answer** button that opens the feedback form with the book, the page and "Review question N: "
-  filled in. A question's number is never reused; a settled one moves to "Questions settled" with who decided and when.
+  uses now marked, and under it a **public thread of answers** (Ron, 2026-12-18): anyone may answer there, each answer shows
+  after Ron approves it, and a link under each question still sends a private answer through the feedback form. Reviewer
+  questions are not feedback: they gather views on how to approach a question. A question's number is never reused; a decided
+  one moves to "Questions decided" with who decided and when.
+- **The answers inform the book's batches**: before each batch, run `SoftwarePlus\tools\review-questions\collect_answers.py
+  <book>\docs\review-questions.json`; it writes `docs/review-answers.md` (every answer, public or private, under its question).
 - **"In active review" is a book status**: a published book with open questions. No book is ever 100% complete; every page
   says so and points to the book's own Feedback tab. The book's softwareplus.ai page and its PlusBooks row show the status and
   link the questions page.
 - **The feedback form points to them**: when it is opened for a book with open questions, it says how many and links the page
   (`site/feedback/review-questions.js`, written by the same script).
 - **With every batch** (and every release), new open questions go into `review-questions.json` with the batch, the page is
-  rebuilt and deployed (`SoftwarePlus\deploy.ps1 -Only <folder>,feedback`), and answers that come in through the feedback inbox
-  are weighed at the next batch. Questions only Ron can answer (prices, Store, his own hand tests) stay on the REVIEW-LIST and off
+  rebuilt and deployed (`SoftwarePlus\deploy.ps1 -Only <folder>,feedback/review-questions.js`), and the answers in
+  `docs/review-answers.md` are weighed at the next batch. Questions only Ron can answer (prices, Store, his own hand tests) stay on the REVIEW-LIST and off
   the page.
 
 ## Florida course guides (floridacourserepo.com)
