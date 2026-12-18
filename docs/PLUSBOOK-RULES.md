@@ -70,6 +70,9 @@ make the active questions public, and point out that there are active questions 
   after Ron approves it, and a link under each question still sends a private answer through the feedback form. Reviewer
   questions are not feedback: they gather views on how to approach a question. A question's number is never reused; a decided
   one moves to "Questions decided" with who decided and when.
+- **Reviewers** (Ron, 2026-12-18): anyone may answer; a person asks to become a reviewer on softwareplus.ai/reviewers/ (affiliations,
+  expertise), Ron approves, and their personal reviewer link makes their answers appear at once. Approved reviewers get full access
+  to every Part of the books they review. The For Reviewers page explains feedback (private) vs reviewer questions (public).
 - **The answers inform the book's batches**: before each batch, run `SoftwarePlus\tools\review-questions\collect_answers.py
   <book>\docs\review-questions.json`; it writes `docs/review-answers.md` (every answer, public or private, under its question).
 - **"In active review" is a book status**: a published book with open questions. No book is ever 100% complete; every page

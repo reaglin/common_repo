@@ -1,0 +1,14 @@
+{
+  "_about": "Hand-kept facts for docs/RELEASE-PRIORITIES.md (Ron, 2026-12-18: one new PlusBook a day until the backlog is cleared, and two updates a day to live books, in order of downloads; later feedback may set priorities). build.py reads this, RELEASES.md, each repo's version and the feedback/answers on softwareplus.ai, and writes the page. Downloads come from Partner Center (Analytics > Acquisitions, all time): record the number and the date read.",
+  "updated": "2026-12-18",
+  "schedule": [
+    {"date": "2026-12-18", "updates": ["Statistics+", "PythonProgramming+"], "new": [], "note": "Updates prepared as 3.6.0 on Learning Core 3.6.3 (Ron, 2026-12-18)."},
+    {"date": "2026-12-19", "updates": ["HumanAnatomy+", "Accounting+"], "new": [], "note": "Ron, 2026-12-18."}
+  ],
+  "downloads": {
+    "Statistics+": {"count": null, "as_of": null, "rank": 1},
+    "PythonProgramming+": {"count": null, "as_of": null, "rank": 2},
+    "HumanAnatomy+": {"count": null, "as_of": null, "rank": 3},
+    "Accounting+": {"count": null, "as_of": null, "rank": 4}
+  }
+}
