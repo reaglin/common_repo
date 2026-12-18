@@ -1,14 +1,128 @@
 {
-  "_about": "Hand-kept facts for docs/RELEASE-PRIORITIES.md (Ron, 2026-12-18: one new PlusBook a day until the backlog is cleared, and two updates a day to live books, in order of downloads; later feedback may set priorities). build.py reads this, RELEASES.md, each repo's version and the feedback/answers on softwareplus.ai, and writes the page. Downloads come from Partner Center (Analytics > Acquisitions, all time): record the number and the date read.",
+  "_about": "Hand-kept facts for docs/RELEASE-PRIORITIES.md (Ron, 2026-12-18: one new PlusBook a day until the backlog is cleared, and two updates a day to live books, in order of downloads; later feedback may set priorities). build.py reads this, RELEASES.md, each repo's version and the feedback/answers on softwareplus.ai, and writes the page. Downloads come from Partner Center (Insights > Acquisitions, Last 3 months): record the number and the date read.",
   "updated": "2026-12-18",
   "schedule": [
-    {"date": "2026-12-18", "updates": ["Statistics+", "PythonProgramming+"], "new": [], "note": "Updates prepared as 3.6.0 on Learning Core 3.6.3 (Ron, 2026-12-18)."},
-    {"date": "2026-12-19", "updates": ["HumanAnatomy+", "Accounting+"], "new": [], "note": "Ron, 2026-12-18."}
+    {
+      "date": "2026-12-18",
+      "updates": [
+        "Statistics+",
+        "PythonProgramming+"
+      ],
+      "new": [],
+      "note": "Updates prepared as 3.6.0 on Learning Core 3.6.3 (Ron, 2026-12-18)."
+    },
+    {
+      "date": "2026-12-19",
+      "updates": [
+        "HumanAnatomy+",
+        "Accounting+"
+      ],
+      "new": [],
+      "note": "Ron, 2026-12-18."
+    }
   ],
   "downloads": {
-    "Statistics+": {"count": null, "as_of": null, "rank": 1},
-    "PythonProgramming+": {"count": null, "as_of": null, "rank": 2},
-    "HumanAnatomy+": {"count": null, "as_of": null, "rank": 3},
-    "Accounting+": {"count": null, "as_of": null, "rank": 4}
-  }
+    "Statistics+": {
+      "count": 64,
+      "as_of": "2026-12-18",
+      "rank": 1
+    },
+    "PythonProgramming+": {
+      "count": 36,
+      "as_of": "2026-12-18",
+      "rank": 2
+    },
+    "HumanAnatomy+": {
+      "count": 19,
+      "as_of": "2026-12-18",
+      "rank": 3
+    },
+    "Accounting+": {
+      "count": 12,
+      "as_of": "2026-12-18",
+      "rank": 4
+    },
+    "Circuits+": {
+      "count": 12,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "Physics+": {
+      "count": 11,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "WebDevelopment+": {
+      "count": 10,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "MusicTheory+": {
+      "count": 9,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "GeneralChemistry+": {
+      "count": 8,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "Robotics+": {
+      "count": 8,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "PLC+": {
+      "count": 5,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "CollegeAlgebra+": {
+      "count": 4,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "Instrumentation+": {
+      "count": 4,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "AppliedDatabase+": {
+      "count": 3,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "CollegeCalculus+": {
+      "count": 2,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "HSEarthScience+": {
+      "count": 2,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "DataStructures+": {
+      "count": 1,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "ManufacturingFundamentals+": {
+      "count": 1,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "ArtificialIntelligence+": {
+      "count": 0,
+      "as_of": "2026-12-18",
+      "rank": null
+    },
+    "HSBiology+": {
+      "count": 0,
+      "as_of": "2026-12-18",
+      "rank": null
+    }
+  },
+  "downloads_note": "Installs over the last 3 months (Partner Center > Insights > Acquisitions, 'Last 3 months', which covers every PlusBook's time on the Store; data runs about 2 days behind). Statistics+ shows 80 over 12 months, counting the Statistle months. Read by Claude in Chrome 2026-12-18.",
+  "store_status_2026_12_18": "Partner Center apps list: every live PlusBook 'In the Microsoft Store' with no update in progress; HSHistory+ and HSMathematics+ in certification; HSPersonalFinance+ not submitted; HSPhysics+ failed certification 2026-12-15, still a draft (resubmit pending)."
 }

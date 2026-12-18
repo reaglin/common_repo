@@ -17,35 +17,33 @@ Rank is Ron's; then downloads (Partner Center), then feedback waiting. *Repo* is
 
 | # | Book | Live | Engine | In certification | Prepared | Repo | Downloads | Feedback new / to do | Reviewer answers |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Statistics+ | 2.1.0 · changed since (2026-11-24) | before 3.6 | 2.2.0 |  | 3.6.0 | — | 0 / 0 |  |
-| 2 | PythonProgramming+ | 1.0.0 · changed since (2026-11-24) | before 3.6 | 2.0.0 |  | 3.6.0 | — | 0 / 0 |  |
-| 3 | HumanAnatomy+ | 1.0.0 · changed since (2026-11-27) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-| 4 | Accounting+ | 1.0.0 · changed since (2026-12-01) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | AppliedDatabase+ | 1.2.0 · changed since (2026-12-01) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | ArtificialIntelligence+ | 3.1.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | Circuits+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | CollegeAlgebra+ | 2.0.0 (2026-12-03) | before 3.6 | 3.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | CollegeCalculus+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | DataStructures+ | 1.0.0 · changed since (2026-12-01) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | GeneralChemistry+ | 1.0.0 · changed since (2026-11-26) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | HSEarthScience+ | 3.0.1 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | Instrumentation+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | ManufacturingFundamentals+ | 3.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | MusicTheory+ | 1.0.0 · changed since (2026-11-26) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
-|  | Physics+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | PLC+ | 2.0.0 · changed since (2026-12-11) | before 3.6 |  | 3.0.0 | 3.5.0 | — | 0 / 0 |  |
-|  | Robotics+ | 1.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | — | 0 / 0 |  |
-|  | WebDevelopment+ | 1.0.0 · changed since (2026-12-01) | before 3.6 | 2.0.0 |  | 3.5.0 | — | 0 / 0 |  |
+| 1 | Statistics+ | 2.2.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 64 (2026-12-18) | 0 / 0 |  |
+| 2 | PythonProgramming+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 36 (2026-12-18) | 0 / 0 |  |
+| 3 | HumanAnatomy+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 19 (2026-12-18) | 0 / 0 |  |
+| 4 | Accounting+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 12 (2026-12-18) | 0 / 0 |  |
+|  | Circuits+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 12 (2026-12-18) | 0 / 0 |  |
+|  | Physics+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 11 (2026-12-18) | 0 / 0 |  |
+|  | WebDevelopment+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 10 (2026-12-18) | 0 / 0 |  |
+|  | MusicTheory+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 9 (2026-12-18) | 0 / 0 |  |
+|  | GeneralChemistry+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 8 (2026-12-18) | 0 / 0 |  |
+|  | Robotics+ | 1.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 8 (2026-12-18) | 0 / 0 |  |
+|  | PLC+ | 2.0.0 · changed since (2026-12-11) | before 3.6 |  | 3.0.0 | 3.5.0 | 5 (2026-12-18) | 0 / 0 |  |
+|  | CollegeAlgebra+ | 3.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 4 (2026-12-18) | 0 / 0 |  |
+|  | Instrumentation+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 4 (2026-12-18) | 0 / 0 |  |
+|  | AppliedDatabase+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 3 (2026-12-18) | 0 / 0 |  |
+|  | CollegeCalculus+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 2 (2026-12-18) | 0 / 0 |  |
+|  | HSEarthScience+ | 3.0.1 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 2 (2026-12-18) | 0 / 0 |  |
+|  | DataStructures+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 1 (2026-12-18) | 0 / 0 |  |
+|  | ManufacturingFundamentals+ | 3.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 1 (2026-12-18) | 0 / 0 |  |
+|  | ArtificialIntelligence+ | 3.1.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 0 (2026-12-18) | 0 / 0 |  |
+|  | HSBiology+ | 3.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 0 (2026-12-18) | 0 / 0 |  |
 
 ## Not live yet: the new-book backlog
 
 | Book | In certification (submitted) | Prepared | Repo | Feedback new / to do | Reviewer answers |
 |---|---|---|---|---|---|
-| HSBiology+ | 3.0.0 (2026-12-15) |  | 3.5.0 | 0 / 0 |  |
 | HSHistory+ | 3.5.0 (2026-12-17) |  | 3.5.0 | 0 / 0 |  |
 | HSMathematics+ | 3.6.0 (2026-12-18) |  | 3.6.0 | 0 / 0 |  |
 | EducationFoundations+ |  |  |  | 2 / 0 | 3 |
 | HSPersonalFinance+ |  |  |  | 0 / 0 |  |
 | HSPhysics+ |  |  | 3.5.0 | 0 / 0 |  |
-
-Downloads not recorded yet: Statistics+, PythonProgramming+, HumanAnatomy+, Accounting+, AppliedDatabase+, ArtificialIntelligence+, Circuits+, CollegeAlgebra+, CollegeCalculus+, DataStructures+, GeneralChemistry+, HSEarthScience+, Instrumentation+, ManufacturingFundamentals+, MusicTheory+, Physics+, PLC+, Robotics+, WebDevelopment+. Read them in Partner Center (Analytics ▸ Acquisitions) and put them in `priorities.json`.
