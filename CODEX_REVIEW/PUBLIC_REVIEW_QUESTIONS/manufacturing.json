@@ -1,0 +1,200 @@
+{
+  "book": "ManufacturingFundamentals+",
+  "folder": "manufacturing",
+  "color": "#34475A",
+  "icon": "../../images/icons/manufacturing.png",
+  "updated": "2026-12-18",
+  "about": "Consider the decisions learners make as they move from workplace observations and drawings to production and inspection. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should a learner inspect a scene?",
+      "since": "2026-12-18",
+      "where": "3.1 · Hazard recognition",
+      "page": "3.1",
+      "question": "Which detail do novices often overlook that would make a useful second look?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce hazard recognition in a dedicated lesson.",
+          "now": true
+        },
+        {
+          "text": "Show one illustrated work area twice, first for an independent inspection and then with an annotated explanation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What separates a cause from a description?",
+      "since": "2026-12-18",
+      "where": "16.5 · Investigating an incident for its root causes",
+      "page": "16.5",
+      "question": "What evidence should a student request before accepting either account?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study incident investigation in the incident unit.",
+          "now": true
+        },
+        {
+          "text": "Compare two fictional reports of the same event, one ending at an action and one tracing conditions behind it."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How much time should a short safety course give each topic?",
+      "since": "2026-12-18",
+      "where": "17.8 · Product safety and liability",
+      "page": "17.8",
+      "question": "Which decision about product safety or job stress would students need to practice before you would shorten either lesson?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach product safety and job stress as separate core lessons. Supervising for safety is optional.",
+          "now": true
+        },
+        {
+          "text": "Use one fictional production case to introduce both core topics, then offer separate follow-up investigations."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When is another drawing view necessary?",
+      "since": "2026-12-18",
+      "where": "24.2 · Choosing the views",
+      "page": "24.2",
+      "question": "What hidden feature would make the second view genuinely necessary?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach selection of views within orthographic drawing.",
+          "now": true
+        },
+        {
+          "text": "Let students reconstruct two different parts that fit the same first view before adding another projection."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should a tolerance become a decision?",
+      "since": "2026-12-18",
+      "where": "28.1 · Why tolerances; limit dimensions",
+      "page": "28.1",
+      "question": "What should a learner explain about the limits before classifying a result?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Move from the purpose of tolerances to limit dimensions.",
+          "now": true
+        },
+        {
+          "text": "Compare a drawing with three fictional inspection readings near the limits."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should design intent be assessed?",
+      "since": "2026-12-18",
+      "where": "36.1 · Parametric modeling: sketch, feature, tree",
+      "page": "36.1",
+      "question": "What should remain aligned after the change to show that the student captured intent?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce parametric modeling through sketches and features.",
+          "now": true
+        },
+        {
+          "text": "Change a driving dimension after students finish and compare two initially identical models."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What should determine the process choice?",
+      "since": "2026-12-18",
+      "where": "53.8 · Cost per part: tooling and the quantity",
+      "page": "53.8",
+      "question": "Which assumption should they test first when the preferred process changes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare tooling and quantity through cost per part.",
+          "now": true
+        },
+        {
+          "text": "Show two process plans and let students vary batch size, cycle time and scrap separately."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How much finishing belongs in the common course?",
+      "since": "2026-12-18",
+      "where": "57.6 · Electroplating and electroless plating",
+      "page": "57.6",
+      "question": "Which drawing or product requirement would make an introductory coating example worth the class time?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Place plating in a dedicated surface finishing module.",
+          "now": true
+        },
+        {
+          "text": "Include a short coating decision in the earlier materials unit and leave the full process comparison for specialization."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should build orientation be taught?",
+      "since": "2026-12-18",
+      "where": "65.2 · Build orientation and strength across the layers",
+      "page": "65.2",
+      "question": "What evidence should students cite when the easiest orientation to print conflicts with the intended use?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect build orientation with part strength.",
+          "now": true
+        },
+        {
+          "text": "Rotate a single model while displaying layer direction, support needs and a marked load direction."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "Which costs should appear on a print estimate?",
+      "since": "2026-12-18",
+      "where": "77.1 · What a printed part costs",
+      "page": "77.1",
+      "question": "Which costs are most often missing from a beginner’s estimate, and how would you reveal them?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Calculate the cost of a printed part in the costing unit.",
+          "now": true
+        },
+        {
+          "text": "Compare a successful single build with a batch that includes a failed print and finishing time."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

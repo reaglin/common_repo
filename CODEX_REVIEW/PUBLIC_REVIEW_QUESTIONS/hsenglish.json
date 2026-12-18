@@ -1,0 +1,200 @@
+{
+  "book": "HSEnglish+",
+  "folder": "hsenglish",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hsenglish-icon.png",
+  "updated": "2026-12-18",
+  "about": "How should students move from noticing a choice in a text to defending their own reading or revision? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "When should agreement clues disappear?",
+      "since": "2026-12-18",
+      "where": "1.2 · Subject–Verb Agreement Across Intervening Phrases",
+      "page": "1.2",
+      "question": "Which intervening noun would best reveal whether learners are matching the verb to the nearest word?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach subject–verb agreement across intervening phrases.",
+          "now": true
+        },
+        {
+          "text": "Show the sentence with the intervening phrase temporarily dimmed, then restore it for an independent edit."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How many repairs should a sentence receive?",
+      "since": "2026-12-18",
+      "where": "3.1 · Eliminating Comma Splices, Run-Ons & Fragments",
+      "page": "3.1",
+      "question": "Which two correct revisions would you compare to move discussion beyond error spotting?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach correction of comma splices and run-ons.",
+          "now": true
+        },
+        {
+          "text": "Repair one sentence in three ways and ask how punctuation changes emphasis or logical connection."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should a concise revision preserve?",
+      "since": "2026-12-18",
+      "where": "6.4 · Writing & Analysis Lab: Concision, Tone, Register & Cohesive Transitions",
+      "page": "6.4",
+      "question": "Which detail should a student defend keeping even when asked to cut words?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice concision in a writing and analysis lab.",
+          "now": true
+        },
+        {
+          "text": "Compare a very short edit that drops a qualification with a slightly longer one that preserves it."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Where should readers locate a turning point?",
+      "since": "2026-12-18",
+      "where": "21.1 · Plot Architecture, Tension & Pacing",
+      "page": "21.1",
+      "question": "What textual evidence would justify accepting both readings?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect plot structure to tension and pacing.",
+          "now": true
+        },
+        {
+          "text": "Let readers place two plausible turning points on a tension graph and defend them with different lines."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "When does a topic become a theme?",
+      "since": "2026-12-18",
+      "where": "24.1 · Topic vs. Moral Cliché vs. Nuanced Theme",
+      "page": "24.1",
+      "question": "Which detail would force a student to qualify a theme instead of merely adding more words?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Distinguish a topic and a familiar moral from a nuanced thematic claim.",
+          "now": true
+        },
+        {
+          "text": "Revise one broad claim twice as new details complicate it."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "Should students hear the line before scanning it?",
+      "since": "2026-12-18",
+      "where": "26.1 · Syllables, Rhythm & Iambic Pentameter",
+      "page": "26.1",
+      "question": "Which departure from the pattern would be worth discussing for meaning?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach syllables and rhythm alongside iambic pentameter.",
+          "now": true
+        },
+        {
+          "text": "Compare a natural reading with a marked metrical reading using both audio and stress marks."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a reader identify who can hear a line?",
+      "since": "2026-12-18",
+      "where": "27.4 · Writing & Analysis Lab: Drama, Dialogue, Soliloquy & Tragedy/Comedy Structure",
+      "page": "27.4",
+      "question": "Would a blocking diagram or a second short script better explain the difference between an aside and a soliloquy?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Have students distinguish dramatic speech forms in a writing lab.",
+          "now": true
+        },
+        {
+          "text": "Stage the same invented line twice with different listeners and compare what the audience knows."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How much credit should a fair concession receive?",
+      "since": "2026-12-18",
+      "where": "46.4 · Writing & Analysis Lab: Counterarguments, Refutation & Nuanced Synthesis",
+      "page": "46.4",
+      "question": "What should a rubric reward when a writer changes part of the original claim?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice concession and refutation together.",
+          "now": true
+        },
+        {
+          "text": "Give two responses to the same counterclaim and score fairness separately from the strength of the rebuttal."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should a source change roles?",
+      "since": "2026-12-18",
+      "where": "47.1 · Primary vs. Secondary Sources & Academic Credibility",
+      "page": "47.1",
+      "question": "What justification would you accept for treating the same source differently in each investigation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce primary and secondary sources in the research unit.",
+          "now": true
+        },
+        {
+          "text": "Use a single interview in two investigations with different research questions."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "How should listening count in a seminar?",
+      "since": "2026-12-18",
+      "where": "61.4 · Writing & Analysis Lab: Speaking, Listening, Socratic Seminar & Debate Technique",
+      "page": "61.4",
+      "question": "What evidence would let a quieter participant demonstrate careful listening?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice recognizing effective participation in discussion and debate.",
+          "now": true
+        },
+        {
+          "text": "Use an annotated transcript to trace where one speaker accurately builds on another’s contribution."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

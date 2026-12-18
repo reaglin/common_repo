@@ -1,0 +1,162 @@
+{
+  "book": "HSEarthScience+",
+  "folder": "hsearthscience",
+  "color": "#0F6B75",
+  "icon": "../../images/icons/hsearthscience.png",
+  "updated": "2026-12-18",
+  "about": "How should learners use maps, models and measurements to explain changes in Earth and space? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should invisible light be represented?",
+      "since": "2026-12-18",
+      "where": "1.1 · The Electromagnetic Spectrum and Color",
+      "page": "1.1",
+      "question": "What should students say about a color in the image to show they understand what the instrument measured?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce the electromagnetic spectrum as a range of radiation.",
+          "now": true
+        },
+        {
+          "text": "Show one object at several wavelengths with a key explaining how display colors were assigned."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What should learners observe before naming the seasons?",
+      "since": "2026-12-18",
+      "where": "4.1 · Axial Tilt and the Seasons",
+      "page": "4.1",
+      "question": "Which observation would most directly challenge an explanation based only on distance from the Sun?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the seasons through axial tilt.",
+          "now": true
+        },
+        {
+          "text": "Link two locations in opposite hemispheres to the same orbital position and compare daylight and sun angle."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should the first half-life be modeled?",
+      "since": "2026-12-18",
+      "where": "6.1 · Half-Life and Radioactive Decay",
+      "page": "6.1",
+      "question": "When would the variation between runs clarify what half-life means, and when might it distract?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce half-life through radioactive decay.",
+          "now": true
+        },
+        {
+          "text": "Run a small random sample several times beside a smooth decay curve."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Should a boundary be named before its evidence appears?",
+      "since": "2026-12-18",
+      "where": "8.3 · Divergent, Convergent, and Transform Plate Boundaries",
+      "page": "8.3",
+      "question": "Which clue should students cite to distinguish the two boundaries they most often confuse?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare divergent, convergent and transform boundaries in one lesson.",
+          "now": true
+        },
+        {
+          "text": "Present an unnamed cross-section with earthquake depths, then reveal plate motion after a prediction."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should a map become a landscape?",
+      "since": "2026-12-18",
+      "where": "12.2 · Contour Lines and the Rule of Vs",
+      "page": "12.2",
+      "question": "Which elevation labels should remain visible when learners have to justify downstream direction?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach stream direction through contour lines and the rule of Vs.",
+          "now": true
+        },
+        {
+          "text": "Tilt a contour map into a relief view, then return to a new flat map with the stream arrow hidden."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should a moving front be explained?",
+      "since": "2026-12-18",
+      "where": "24.3 · Fronts and Mid-Latitude Cyclones",
+      "page": "24.3",
+      "question": "At what point would you stop the animation and ask for evidence of frontal passage?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study fronts as parts of a mid-latitude cyclone.",
+          "now": true
+        },
+        {
+          "text": "Link a moving weather map to a time series at one stationary town."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How long a window should the graph show first?",
+      "since": "2026-12-18",
+      "where": "26.1 · Weather, Climate, and the Temperature Record",
+      "page": "26.1",
+      "question": "Which axis settings should stay fixed to keep that comparison fair?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Distinguish weather from climate through the temperature record.",
+          "now": true
+        },
+        {
+          "text": "Let students widen the time window on one record and compare the conclusions they drew at different scales."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Should storage be introduced through a shortfall?",
+      "since": "2026-12-18",
+      "where": "29.3 · Solar, Wind, and Storage",
+      "page": "29.3",
+      "question": "What would students have to mark on the graph to explain why the same daily total led to different needs?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach solar, wind and storage together.",
+          "now": true
+        },
+        {
+          "text": "Compare two fictional days with equal energy production but different hourly demand and generation."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

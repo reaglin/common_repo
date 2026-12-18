@@ -1,0 +1,162 @@
+{
+  "book": "AppliedDatabase+",
+  "folder": "applieddatabase",
+  "color": "#B4531A",
+  "icon": "../../images/icons/applieddatabase.png",
+  "updated": "2026-12-18",
+  "about": "How should a database course connect design decisions to the rows a query returns? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where does partial dependency become clear?",
+      "since": "2026-12-18",
+      "where": "4.3 · Second Normal Form (2NF)",
+      "page": "4.3",
+      "question": "Which repeated fact would you have students find before naming the dependency?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach second normal form between first and third normal form.",
+          "now": true
+        },
+        {
+          "text": "Use a single order-line table through all three stages and show an update anomaly at each split."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Which way should students read a relationship?",
+      "since": "2026-12-18",
+      "where": "6.4 · The Entity-Relationship (ER) Model",
+      "page": "6.4",
+      "question": "Which direction better reveals a mistaken assumption about whether a related record is required?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop entities and relationships before drawing an entity–relationship diagram.",
+          "now": true
+        },
+        {
+          "text": "Start with a finished diagram and ask students to write the business rules it implies."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should a broken join look like?",
+      "since": "2026-12-18",
+      "where": "11.2 · JOIN Types and Multi-Table Queries",
+      "page": "11.2",
+      "question": "Would you ask for a predicted row count or a drawing of matched keys before students run the query?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach join types through multi-table queries.",
+          "now": true
+        },
+        {
+          "text": "Drop one condition from a composite-key join and highlight the extra row pairs."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How early should user information shape a design?",
+      "since": "2026-12-18",
+      "where": "16.3 · Collecting User Information",
+      "page": "16.3",
+      "question": "Which client detail would force a meaningful change to the schema?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give user information its own capstone step after design and documentation.",
+          "now": true
+        },
+        {
+          "text": "Open with a short fictional client interview and revise the design when a second user disagrees."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should concurrent work be represented?",
+      "since": "2026-12-18",
+      "where": "21.5 · Review: Isolation Levels, Locking and Concurrency",
+      "page": "21.5",
+      "question": "Where should the timeline stop so a student must predict the value visible to the second session?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Revisit isolation and locking in the transactions module.",
+          "now": true
+        },
+        {
+          "text": "Show two sessions on a shared timeline with a pause before each read or commit."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "Which rows count?",
+      "since": "2026-12-18",
+      "where": "25.2 · COUNT, SUM, AVG",
+      "page": "25.2",
+      "question": "What tiny data set would expose a mistaken assumption about missing values?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce COUNT alongside SUM and AVG.",
+          "now": true
+        },
+        {
+          "text": "Compare the row count and the count of a nullable column on the same five rows."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When should a query plan appear?",
+      "since": "2026-12-18",
+      "where": "27.3 · Reading Execution Plans",
+      "page": "27.3",
+      "question": "How much plan detail could a beginner use to explain why two equivalent queries take different amounts of work?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach execution plans in the performance module after writing queries.",
+          "now": true
+        },
+        {
+          "text": "Offer a simplified plan alongside the first join and return to it after indexing."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Should the document model reuse the relational project?",
+      "since": "2026-12-18",
+      "where": "30.6 · Embedding vs Referencing",
+      "page": "30.6",
+      "question": "Which request would make a student reconsider the original design?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Contrast embedding and referencing in the document database unit.",
+          "now": true
+        },
+        {
+          "text": "Rebuild one part of the earlier capstone in both models using the same read and update requests."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

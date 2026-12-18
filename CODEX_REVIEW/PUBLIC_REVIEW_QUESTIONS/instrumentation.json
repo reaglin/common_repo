@@ -1,0 +1,181 @@
+{
+  "book": "Instrumentation+",
+  "folder": "instrumentation",
+  "color": "#1E4E79",
+  "icon": "../../images/icons/instrumentation.png",
+  "updated": "2026-12-18",
+  "about": "Consider how a student reads a scale, estimates uncertainty and defends a measurement result. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should uncertainty sources be sorted?",
+      "since": "2026-12-18",
+      "where": "6.4 · Type A and Type B uncertainty",
+      "page": "6.4",
+      "question": "Which example would stop learners equating evaluation method with the physical cause of an error?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce Type A and Type B evaluations in the statistics unit.",
+          "now": true
+        },
+        {
+          "text": "Pair a series of repeat readings with supplied calibration information and ask how each contribution was estimated."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What makes an uncertainty budget useful?",
+      "since": "2026-12-18",
+      "where": "6.7 · The uncertainty budget",
+      "page": "6.7",
+      "question": "What change would convince students that one large contribution can dominate many small ones?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Build an uncertainty budget after combining contributions.",
+          "now": true
+        },
+        {
+          "text": "Vary just one contribution and predict whether more repetitions would materially improve the result."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should a nonvisual scale reading work?",
+      "since": "2026-12-18",
+      "where": "7.1 · The inch steel rule",
+      "page": "7.1",
+      "question": "Which information must always be available, and which judgment should still belong to the learner?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Describe the marks on an inch rule in words for a screen reader user.",
+          "now": true
+        },
+        {
+          "text": "Offer a keyboard exploration of adjacent tick marks before giving a complete verbal description on request."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should a vernier alignment be highlighted?",
+      "since": "2026-12-18",
+      "where": "8.2 · The metric vernier caliper",
+      "page": "8.2",
+      "question": "What would demonstrate that a student can distinguish the main-scale value from the vernier contribution?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach reading a metric vernier scale as a measurement task.",
+          "now": true
+        },
+        {
+          "text": "Let students nominate the aligned mark before showing a magnified overlay with nearby candidates."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Which depth micrometer mistake deserves a separate example?",
+      "since": "2026-12-18",
+      "where": "9.3 · The depth micrometer",
+      "page": "9.3",
+      "question": "Do learners actually reverse the count in your lab, or is another mistake more frequent?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give the depth micrometer its own reading lesson.",
+          "now": true
+        },
+        {
+          "text": "Place a reading counted against the printed thimble numbers beside a correct reading and ask for the first disagreement."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What should a calibration record show first?",
+      "since": "2026-12-18",
+      "where": "12.1 · Calibration, step by step: as found and as left",
+      "page": "12.1",
+      "question": "Which earlier measurements would a learner need to question, and what information supports that decision?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Walk through calibration starting with the instrument as found.",
+          "now": true
+        },
+        {
+          "text": "Ask students to compare two records with identical final readings but different initial errors."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a datum frame become tangible?",
+      "since": "2026-12-18",
+      "where": "14.2 · Datums, the datum reference frame and the feature control frame",
+      "page": "14.2",
+      "question": "Which motion would you ask students to predict before the next reference appears?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce datums and their reference frame in the geometric tolerancing unit.",
+          "now": true
+        },
+        {
+          "text": "Show a movable part losing degrees of freedom as each reference is applied."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should a gauge study be planned?",
+      "since": "2026-12-18",
+      "where": "16.2 · Planning a gauge R&R study",
+      "page": "16.2",
+      "question": "What confounding would you want students to identify before they calculate anything?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give planning a gauge repeatability and reproducibility study its own lesson.",
+          "now": true
+        },
+        {
+          "text": "Show a flawed study in which each operator measures different parts and ask for a redesign."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "When should capability be discussed?",
+      "since": "2026-12-18",
+      "where": "17.4 · Cp and Cpk; stable is not capable",
+      "page": "17.4",
+      "question": "What evidence would you want before accepting a capability statement?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Place capability indices after control chart interpretation.",
+          "now": true
+        },
+        {
+          "text": "Compare two runs with similar summary statistics but visibly different time patterns."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

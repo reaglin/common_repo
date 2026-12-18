@@ -1,0 +1,162 @@
+{
+  "book": "HSHealth+",
+  "folder": "hshealth",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hshealth-icon.png",
+  "updated": "2026-12-18",
+  "about": "Please use invented situations when discussing these lessons. We welcome feedback on clarity, privacy and access to classroom support. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "When should the biological vocabulary appear?",
+      "since": "2026-12-18",
+      "where": "2.1 · Eustress, Acute Stress & the HPA Axis",
+      "page": "2.1",
+      "question": "Which part of the sequence would benefit most from a labeled diagram?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce different types of stress alongside the body’s stress response.",
+          "now": true
+        },
+        {
+          "text": "Begin with two fictional school situations and map the response sequence before adding its technical names."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should students practice asking for help?",
+      "since": "2026-12-18",
+      "where": "3.3 · Help-Seeking, Trusted Adults & the 988 Lifeline",
+      "page": "3.3",
+      "question": "What task would demonstrate understanding while keeping personal experiences private?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach help-seeking through trusted adults and available support resources.",
+          "now": true
+        },
+        {
+          "text": "Offer two fictional conversations and let learners identify a clear request for help without acting it out."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What makes a boundary clear in a message?",
+      "since": "2026-12-18",
+      "where": "4.2 · Healthy Boundaries, Digital Safety & Red Flags",
+      "page": "4.2",
+      "question": "Which wording choice would you ask students to explain without requiring personal disclosure?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect healthy boundaries with digital situations.",
+          "now": true
+        },
+        {
+          "text": "Compare two invented group-chat replies and invite learners to revise one for clarity and respect."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Should the label or the package come first?",
+      "since": "2026-12-18",
+      "where": "6.1 · Servings Per Container & the FDA 5/20 %DV Rule",
+      "page": "6.1",
+      "question": "Where would a highlighted unit or second worked example prevent a misleading comparison?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach serving size and servings per container together.",
+          "now": true
+        },
+        {
+          "text": "Show two fictional packages with different serving sizes and ask learners to compare equivalent quantities."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Which cues make a media caption worth questioning?",
+      "since": "2026-12-18",
+      "where": "7.4 · Health & Wellness Lab: What Is This Caption About?",
+      "page": "7.4",
+      "question": "Which cue would you ask students to cite without asking them to evaluate anyone’s appearance?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare the focus of two fictional captions.",
+          "now": true
+        },
+        {
+          "text": "Hide the image first, then reveal it and let students revise their reading of the caption."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should the safety decision stand apart from the arithmetic?",
+      "since": "2026-12-18",
+      "where": "24.4 · Health & Wellness Lab: Standard Drinks and the Overdose Response",
+      "page": "24.4",
+      "question": "What layout would make it unmistakable that an urgent response must never wait for a numerical estimate?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Distinguish an emergency response from a standard-drink calculation in the same lab.",
+          "now": true
+        },
+        {
+          "text": "Use separate fictional cases and assess the safety decision independently of any calculation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a recognition activity show its limits?",
+      "since": "2026-12-18",
+      "where": "26.4 · Health & Wellness Lab: FAST Stroke Signs and the CPR Rhythm",
+      "page": "26.4",
+      "question": "What wording would keep learners from mistaking completion of an on-screen activity for a practical qualification?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Pair recognition of stroke signs with a rhythm activity in the laboratory.",
+          "now": true
+        },
+        {
+          "text": "Separate recognition from the rhythm demonstration and add a teacher-led debrief on what requires supervised practice."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should students judge a health claim?",
+      "since": "2026-12-18",
+      "where": "28.1 · Clinical Evidence Pyramid & Spotting Quackery",
+      "page": "28.1",
+      "question": "Which detail would students have to cite before deciding what the evidence can support?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce a hierarchy of clinical evidence.",
+          "now": true
+        },
+        {
+          "text": "Compare two fictional headlines with short descriptions of the studies behind them."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

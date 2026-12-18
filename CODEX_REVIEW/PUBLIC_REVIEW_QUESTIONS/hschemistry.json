@@ -1,0 +1,200 @@
+{
+  "book": "HSChemistry+",
+  "folder": "hschemistry",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hschemistry-icon.png",
+  "updated": "2026-12-18",
+  "about": "These questions concern how high school students move between symbols, particle diagrams and laboratory evidence. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where does the measured mass go?",
+      "since": "2026-12-18",
+      "where": "1.1 · Pure Substances, Mixtures & Conservation of Mass",
+      "page": "1.1",
+      "question": "What should learners include in their explanation if the reading on one balance falls?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use conservation of mass alongside the classification of matter.",
+          "now": true
+        },
+        {
+          "text": "Show the same reaction in open and closed diagrams with a movable boundary around what is weighed."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Which particle should students change first?",
+      "since": "2026-12-18",
+      "where": "2.4 · Lab: Building Neutral Atoms, Isotopes & Ions",
+      "page": "2.4",
+      "question": "Which pair of comparisons would reveal whether a student confuses an isotope with an ion?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Build neutral atoms, isotopes and ions in a lab.",
+          "now": true
+        },
+        {
+          "text": "Lock two particle counts at a time and require predictions about element, mass number and charge before each change."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should a periodic trend heatmap reveal?",
+      "since": "2026-12-18",
+      "where": "4.4 · Lab: Periodic Trend Heatmaps Across 118 Elements",
+      "page": "4.4",
+      "question": "When should students encounter an exception to a broad trend?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Investigate trends using periodic table heatmaps.",
+          "now": true
+        },
+        {
+          "text": "Hide one square and invite a prediction from its neighbors before showing the actual value."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should learners distinguish force from energy?",
+      "since": "2026-12-18",
+      "where": "5.2 · Ionic Crystal Lattices, Coulomb's Law & Conductivity",
+      "page": "5.2",
+      "question": "Which comparison at twice the separation would make it clear why the two quantities scale differently?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use ionic attraction to connect charge and separation with the interaction between ions.",
+          "now": true
+        },
+        {
+          "text": "Plot force magnitude and the magnitude of potential energy against distance on separate labeled axes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should students move from flat bonds to a polar molecule?",
+      "since": "2026-12-18",
+      "where": "6.3 · VSEPR 3D Molecular Geometry & Molecular Polarity",
+      "page": "6.3",
+      "question": "What pair of shapes would make cancellation easiest to explain?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect three-dimensional molecular geometry and polarity.",
+          "now": true
+        },
+        {
+          "text": "Rotate two molecules with polar bonds and reveal the net dipole only after students draw the bond arrows."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "When should a conversion stop at moles?",
+      "since": "2026-12-18",
+      "where": "8.2 · Two-Step Grams <-> Moles <-> Particles Conversions",
+      "page": "8.2",
+      "question": "Which representation helps a learner diagnose a reversed conversion factor?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use moles as the intermediate step between grams and particle counts.",
+          "now": true
+        },
+        {
+          "text": "Compare one continuous unit-cancellation chain with a two-row solution that names the quantity at each stop."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Should yield and limiting reactants be taught in one pass?",
+      "since": "2026-12-18",
+      "where": "10.3 · Limiting Reactants & Percent Yield",
+      "page": "10.3",
+      "question": "What would tell you students understand the difference between leftover reactant and missing product?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Treat the limiting reactant and percent yield in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Freeze the calculation after theoretical yield and ask what a measured result could change."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "What should appear to change at equilibrium?",
+      "since": "2026-12-18",
+      "where": "26.1 · Dynamic Equilibrium & Equilibrium Constant (Keq)",
+      "page": "26.1",
+      "question": "Which view would help a learner explain how stable amounts can coexist with continuing reactions?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce dynamic equilibrium alongside its quantitative description.",
+          "now": true
+        },
+        {
+          "text": "Show particle exchanges, reaction rates and concentrations in linked views that can be paused independently."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How closely should a titration curve be sampled?",
+      "since": "2026-12-18",
+      "where": "27.4 · Lab: Strong vs. Weak Acid Titration Curve Investigation",
+      "page": "27.4",
+      "question": "What would help students distinguish the change across one addition from the change across the entire interval?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare strong- and weak-acid curves in a live titration model.",
+          "now": true
+        },
+        {
+          "text": "Place the readings immediately before, at and after equivalence side by side, labeling each volume increment."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "Should the cell diagram follow the learner’s proposal?",
+      "since": "2026-12-18",
+      "where": "28.4 · Lab: Designing High-Voltage Galvanic Cells",
+      "page": "28.4",
+      "question": "Which labels should students have to correct if they reverse the proposed cell?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use a tool that shows the spontaneous direction for the selected pair.",
+          "now": true
+        },
+        {
+          "text": "Keep a learner’s proposed direction visible alongside the spontaneous one and compare their signs."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

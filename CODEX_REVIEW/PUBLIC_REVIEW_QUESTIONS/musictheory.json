@@ -1,0 +1,162 @@
+{
+  "book": "MusicTheory+",
+  "folder": "musictheory",
+  "color": "#23263A",
+  "icon": "../../images/icons/musictheory.png",
+  "updated": "2026-12-18",
+  "about": "These questions link listening, reading notation and writing music. Responses from performers and teachers are welcome. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should learners feel the difference between meters?",
+      "since": "2026-12-18",
+      "where": "2.3 · Simple and compound meter",
+      "page": "2.3",
+      "question": "Would you ask students to tap the beat or mark the groups first? What would you listen for?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare simple and compound meter in the rhythm unit.",
+          "now": true
+        },
+        {
+          "text": "Play six equal subdivisions with two different accent patterns before revealing the written meters."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How much should a replay change?",
+      "since": "2026-12-18",
+      "where": "5.6 · Hearing intervals (aural)",
+      "page": "5.6",
+      "question": "When would you change direction or timbre to test transfer without adding too many difficulties at once?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give interval recognition its own listening lesson.",
+          "now": true
+        },
+        {
+          "text": "Replay the same interval from a different starting pitch before naming it."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Which note should a beginner track in an inversion?",
+      "since": "2026-12-18",
+      "where": "6.3 · Inversions",
+      "page": "6.3",
+      "question": "What voicing would show whether students can distinguish root from lowest note?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach triad inversions after introducing triads.",
+          "now": true
+        },
+        {
+          "text": "Keep the chord tones fixed while one view marks the root and another marks the bass."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "What makes a cadence sound final?",
+      "since": "2026-12-18",
+      "where": "9.1 · Authentic cadences",
+      "page": "9.1",
+      "question": "Which sound or notation detail would you want students to cite in their explanation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study authentic cadences as a named category.",
+          "now": true
+        },
+        {
+          "text": "Hear two endings with the same harmonic motion but different soprano notes before seeing the score."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How many voices should students inspect at once?",
+      "since": "2026-12-18",
+      "where": "11.5 · Parallel, contrary and hidden fifths and octaves",
+      "page": "11.5",
+      "question": "Which pair would you isolate first, and when would you remove the highlighting?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Consider parallel, contrary and hidden motion in four-part writing.",
+          "now": true
+        },
+        {
+          "text": "Isolate two voices, listen and trace the intervals, then restore the full texture."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "Should students hear the underlying line first?",
+      "since": "2026-12-18",
+      "where": "13.1 · Passing and neighbour tones",
+      "page": "13.1",
+      "question": "What would make the difference between stepping onward and returning to the original note audible?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach passing and neighbor tones together.",
+          "now": true
+        },
+        {
+          "text": "Alternate a decorated phrase with its stripped-down version and ask students to sing the structural notes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Should the target chord come before its label?",
+      "since": "2026-12-18",
+      "where": "17.1 · Spelling secondary dominants",
+      "page": "17.1",
+      "question": "Which step would show that students understand the temporary pull toward the target?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice spelling secondary dominants.",
+          "now": true
+        },
+        {
+          "text": "Play a target chord, ask for its own dominant, then put both into the original key."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should a pivot chord be labeled?",
+      "since": "2026-12-18",
+      "where": "19.2 · The pivot chord",
+      "page": "19.2",
+      "question": "When should the second interpretation appear for a listener following the phrase?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study the shared chord in the modulation unit.",
+          "now": true
+        },
+        {
+          "text": "Display both keys’ Roman numerals above the same chord and hide the new key until the cadence."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

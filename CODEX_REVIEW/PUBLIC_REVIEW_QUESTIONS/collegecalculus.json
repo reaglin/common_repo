@@ -1,0 +1,143 @@
+{
+  "book": "CollegeCalculus+",
+  "folder": "collegecalculus",
+  "color": "#4A2E80",
+  "icon": "../../images/icons/collegecalculus.png",
+  "updated": "2026-12-18",
+  "about": "These prompts range from the first encounter with a limit to applications of differential equations. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should introduce a limit?",
+      "since": "2026-12-18",
+      "where": "2.1 · The idea of a limit",
+      "page": "2.1",
+      "question": "Which representation should students see last to test whether they distinguish the limit from the value?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop the idea of approaching a value before formal limit techniques.",
+          "now": true
+        },
+        {
+          "text": "Compare a graph with a hole, a table from both sides and a separately marked function value."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "When should the difference quotient appear?",
+      "since": "2026-12-18",
+      "where": "4.2 · The limit definition of the derivative",
+      "page": "4.2",
+      "question": "What should the learner predict as the points approach without ever dividing by zero?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop the derivative through its limit definition.",
+          "now": true
+        },
+        {
+          "text": "Move a secant point while displaying both the slope and the algebraic quotient."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "When does area stop meaning distance?",
+      "since": "2026-12-18",
+      "where": "10.5 · Net change, displacement and distance",
+      "page": "10.5",
+      "question": "At what point would you pause to ask which total can fall and why?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Discuss net change, displacement and distance together.",
+          "now": true
+        },
+        {
+          "text": "Move the endpoint across a velocity sign change while drawing signed area and accumulated distance separately."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should a slice become a shell?",
+      "since": "2026-12-18",
+      "where": "13.1 · Volumes by cylindrical shells",
+      "page": "13.1",
+      "question": "What feature of the region would you want a student to use when choosing a method?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach cylindrical shells as a volume method.",
+          "now": true
+        },
+        {
+          "text": "Rotate the same region using shells and washers and compare the slices before writing either integral."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Should an inconclusive test appear early?",
+      "since": "2026-12-18",
+      "where": "20.8 · The ratio and root tests",
+      "page": "20.8",
+      "question": "Which follow-up test would you invite students to try, and how should they justify it?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Present ratio and root tests together.",
+          "now": true
+        },
+        {
+          "text": "Show two series with the same inconclusive ratio limit and different convergence behavior."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should learners reverse integration order?",
+      "since": "2026-12-18",
+      "where": "28.3 · Reversing the order of integration",
+      "page": "28.3",
+      "question": "Which boundary would you hide first so students have to recover it from the inequalities?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Change the order of integration in a dedicated lesson.",
+          "now": true
+        },
+        {
+          "text": "Sweep horizontal and vertical strips over one region and mark where a strip must split."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What makes resonance visible?",
+      "since": "2026-12-18",
+      "where": "35.6 · Resonance",
+      "page": "35.6",
+      "question": "Would you contrast damped and undamped models immediately or wait until the first response is understood?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study resonance in the vibrations module.",
+          "now": true
+        },
+        {
+          "text": "Compare time traces at nearby driving frequencies while keeping the other model inputs fixed."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

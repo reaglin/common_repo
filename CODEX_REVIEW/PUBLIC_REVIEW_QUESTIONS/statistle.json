@@ -1,0 +1,143 @@
+{
+  "book": "Statistics+",
+  "folder": "statistle",
+  "color": "#142E4F",
+  "icon": "../../statistle/images/icon.png",
+  "updated": "2026-12-18",
+  "about": "These questions follow a statistical decision from the first look at a sample to an interpretation of the result. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Which data set should introduce averages?",
+      "since": "2026-12-18",
+      "where": "2.2 · Measures of central tendency",
+      "page": "2.2",
+      "question": "What would make students question whether a single average adequately describes a process?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach measures of center before the separate lesson on variability.",
+          "now": true
+        },
+        {
+          "text": "Begin with two samples that have the same mean and different spreads."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should sample size become visible?",
+      "since": "2026-12-18",
+      "where": "6.4 · The effect of sample size on variability",
+      "page": "6.4",
+      "question": "What should move on the screen so learners distinguish the spread of observations from the spread of means?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the inverse square-root rule for standard error.",
+          "now": true
+        },
+        {
+          "text": "Keep the population fixed and overlay sampling distributions for several sample sizes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should students meet confidence coverage?",
+      "since": "2026-12-18",
+      "where": "7.5 · Interpreting confidence intervals",
+      "page": "7.5",
+      "question": "Would you show the population value immediately or reveal it after students commit to an interpretation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain what 95% confidence means across repeated samples.",
+          "now": true
+        },
+        {
+          "text": "Build an interval for each simulated sample and count the misses against a fixed parameter."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Should the costs of decision errors come first?",
+      "since": "2026-12-18",
+      "where": "8.6 · Type I and Type II errors",
+      "page": "8.6",
+      "question": "Which order helps students choose a threshold and explain whose risk it changes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Discuss Type I and Type II errors after significance and p-values.",
+          "now": true
+        },
+        {
+          "text": "Start with the cost of rejecting good parts and accepting bad ones, then name the errors."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What belongs beside the fitted line?",
+      "since": "2026-12-18",
+      "where": "11.2 · Simple linear regression",
+      "page": "11.2",
+      "question": "Which pattern would you use to challenge a convincing-looking straight line?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop simple linear regression before the model evaluation lesson.",
+          "now": true
+        },
+        {
+          "text": "Show a linked residual plot as soon as students fit their first line."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should interactions be introduced?",
+      "since": "2026-12-18",
+      "where": "15.5 · Two-level factorial designs",
+      "page": "15.5",
+      "question": "What would convince you a student can interpret an interaction without relying on a significance label?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Move from two-way analysis of variance to a two-level factorial design.",
+          "now": true
+        },
+        {
+          "text": "Ask learners to sketch the effect of one factor at each setting of the other before the table."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When should a streak be called surprising?",
+      "since": "2026-12-18",
+      "where": "24.4 · Streaks and the hot hand",
+      "page": "24.4",
+      "question": "What features of the sequences should students agree to count before seeing either one?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use the hot hand in sports as the setting for studying streaks.",
+          "now": true
+        },
+        {
+          "text": "Compare an anonymous simulated sequence with a game sequence before revealing their sources."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

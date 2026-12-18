@@ -1,0 +1,181 @@
+{
+  "book": "HSHistory+",
+  "folder": "hshistory",
+  "color": "#7F1D1D",
+  "icon": "../../images/icons/hshistory.png",
+  "updated": "2026-12-18",
+  "about": "How should students compare maps, sources and interpretations across world, European and American history? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Can one source serve two different purposes?",
+      "since": "2026-12-18",
+      "where": "0.1 · Primary vs. Secondary Sources and the HIPP Protocol",
+      "page": "0.1",
+      "question": "How would you ask students to justify the classification for each research question?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Begin by distinguishing primary and secondary sources.",
+          "now": true
+        },
+        {
+          "text": "Present one later textbook passage as evidence about both an earlier event and the era when the textbook was written."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should students read a trade map of West Africa?",
+      "since": "2026-12-18",
+      "where": "4.1 · West African Empires (Ghana, Mali, Songhai) & Swahili Coast",
+      "page": "4.1",
+      "question": "What claim should students be able to support only by combining both sources?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study West African empires in the regional history unit.",
+          "now": true
+        },
+        {
+          "text": "Pair a route map with a brief sourced account of a trading center and mark where each source is silent."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What is lost in a map of exchange?",
+      "since": "2026-12-18",
+      "where": "5.1 · Oceanic Voyages & the Global Columbian Exchange",
+      "page": "5.1",
+      "question": "Which human consequence would a learner miss by looking only at arrows and commodities?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use oceanic voyages and the Columbian Exchange to introduce global connections.",
+          "now": true
+        },
+        {
+          "text": "Follow one crop along a route and pair it with evidence about the people whose labor moved it."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Which map should accompany Partition?",
+      "since": "2026-12-18",
+      "where": "9.1 · Indian Independence, Partition & the 'Year of Africa",
+      "page": "9.1",
+      "question": "How could a student use the account as evidence without treating one experience as representative of everyone?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach independence and Partition together.",
+          "now": true
+        },
+        {
+          "text": "Compare a dated boundary map with a documented journey and a short personal account."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should a printing technology become a historical argument?",
+      "since": "2026-12-18",
+      "where": "22.3 · Gutenberg's Movable-Type Printing Press (1450)",
+      "page": "22.3",
+      "question": "Which evidence would help students distinguish a plausible effect of printing from a claim they cannot substantiate?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give movable type its own lesson in the Renaissance sequence.",
+          "now": true
+        },
+        {
+          "text": "Compare two versions of a text and trace a claim about changes in its circulation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should students weigh competing explanations for industrialization?",
+      "since": "2026-12-18",
+      "where": "26.1 · Why Britain Industrialized First: Coal, Steam & Railroads",
+      "page": "26.1",
+      "question": "Which counterexample would make a student revise the ranking?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Ask why Britain industrialized first.",
+          "now": true
+        },
+        {
+          "text": "Give groups different kinds of evidence and have each rank the explanations before combining the evidence."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How can a map show change within Indigenous societies?",
+      "since": "2026-12-18",
+      "where": "41.1 · Diverse Indigenous Societies of North America Before Contact",
+      "page": "41.1",
+      "question": "What legend or annotation would discourage reading boundaries as permanent and uncontested?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Begin American history with the diversity of Indigenous societies.",
+          "now": true
+        },
+        {
+          "text": "Compare two dated, community-informed maps of one region with a source describing seasonal movement."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "When should context enter a close reading of Douglass?",
+      "since": "2026-12-18",
+      "where": "44.4 · Lab: HIPP Sourcing Frederick Douglass's 1852 Speech",
+      "page": "44.4",
+      "question": "Which phrase would you ask students to reinterpret after the second reading?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Apply a structured sourcing exercise to Frederick Douglass’s 1852 address.",
+          "now": true
+        },
+        {
+          "text": "Read a short passage once without the context prompts and a second time after identifying the audience."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "What should count as a connection across three histories?",
+      "since": "2026-12-18",
+      "where": "60.3 · Lab: Three-Track Global, European & American CCOT Capstone Audit",
+      "page": "60.3",
+      "question": "What evidence should distinguish a connection from events that merely happened near the same date?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Bring world, European and American history together in the final lab.",
+          "now": true
+        },
+        {
+          "text": "Require one documented link and one tempting coincidence that students reject."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

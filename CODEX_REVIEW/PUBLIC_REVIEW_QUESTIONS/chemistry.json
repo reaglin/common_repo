@@ -1,0 +1,181 @@
+{
+  "book": "GeneralChemistry+",
+  "folder": "chemistry",
+  "color": "#16705A",
+  "icon": "../../images/icons/chemistry.png",
+  "updated": "2026-12-18",
+  "about": "Which combinations of particle pictures, measurements and equations help students explain a chemical change? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should make a digit significant?",
+      "since": "2026-12-18",
+      "where": "1.5 · Significant figures",
+      "page": "1.5",
+      "question": "Which pair of readings would help students explain why a trailing zero sometimes conveys information?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach significant figures in the measurement unit.",
+          "now": true
+        },
+        {
+          "text": "Show readings of the same object from two scales with different graduations before giving counting rules."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should students identify the limiting reactant?",
+      "since": "2026-12-18",
+      "where": "5.5 · The limiting reactant",
+      "page": "5.5",
+      "question": "When should the tokens disappear so students must justify the limiting quantity from the equation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work limiting-reactant problems in the stoichiometry sequence.",
+          "now": true
+        },
+        {
+          "text": "Group particle tokens into complete reaction sets before comparing amounts in moles."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should resonance be drawn?",
+      "since": "2026-12-18",
+      "where": "11.6 · Resonance",
+      "page": "11.6",
+      "question": "Which visual cue would discourage interpreting the drawings as a molecule switching back and forth?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop resonance through Lewis structures.",
+          "now": true
+        },
+        {
+          "text": "Keep a composite electron-density picture beside the contributing structures."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should bond polarity become molecular polarity?",
+      "since": "2026-12-18",
+      "where": "12.5 · Molecular polarity",
+      "page": "12.5",
+      "question": "What should students predict before the resultant arrow is shown?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study polarity at the scale of a whole molecule.",
+          "now": true
+        },
+        {
+          "text": "Put a linear and a bent model side by side with adjustable bond dipole arrows."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Which experiments should students compare first?",
+      "since": "2026-12-18",
+      "where": "15.2 · Rate laws and initial rates",
+      "page": "15.2",
+      "question": "What feedback would help when the chosen trials change more than one reactant?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use initial rates to determine the rate law.",
+          "now": true
+        },
+        {
+          "text": "Let students select pairs of trials and highlight every concentration that changed."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "When should an equilibrium approximation be challenged?",
+      "since": "2026-12-18",
+      "where": "16.6 · ICE tables and the small-x approximation",
+      "page": "16.6",
+      "question": "Where should students check both whether the approximation holds and whether the predicted concentrations are possible?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use an initial, change and equilibrium table with the small-change approximation.",
+          "now": true
+        },
+        {
+          "text": "Vary the initial concentration and compare the approximation with an exact solution, including the rejected root."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How many snapshots belong on a titration curve?",
+      "since": "2026-12-18",
+      "where": "18.5 · Strong acid–strong base titrations",
+      "page": "18.5",
+      "question": "Which change in the calculation should a learner be able to explain at the middle point?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study strong acid and strong base titration as a worked case.",
+          "now": true
+        },
+        {
+          "text": "Link a particle view to three positions just before, at and just after equivalence."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Which way do the charges move?",
+      "since": "2026-12-18",
+      "where": "21.3 · Galvanic cells and cell notation",
+      "page": "21.3",
+      "question": "Which missing arrow would best test a learner’s explanation of charge balance?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Pair galvanic cell diagrams with cell notation.",
+          "now": true
+        },
+        {
+          "text": "Animate electrons in the wire and ions in the bridge separately before combining them."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "Where should corrosion enter the course?",
+      "since": "2026-12-18",
+      "where": "25.4 · Corrosion and its prevention",
+      "page": "25.4",
+      "question": "Which part of the case would give students a useful reason to remember the earlier model?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Return to electrochemistry through corrosion in the engineering unit.",
+          "now": true
+        },
+        {
+          "text": "Introduce the same corrosion case alongside galvanic cells and revisit it in the engineering unit."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

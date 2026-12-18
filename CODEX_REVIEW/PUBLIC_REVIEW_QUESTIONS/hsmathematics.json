@@ -1,0 +1,181 @@
+{
+  "book": "HSMathematics+",
+  "folder": "hsmathematics",
+  "color": "#1E3A8A",
+  "icon": "../../images/icons/hsmathematics.png",
+  "updated": "2026-12-18",
+  "about": "Consider the steps students take between a diagram, a rule and an independent solution. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should a battery model do after zero?",
+      "since": "2026-12-18",
+      "where": "2.4 · Lab: Linear Battery Drain and Function Modeling",
+      "page": "2.4",
+      "question": "When would you introduce the distinction between the domain of the formula and the domain of the situation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use a steadily draining laptop battery to model a linear function.",
+          "now": true
+        },
+        {
+          "text": "Extend the line beyond the meaningful interval, then ask learners to restrict the model and defend both endpoints."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "When should learners choose a quadratic method?",
+      "since": "2026-12-18",
+      "where": "6.3 · Solving Any Quadratic With the Quadratic Formula",
+      "page": "6.3",
+      "question": "Which change would make a student reconsider the quickest reliable method?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work through the quadratic formula as a general method.",
+          "now": true
+        },
+        {
+          "text": "Give the same equation by factoring, completing the square and the formula, then change one coefficient."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should rotation rules be learned?",
+      "since": "2026-12-18",
+      "where": "22.2 · Coordinate Rotations About the Origin",
+      "page": "22.2",
+      "question": "What point would expose confusion between clockwise and counterclockwise turns?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study coordinate rotations about the origin.",
+          "now": true
+        },
+        {
+          "text": "Use a transparent rotating grid and ask students to infer a rule from three tracked points."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When is a decimal approximation of π appropriate?",
+      "since": "2026-12-18",
+      "where": "26.2 · Circle Sector Areas and Proportional Slices",
+      "page": "26.2",
+      "question": "When should an exercise accept either approximation, and when should it require an exact answer?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect sector area to a fraction of the whole circle using π.",
+          "now": true
+        },
+        {
+          "text": "Compare exact answers, calculator π and 3.14 for the same sector before choosing a rounding rule."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What should happen near a vertical asymptote?",
+      "since": "2026-12-18",
+      "where": "42.4 · Lab: Rational Asymptote Shifting and Limit Approach",
+      "page": "42.4",
+      "question": "What would you ask a learner to report if the screen appears to connect the two branches?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explore shifting a rational function in a graphing lab.",
+          "now": true
+        },
+        {
+          "text": "Add a table approaching the excluded input from each side before zooming in."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "Which route into radians is most useful?",
+      "since": "2026-12-18",
+      "where": "44.1 · Radian Measure and Unit Circle Coordinates",
+      "page": "44.1",
+      "question": "What should a learner be able to explain about the two central angles before using a conversion rule?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce radian measure alongside unit-circle coordinates.",
+          "now": true
+        },
+        {
+          "text": "Wrap one radius length along circles of two different sizes before labeling any angle in degrees."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When does an extreme value count as an outlier?",
+      "since": "2026-12-18",
+      "where": "61.4 · Lab: Mean vs. Median Outlier Stress Test",
+      "page": "61.4",
+      "question": "How would you distinguish influence on the mean from crossing a formal outlier fence?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Move the fifth score in a small data set and track the mean, median and sample standard deviation.",
+          "now": true
+        },
+        {
+          "text": "Compare the same extreme score in a larger sample, showing how quartiles are computed in each."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Which representation makes the new denominator clear?",
+      "since": "2026-12-18",
+      "where": "63.2 · Conditional Probability and Two-Way Frequency Tables",
+      "page": "63.2",
+      "question": "Which event would you reverse to test whether learners can explain why the two conditional probabilities differ?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use two-way tables to teach conditional probability.",
+          "now": true
+        },
+        {
+          "text": "Shade the eligible group in a table and then redraw it as a branch on a tree."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should a study’s weakest claim be identified?",
+      "since": "2026-12-18",
+      "where": "66.1 · Sampling, Experiments, and Margin of Error",
+      "page": "66.1",
+      "question": "What conclusion would you ask students to defend about generalization or cause?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare sampling and experimental design.",
+          "now": true
+        },
+        {
+          "text": "Show two short studies of the same question, one with random sampling and one with random assignment."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

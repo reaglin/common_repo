@@ -1,0 +1,162 @@
+{
+  "book": "CollegeAlgebra+",
+  "folder": "collegealgebra",
+  "color": "#234E8C",
+  "icon": "../../images/icons/collegealgebra.png",
+  "updated": "2026-12-18",
+  "about": "Where should a graph, a worked equation or a second method enter an algebra lesson? Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should moving a term mean?",
+      "since": "2026-12-18",
+      "where": "5.5 · Variables on both sides",
+      "page": "5.5",
+      "question": "Which step would you ask a student to explain when a negative coefficient remains?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice equations with variables on both sides.",
+          "now": true
+        },
+        {
+          "text": "Show a balance and a line of algebra together, crossing out equal changes on each side."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "When is elimination an obvious choice?",
+      "since": "2026-12-18",
+      "where": "9.5 · Elimination by adding",
+      "page": "9.5",
+      "question": "Which pair of coefficients would make the choice of method worth discussing?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work on elimination by adding equations.",
+          "now": true
+        },
+        {
+          "text": "Show one system solved by graphing, substitution and elimination and ask students to choose for the next system."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "When should an excluded input be recorded?",
+      "since": "2026-12-18",
+      "where": "12.2 · Simplifying rational expressions",
+      "page": "12.2",
+      "question": "Where should the reminder disappear so learners must preserve the restriction themselves?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Practice simplifying rational expressions in the algebra unit.",
+          "now": true
+        },
+        {
+          "text": "Carry the excluded input on every line and revisit it as an open point on a graph."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "What does a forbidden input look like?",
+      "since": "2026-12-18",
+      "where": "17.4 · The domain and denominators",
+      "page": "17.4",
+      "question": "Which representation helps a student distinguish an undefined value from a zero output?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use denominators to reason about domain.",
+          "now": true
+        },
+        {
+          "text": "Offer a short table with one undefined entry before asking for interval notation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Should a transformation move one point or the whole curve first?",
+      "since": "2026-12-18",
+      "where": "18.4 · Describing a transformation point by point",
+      "page": "18.4",
+      "question": "What prediction would expose a reversed horizontal shift?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Describe transformations using individual points.",
+          "now": true
+        },
+        {
+          "text": "Animate the whole curve first and then ask the learner to recover one point’s path."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should the vertex connect the forms of a quadratic?",
+      "since": "2026-12-18",
+      "where": "20.2 · The vertex",
+      "page": "20.2",
+      "question": "Which form would you remove first to test whether a learner understands the turning point?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Focus on finding and interpreting the vertex.",
+          "now": true
+        },
+        {
+          "text": "Compare a graph with standard and vertex forms, hiding one representation on each round."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a hole differ from an asymptote on screen?",
+      "since": "2026-12-18",
+      "where": "22.5 · Holes",
+      "page": "22.5",
+      "question": "What zoom level or table of nearby values would make the distinction convincing?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study holes as a feature of rational functions.",
+          "now": true
+        },
+        {
+          "text": "Compare two functions with the same excluded input, one with a removable factor and one without."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How much ambiguity belongs in model selection?",
+      "since": "2026-12-18",
+      "where": "27.1 · Choosing a model from a table",
+      "page": "27.1",
+      "question": "Which additional input would help students defend their choice instead of guessing a familiar formula?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Ask learners to select a model from a table.",
+          "now": true
+        },
+        {
+          "text": "Show two models that fit the early values almost equally well and ask for one more measurement."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

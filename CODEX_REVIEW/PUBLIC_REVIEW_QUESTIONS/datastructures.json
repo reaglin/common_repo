@@ -1,0 +1,143 @@
+{
+  "book": "DataStructures+",
+  "folder": "datastructures",
+  "color": "#1F6FB2",
+  "icon": "../../images/icons/datastructures.png",
+  "updated": "2026-12-18",
+  "about": "Consider how learners follow an operation, compare structures and explain a performance tradeoff. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should a stack and a queue be compared?",
+      "since": "2026-12-18",
+      "where": "5.6 · Queues vs. stacks, a comparison",
+      "page": "5.6",
+      "question": "Which sequence of insertions and removals would expose a learner who is tracking only the newest item?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare the two structures after students study each separately.",
+          "now": true
+        },
+        {
+          "text": "Feed the same arrivals into both from the outset and pause before each removal."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What should a recursion trace retain?",
+      "since": "2026-12-18",
+      "where": "6.3 · The call stack and recursion",
+      "page": "6.3",
+      "question": "Would filling in the return path help more than stepping further down the calls?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the call stack before the factorial example.",
+          "now": true
+        },
+        {
+          "text": "Keep one card per suspended call with a blank for its eventual return value."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Which inputs should introduce cases?",
+      "since": "2026-12-18",
+      "where": "7.3 · Best, worst and average case analysis",
+      "page": "7.3",
+      "question": "How would you tell whether students are distinguishing input length from input arrangement?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Discuss best, worst and average cases after Big O notation.",
+          "now": true
+        },
+        {
+          "text": "Run a search on three arrangements of the same values and record comparisons first."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Which half of merge sort needs a closer look?",
+      "since": "2026-12-18",
+      "where": "8.4 · Merge sort",
+      "page": "8.4",
+      "question": "Which decision in the merge would you ask a learner to justify, especially when keys tie?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach merge sort as one sorting algorithm between insertion sort and quicksort.",
+          "now": true
+        },
+        {
+          "text": "Let students practice merging two sorted runs before seeing the recursive split."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Should collision strategies share a trace?",
+      "since": "2026-12-18",
+      "where": "10.4 · Collision resolution by chaining",
+      "page": "10.4",
+      "question": "Which comparison would help learners separate the hash function from the collision strategy?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach chaining and open addressing in consecutive lessons.",
+          "now": true
+        },
+        {
+          "text": "Place identical keys into two parallel tables and count visits during the same unsuccessful lookup."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "When should a rotation be named?",
+      "since": "2026-12-18",
+      "where": "13.2 · AVL trees and self-balancing mechanisms",
+      "page": "13.2",
+      "question": "What would you ask them to verify before accepting a repaired tree?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce balancing in the AVL tree lesson after reviewing search trees.",
+          "now": true
+        },
+        {
+          "text": "First ask students to restore balance while preserving the in-order sequence, then label the rotation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Which traversal order differences count?",
+      "since": "2026-12-18",
+      "where": "14.5 · Breadth-first search (BFS)",
+      "page": "14.5",
+      "question": "Which differences should students accept as valid, and what property should stay unchanged?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach breadth-first and depth-first traversal in successive lessons.",
+          "now": true
+        },
+        {
+          "text": "Use the same graph twice with different neighbor orders and show the frontier after each step."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

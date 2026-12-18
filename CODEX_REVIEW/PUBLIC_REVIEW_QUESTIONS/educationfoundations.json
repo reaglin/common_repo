@@ -1,0 +1,834 @@
+{
+  "book": "EducationFoundations+",
+  "folder": "educationfoundations",
+  "color": "#1D5C4D",
+  "icon": "../../images/icons/educationfoundations.png",
+  "updated": "2026-12-18",
+  "about": "EducationFoundations+ is a textbook you work in for the first courses of teacher education: the teaching profession and American schools, the foundations of education, human growth and development, learning, diversity and English learners, and exceptional learners. Teachers and teacher educators are reviewing it as it is written.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Which states should the book set side by side?",
+      "since": "2026-12-17",
+      "where": "Modules 3, 6, 7 and 8, and wherever a state's rules matter",
+      "page": "",
+      "question": "Wherever a state's law or rules matter (governance, funding, certificates, standards, the codes of ethics), the book sets Kentucky and Florida side by side and shows a reader from any other state how to find the same facts on official sites. Should it cover other states too?",
+      "background": [
+        "Two states show how much rules differ without turning every page into a 50-state table. Each added state adds a column to many tables and more facts to keep current."
+      ],
+      "choices": [
+        {
+          "text": "Kentucky and Florida side by side, with how to find any other state's rules.",
+          "now": true
+        },
+        {
+          "text": "Add one or more states (which?)."
+        },
+        {
+          "text": "Describe the patterns nationally and leave state detail to the instructor."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "A figure and a list that say the same thing",
+      "since": "2026-12-17",
+      "where": "2.1, 2.3, 6.2, 7, 9, 11 and 12",
+      "page": "2.1",
+      "question": "In several places a figure was followed by a list or table with the same content. Should the book keep both, keep the figure only, or keep the list only?",
+      "background": [
+        "Keeping both says it twice, which some readers find helpful and others find padded. The figure is quicker to take in; a list is easier to copy into notes. A screen reader reads the figure's own text either way."
+      ],
+      "choices": [
+        {
+          "text": "Keep the figure, and cut the list or table where it adds nothing the figure lacks.",
+          "now": true
+        },
+        {
+          "text": "Keep both."
+        },
+        {
+          "text": "Keep the list or table, and cut the figure."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Routes into teaching and moving between states: one page or two?",
+      "since": "2026-12-17",
+      "where": "6.4 and 6.5",
+      "page": "6.4",
+      "question": "Alternative routes into teaching and moving a certificate to another state were one long page. Should they be two pages?",
+      "background": [
+        "It was the heaviest page of Module 6. Split, each page is shorter and has its own practice quiz; together, the reader sees that both are ways around the traditional path."
+      ],
+      "choices": [
+        {
+          "text": "Two pages: 6.4 Other routes into teaching, 6.5 Moving between states.",
+          "now": true
+        },
+        {
+          "text": "One page, as first written."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kentucky's school councils, taught three times",
+      "since": "2026-12-17",
+      "where": "2.3, 3.2 and 3.4",
+      "page": "2.3",
+      "question": "Kentucky's school councils (school-based decision making) come up in 2.3 (what teachers do beyond the classroom), 3.2 (districts and schools) and 3.4 (Kentucky and Florida). Is that too often?",
+      "background": [
+        "Each mention has a different job: a teacher's role on the council, where the council sits in governance, and why Kentucky has councils at all. Repetition helps a reader who reads one module only; it costs time for one who reads them all."
+      ],
+      "choices": [
+        {
+          "text": "Keep all three.",
+          "now": true
+        },
+        {
+          "text": "Cut 2.3 to two sentences that point to 3.2."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "How the book points to later, paid Parts",
+      "since": "2026-12-17",
+      "where": "Wherever a page points ahead",
+      "page": "",
+      "question": "Parts III to VI are add-ons. When a free page points ahead to one of them, it says so, for example \"Module 56 (Part III, an add-on)\" or \"Module 69 (Part IV, an add-on, coming later)\". Topics that belong to a later book are \"a planned, separate book\". Is that the right way to say it?",
+      "background": [
+        "A reader should know before following a pointer that the page is in a part they may not have. Saying so too often can read as advertising."
+      ],
+      "choices": [
+        {
+          "text": "Name the Part and say it is an add-on, as above.",
+          "now": true
+        },
+        {
+          "text": "Name the module only."
+        },
+        {
+          "text": "Leave pointers into paid Parts out of the free Parts."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Two heavy pages: the state codes of ethics, and grades",
+      "since": "2026-12-17",
+      "where": "8.3, 8.4 and 12.4",
+      "page": "8.3",
+      "question": "Two pages carried two topics each: the Kentucky and Florida codes together with what happens when a complaint is filed (Module 8), and grades together with validity, reliability and fairness (Module 12). Split them?",
+      "background": [
+        "The codes page was the longest in Part I, and its two halves answer different questions (what the rules say; what happens when they are broken). The grades page was trimmed and reads as one argument: a grade is only as good as the assessment behind it."
+      ],
+      "choices": [
+        {
+          "text": "Split the codes page (8.3 the codes, 8.4 when a complaint is filed); keep 12.4 as one trimmed page.",
+          "now": true
+        },
+        {
+          "text": "Split both."
+        },
+        {
+          "text": "Split neither; keep both trimmed."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "One cast of made-up teachers",
+      "since": "2026-12-17",
+      "where": "The whole book",
+      "page": "",
+      "question": "The book's examples use made-up teachers (Ms. Rivera in third grade, Mr. Okafor in high-school biology, and others). Each keeps one grade, subject and character for the whole book. Is a fixed cast a good idea?",
+      "background": [
+        "A fixed cast lets a reader meet the same teacher in different situations and avoids contradictions. It also means the cast cannot cover every grade and subject, and a reader may tire of the same names."
+      ],
+      "choices": [
+        {
+          "text": "A fixed cast, the same teachers throughout.",
+          "now": true
+        },
+        {
+          "text": "New made-up people in each example."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "The objective-checker lab: length and an answer key",
+      "since": "2026-12-17",
+      "where": "10.5",
+      "page": "10.5",
+      "question": "In the lab, students repair weak lesson objectives. Rows 1 to 5 are required and rows 6 to 8 are \"if time allows\", to fit 30 minutes. Is that the right length, and should instructors have an answer key?",
+      "background": [
+        "Each weak objective has more than one good rewrite, so a key can only show examples. A key in the book is also open to the students."
+      ],
+      "choices": [
+        {
+          "text": "Rows 1 to 5 required, 6 to 8 if time allows; no answer key, since many rewrites are right.",
+          "now": true
+        },
+        {
+          "text": "A key of sample rewrites for instructors only."
+        },
+        {
+          "text": "A key of sample rewrites in the book, after the lab."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Florida's newest additions to its code of ethics",
+      "since": "2026-12-17",
+      "where": "8.3",
+      "page": "8.3",
+      "question": "Florida's code of conduct recently added duties about parents' involvement and about instruction on sexual orientation and gender identity. The book names them in one neutral sentence. Is that the right amount?",
+      "background": [
+        "They are part of the rule a Florida teacher must follow, so the book names them. They are also recent and debated, and the rule may change again."
+      ],
+      "choices": [
+        {
+          "text": "Name them in one neutral sentence.",
+          "now": true
+        },
+        {
+          "text": "Shorten it further."
+        },
+        {
+          "text": "Say only that the rule has recent additions and send the reader to the current rule."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Community partners and family law: one page or two?",
+      "since": "2026-12-18",
+      "where": "13.4 and 13.5",
+      "page": "13.4",
+      "question": "Community partners (community schools, Kentucky's Family Resource and Youth Services Centers, Florida's full-service schools) and the law on families (FERPA, parents' rights laws) were one page with two outcomes. Should they be two pages?",
+      "background": [
+        "Together, the page was heavy for one sitting; split, each has its own practice quiz."
+      ],
+      "choices": [
+        {
+          "text": "Two pages: 13.4 Community Partners, 13.5 Families and the Law.",
+          "now": true
+        },
+        {
+          "text": "One page, trimmed."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "The 2025 federal changes on English learners",
+      "since": "2026-12-18",
+      "where": "13.2",
+      "page": "13.2",
+      "question": "In 2025 an executive order named English the official language, and the 2015 federal guidance on English learners was withdrawn. How much should a first-year book say?",
+      "background": [
+        "The statutes and court rulings that protect English learners did not change; what the changes mean in practice is debated."
+      ],
+      "choices": [
+        {
+          "text": "One neutral paragraph: what changed, that the laws did not, and to follow district policy.",
+          "now": true
+        },
+        {
+          "text": "Leave them out and teach only the laws."
+        },
+        {
+          "text": "A fuller section on the debate."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Parents' rights laws",
+      "since": "2026-12-18",
+      "where": "13.5",
+      "page": "13.5",
+      "question": "Florida's Parents' Bill of Rights (2021) and Kentucky's 2023 laws on notice, consent and complaints about materials: how should the book present them?",
+      "background": [
+        "They shape what teachers must tell families. Supporters see them as protecting parents' role; critics worry about their effect on students and teachers."
+      ],
+      "choices": [
+        {
+          "text": "The facts, with one sentence each of supporters' and critics' views.",
+          "now": true
+        },
+        {
+          "text": "The facts only."
+        },
+        {
+          "text": "A full section on the debate."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Machine translation for family messages",
+      "since": "2026-12-18",
+      "where": "13.2",
+      "page": "13.2",
+      "question": "Should a teacher use machine translation to write to families who read another language?",
+      "background": [
+        "It is improving and quick, but it still makes errors, and districts' rules differ. A trained interpreter is used for meetings, never a child."
+      ],
+      "choices": [
+        {
+          "text": "Use it with caution, following district policy.",
+          "now": true
+        },
+        {
+          "text": "Never use it."
+        },
+        {
+          "text": "Use it freely."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "Student-led conferences",
+      "since": "2026-12-18",
+      "where": "13.3",
+      "page": "13.3",
+      "question": "Should the book recommend student-led conferences, or present them neutrally?",
+      "background": [
+        "Supporters say students own their learning; critics say families lose private time with the teacher and some students struggle to lead."
+      ],
+      "choices": [
+        {
+          "text": "Present supporters and critics side by side; many schools use both kinds.",
+          "now": true
+        },
+        {
+          "text": "Recommend them."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "How to frame the teacher shortage",
+      "since": "2026-12-18",
+      "where": "14.1",
+      "page": "14.1",
+      "question": "Is there a national teacher shortage, or mainly an uneven spread of teachers plus turnover?",
+      "background": [
+        "Many researchers find mostly uneven spread (some subjects and places short, others with surplus) and turnover; others argue recent years brought real shortages in some states."
+      ],
+      "choices": [
+        {
+          "text": "Mostly an uneven spread plus turnover, with both readings and both states' data shown.",
+          "now": true
+        },
+        {
+          "text": "A national crisis."
+        },
+        {
+          "text": "The data only, with no framing."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "title": "Research on students and teachers of the same race",
+      "since": "2026-12-18",
+      "where": "14.1",
+      "page": "14.1",
+      "question": "How much should Part I say about research that students do better with at least one teacher of their own race?",
+      "background": [
+        "The findings are widely cited; what schools should do about them is debated. Part V treats diversity in depth."
+      ],
+      "choices": [
+        {
+          "text": "One paragraph: the finding, and that what to do about it is debated.",
+          "now": true
+        },
+        {
+          "text": "Leave it to Part V."
+        },
+        {
+          "text": "Treat it in depth here."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "title": "Where the pay figures come from",
+      "since": "2026-12-18",
+      "where": "14.2",
+      "page": "14.2",
+      "question": "Which source should the book use for teacher pay?",
+      "background": [
+        "NEA's Rankings & Estimates are the most current and drawn from state data, but NEA is the largest teachers' union; federal figures lag further behind."
+      ],
+      "choices": [
+        {
+          "text": "NEA's figures, labeled as the union's, drawn from state data.",
+          "now": true
+        },
+        {
+          "text": "State agencies' figures only."
+        },
+        {
+          "text": "Federal figures (NCES or BLS)."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "title": "Who is responsible for teacher wellbeing",
+      "since": "2026-12-18",
+      "where": "14.4",
+      "page": "14.4",
+      "question": "Is burnout mainly a matter of a teacher's own habits, or of school conditions?",
+      "background": [
+        "Self-care helps, but research on burnout points to working conditions too."
+      ],
+      "choices": [
+        {
+          "text": "Both: the teacher and the school, and self-care cannot replace better conditions.",
+          "now": true
+        },
+        {
+          "text": "Mainly personal habits."
+        },
+        {
+          "text": "Mainly the school system."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "title": "A graded question on helping a colleague in crisis",
+      "since": "2026-12-18",
+      "where": "14.4",
+      "page": "14.4",
+      "question": "The module check includes a question on what to do when a colleague may be in crisis (the 988 lifeline). Is that right for Part I?",
+      "background": [
+        "Knowing what to do can matter; some may find a graded question on suicide heavy for first-year students."
+      ],
+      "choices": [
+        {
+          "text": "Keep the question, with 988 in the text.",
+          "now": true
+        },
+        {
+          "text": "Mention 988 in the text only."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "title": "How much state law in Issues in Schools Today",
+      "since": "2026-12-18",
+      "where": "Module 15",
+      "page": "15",
+      "question": "School safety, book challenges, how history is taught, phones and AI each have Kentucky and Florida laws. Give them in detail?",
+      "background": [
+        "The Florida course guide asks for Florida's context and the book pairs the two states, but such laws change fast."
+      ],
+      "choices": [
+        {
+          "text": "Short, cited side-by-side detail, each law with its year, and a page on finding current facts.",
+          "now": true
+        },
+        {
+          "text": "Principles only."
+        },
+        {
+          "text": "The national picture only."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "title": "Laws on gender identity in instruction",
+      "since": "2026-12-18",
+      "where": "15.4",
+      "page": "15.4",
+      "question": "Should Module 15 cover laws on instruction about sexual orientation and gender identity?",
+      "background": [
+        "It is among the most heated topics; Module 86 (Part V) can treat it with the law in full."
+      ],
+      "choices": [
+        {
+          "text": "One sentence and a pointer to Module 86.",
+          "now": true
+        },
+        {
+          "text": "Cover it here."
+        },
+        {
+          "text": "Leave it out."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "title": "Naming book removals",
+      "since": "2026-12-18",
+      "where": "15.4",
+      "page": "15.4",
+      "question": "What should the book call removing books from schools: book bans, book challenges, or book removals?",
+      "background": [
+        "Critics call it censorship; supporters say choosing suitable books for minors is not."
+      ],
+      "choices": [
+        {
+          "text": "\"Book challenge\" as the neutral term, saying how each side describes it.",
+          "now": true
+        },
+        {
+          "text": "\"Book bans\"."
+        },
+        {
+          "text": "\"Book removals\"."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "title": "Naming Florida's Individual Freedom Act",
+      "since": "2026-12-18",
+      "where": "15.4",
+      "page": "15.4",
+      "question": "Florida's 2022 law on how race and sex are taught has a sponsors' name and a critics' nickname. Which should the book use?",
+      "background": [
+        "Either name signals a side."
+      ],
+      "choices": [
+        {
+          "text": "The statute's number, saying the name is the sponsors'.",
+          "now": true
+        },
+        {
+          "text": "The sponsors' name only."
+        },
+        {
+          "text": "The critics' nickname."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "title": "Reopening schools and later test scores",
+      "since": "2026-12-18",
+      "where": "15.1",
+      "page": "15.1",
+      "question": "Florida reopened schools early in the pandemic, and its 2024 reading scores fell. Should the book raise this pair of facts?",
+      "background": [
+        "It warns against simple causal stories, but even raising it may seem unfair."
+      ],
+      "choices": [
+        {
+          "text": "Raise it, saying one pair of numbers cannot carry the story.",
+          "now": true
+        },
+        {
+          "text": "Leave it out."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "title": "Phones, social media and student mental health",
+      "since": "2026-12-18",
+      "where": "15.2",
+      "page": "15.2",
+      "question": "Should the book name the main voices in the debate over phones, social media and teen mental health?",
+      "background": [
+        "Jonathan Haidt argues phones and social media caused a decline; Candice Odgers and others say the evidence is weaker."
+      ],
+      "choices": [
+        {
+          "text": "Name both, briefly, with equal weight.",
+          "now": true
+        },
+        {
+          "text": "Stay general and name no one."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "title": "A middle position on AI in classwork",
+      "since": "2026-12-18",
+      "where": "15.3",
+      "page": "15.3",
+      "question": "Module 15 describes a middle position many schools take on AI (open use for some tasks, in-class work for others). Is describing it fair, or does it take a side?",
+      "background": [
+        "It is common practice, but presenting it may read as the book's view."
+      ],
+      "choices": [
+        {
+          "text": "Describe it as what many schools have adopted.",
+          "now": true
+        },
+        {
+          "text": "Give only the cautionary and the enthusiastic views."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "title": "The length of Module 15",
+      "since": "2026-12-18",
+      "where": "Module 15",
+      "page": "15",
+      "question": "Module 15 is one of the longest in Part I. Should one issue be cut or made optional for a one-semester introduction?",
+      "background": [
+        "AI comes back in Module 70 (Part IV)."
+      ],
+      "choices": [
+        {
+          "text": "Keep all five items.",
+          "now": true
+        },
+        {
+          "text": "Make AI in classrooms optional."
+        },
+        {
+          "text": "Cut one issue."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "title": "Is \"no\" a success in the capstone?",
+      "since": "2026-12-18",
+      "where": "20.4",
+      "page": "20.4",
+      "question": "The decision memo asks whether teaching is a fit. Should a \"no\" reached from evidence count as a success of the course?",
+      "background": [
+        "Programs want teachers, and there are shortages; but a decision from evidence is the course's aim."
+      ],
+      "choices": [
+        {
+          "text": "Yes: yes, yes-but-elsewhere, not yet and no are equally honest answers.",
+          "now": true
+        },
+        {
+          "text": "Stay neutral and say nothing about a no."
+        },
+        {
+          "text": "Encourage students toward teaching."
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "title": "Shortage lists in choosing a subject",
+      "since": "2026-12-18",
+      "where": "20.4",
+      "page": "20.4",
+      "question": "How much should shortage lists count when a student chooses a subject or level?",
+      "background": [
+        "High-need areas such as special education need teachers; a poor fit may not last."
+      ],
+      "choices": [
+        {
+          "text": "Choose first for fit; let the list help choose between areas that both fit.",
+          "now": true
+        },
+        {
+          "text": "Treat shortage areas as a strong reason to choose."
+        },
+        {
+          "text": "Leave shortages out."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "title": "A first philosophy without the named philosophies",
+      "since": "2026-12-18",
+      "where": "20.1 and 20.2",
+      "page": "20.1",
+      "question": "Should a first teaching philosophy use the named philosophies (essentialism, progressivism and others)?",
+      "background": [
+        "Part II teaches them (Module 29); naming them first would ask students to use labels they have not yet learned."
+      ],
+      "choices": [
+        {
+          "text": "Write from beliefs and evidence, with no named philosophies; revise after Part II.",
+          "now": true
+        },
+        {
+          "text": "Teach the named philosophies briefly here."
+        },
+        {
+          "text": "Ask students to name their philosophy."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "title": "A set structure for the philosophy statement",
+      "since": "2026-12-18",
+      "where": "20.2",
+      "page": "20.2",
+      "question": "Should the book give first-year students a structure for the statement?",
+      "background": [
+        "A scaffold helps beginners; some find it formulaic. An instructor's format always replaces it."
+      ],
+      "choices": [
+        {
+          "text": "Four questions and a four-link paragraph (I believe, because, so in my classroom, I will know it works if).",
+          "now": true
+        },
+        {
+          "text": "Free form."
+        },
+        {
+          "text": "The program's own template only."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "title": "Capstone time and homework",
+      "since": "2026-12-18",
+      "where": "Module 20",
+      "page": "20",
+      "question": "The capstone's sheets take about two and a half hours of writing. Count it in the module's time, or present it as homework outside it?",
+      "background": [
+        "Counting it makes Module 20 about 295 minutes; leaving it out understates the work."
+      ],
+      "choices": [
+        {
+          "text": "Count it in the minutes, and say much of it is homework.",
+          "now": true
+        },
+        {
+          "text": "Leave sheet time out of the minutes."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "title": "How many Field Log entries the capstone needs",
+      "since": "2026-12-18",
+      "where": "20.3",
+      "page": "20.3",
+      "question": "The reflection looks for patterns across visits. How many entries should it require?",
+      "background": [
+        "Part I's own field lab produces one entry; some students have few visits."
+      ],
+      "choices": [
+        {
+          "text": "At least three, with a one-visit reflection as the fallback; no recordings supplied by the book.",
+          "now": true
+        },
+        {
+          "text": "No minimum."
+        },
+        {
+          "text": "Recorded lessons supplied by the book."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "title": "Should an interpretation appear beside the observation?",
+      "since": "2026-12-18",
+      "where": "9.3 · What You Saw and What You Think It Meant",
+      "page": "9.3",
+      "question": "Which phrase would you use to show where a description becomes an inference?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Separate what a teacher candidate observed from what the candidate thinks it meant in the Field Log.",
+          "now": true
+        },
+        {
+          "text": "Collect descriptions first, then have two readers propose different interpretations of one fictional entry."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 35,
+      "title": "How closely should the first field entry follow a local form?",
+      "since": "2026-12-18",
+      "where": "9.5 · Lab: Your First Observation Entry",
+      "page": "9.5",
+      "question": "Which required field is hardest to translate between programs? Please describe the field without sharing actual observation records.",
+      "background": [],
+      "choices": [
+        {
+          "text": "Bring the first observation together in a guided Field Log entry.",
+          "now": true
+        },
+        {
+          "text": "Show an anonymized sample mapped to a second program’s documentation headings and ask candidates to transfer the evidence."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 36,
+      "title": "How should two teaching approaches be compared?",
+      "since": "2026-12-18",
+      "where": "10.4 · Direct Instruction and Inquiry",
+      "page": "10.4",
+      "question": "Which student response would justify that switch?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare direct instruction and inquiry through two science teachers pursuing a common goal.",
+          "now": true
+        },
+        {
+          "text": "Ask candidates to design a mixed sequence and identify the moment they would switch approaches."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 37,
+      "title": "When does a routine need to be taught again?",
+      "since": "2026-12-18",
+      "where": "11.2 · Routines and Procedures",
+      "page": "11.2",
+      "question": "What observation would help distinguish an unclear routine from a student who needs a different support?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Examine routines and procedures through everyday classroom practice.",
+          "now": true
+        },
+        {
+          "text": "Give candidates two fictional accounts of the same transition and ask which part of the routine to reteach."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 38,
+      "title": "How should candidates judge whether feedback helped?",
+      "since": "2026-12-18",
+      "where": "12.3 · Feedback That Helps Students Learn",
+      "page": "12.3",
+      "question": "What evidence in the revision would make you change your initial rating of the feedback?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect checks for understanding to feedback that supports learning.",
+          "now": true
+        },
+        {
+          "text": "Compare two teacher comments on the same fictional response and then reveal the learner’s next attempt."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

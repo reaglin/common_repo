@@ -1,0 +1,162 @@
+{
+  "book": "PLC+",
+  "folder": "plcplus",
+  "color": "#1E7B34",
+  "icon": "../../images/icons/plcplus.png",
+  "updated": "2026-12-18",
+  "about": "Follow a signal through a programmable logic controller, from a contact on a ladder diagram to a changing output. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "When should the next scan be revealed?",
+      "since": "2026-12-18",
+      "where": "4.4 · The scan cycle",
+      "page": "4.4",
+      "question": "If a pushbutton changes halfway through a simulated scan, what would help students explain which value the program sees?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the repeating input, program and output cycle.",
+          "now": true
+        },
+        {
+          "text": "Pause a ladder trace before each output update and ask for a prediction."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should a seal-in circuit cross from relays to code?",
+      "since": "2026-12-18",
+      "where": "5.2 · The seal-in: start and stop a motor",
+      "page": "5.2",
+      "question": "Which view would help a student explain why the motor stays on after Start is released?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Return to the relay circuit from Module 3 when programming motor control.",
+          "now": true
+        },
+        {
+          "text": "Show the relay and ladder views together with synchronized contact highlighting."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What makes a one-shot memorable?",
+      "since": "2026-12-18",
+      "where": "5.5 · Edges and memory: sort metal from plastic",
+      "page": "5.5",
+      "question": "What would you ask a learner to count to tell the difference between a signal being high and a signal rising?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce edges and memory through a one-shot.",
+          "now": true
+        },
+        {
+          "text": "Show a held button beside a one-scan pulse on the same time axis."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should timers be compared?",
+      "since": "2026-12-18",
+      "where": "6.3 · Retentive timing: a pump's service light",
+      "page": "6.3",
+      "question": "Would a shared interruption make it easier to predict the elapsed value when the input returns?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach retentive timing after the on-delay and off-delay lessons.",
+          "now": true
+        },
+        {
+          "text": "Run two simulated timers through the same interruption before naming either one."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Where should a state diagram enter the sequence?",
+      "since": "2026-12-18",
+      "where": "8.3 · State machines: a gate that can stop anywhere",
+      "page": "8.3",
+      "question": "What should a learner draw or explain before writing the next transition?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Build up to state machines through step logic and sequencers.",
+          "now": true
+        },
+        {
+          "text": "Sketch the states and allowed transitions before programming the first step."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How much noise belongs in the first alarm example?",
+      "since": "2026-12-18",
+      "where": "9.3 · Alarms with a deadband",
+      "page": "9.3",
+      "question": "Which sequence helps students explain repeated switching without confusing it with a faulty sensor?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach separate switching thresholds through an alarm deadband.",
+          "now": true
+        },
+        {
+          "text": "Start with a noisy level trace and let students place the thresholds."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When should learners see Structured Text?",
+      "since": "2026-12-18",
+      "where": "10.1 · Structured Text: statements and expressions",
+      "page": "10.1",
+      "question": "At what point would a second notation reinforce the logic rather than split attention?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce statements and expressions in a dedicated module after ladder programming.",
+          "now": true
+        },
+        {
+          "text": "Pair short text and ladder equivalents from the first logic lesson."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How much evidence should a troubleshooting exercise reveal?",
+      "since": "2026-12-18",
+      "where": "11.2 · Input faults: wires, shorts and stuck sensors",
+      "page": "11.2",
+      "question": "Which observation would you let a beginner request first, and what reasoning would you expect?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study input faults separately from output and device faults.",
+          "now": true
+        },
+        {
+          "text": "Mix both in a simulator and reveal one observation at a time."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

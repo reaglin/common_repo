@@ -1,0 +1,181 @@
+{
+  "book": "Physics+",
+  "folder": "physics",
+  "color": "#1F3B5C",
+  "icon": "../../images/icons/physics.png",
+  "updated": "2026-12-18",
+  "about": "The book offers algebra-based and calculus-based physics. Tell us which route informs your answer. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where should the angle be measured from?",
+      "since": "2026-12-18",
+      "where": "2.3 · Components with trigonometry",
+      "page": "2.3",
+      "question": "Which prediction would reveal whether students reason about the adjacent side or always assign cosine to the horizontal?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Resolve vectors into components using trigonometry.",
+          "now": true
+        },
+        {
+          "text": "Show the same vector with an angle measured first from one axis and then from the other."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What belongs on a free-body diagram?",
+      "since": "2026-12-18",
+      "where": "5.4 · Free-body diagrams",
+      "page": "5.4",
+      "question": "Would you require the source of each force before accepting an arrow?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach the diagram as a step in applying Newton’s laws.",
+          "now": true
+        },
+        {
+          "text": "Let learners isolate one body in a two-body picture, then identify who exerts each force."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should be tracked in a sticking collision?",
+      "since": "2026-12-18",
+      "where": "8.4 · Collisions where objects stick",
+      "page": "8.4",
+      "question": "Which quantity should students predict first to expose an assumption that both totals stay constant?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study collisions where the objects move together afterward.",
+          "now": true
+        },
+        {
+          "text": "Display momentum and kinetic energy bars beside the same before-and-after motion."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How far should a pendulum swing in the first example?",
+      "since": "2026-12-18",
+      "where": "15.3 · The pendulum",
+      "page": "15.3",
+      "question": "When should students encounter a case where the small-angle prediction is less accurate?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use the pendulum in the oscillations sequence.",
+          "now": true
+        },
+        {
+          "text": "Compare two starting angles on a synchronized clock before asking about a model’s limits."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should voltage be distinguished from energy?",
+      "since": "2026-12-18",
+      "where": "23.1 · Potential energy and potential difference",
+      "page": "23.1",
+      "question": "Which labels or units would help students explain what belongs to the field and what depends on charge?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop potential energy and potential difference together.",
+          "now": true
+        },
+        {
+          "text": "Move two different test charges between the same marked points and compare the readings."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What should a precession animation let students change?",
+      "since": "2026-12-18",
+      "where": "50.4 · The gyroscope",
+      "page": "50.4",
+      "question": "Which control should come first to distinguish spinning faster from turning the spin axis faster?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Apply angular momentum to a gyroscope.",
+          "now": true
+        },
+        {
+          "text": "Lock two of torque, moment of inertia and spin rate while varying the third, then ask for a units check."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What should a flux diagram show in three dimensions?",
+      "since": "2026-12-18",
+      "where": "63.1 · Electric flux",
+      "page": "63.1",
+      "question": "Would a projected area or a count of crossing lines better explain zero flux at one orientation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce electric flux before applying Gauss’s law.",
+          "now": true
+        },
+        {
+          "text": "Let students rotate a surface while keeping the field and the area vector visible."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "What exactly is being opposed?",
+      "since": "2026-12-18",
+      "where": "70.2 · Lenz's law",
+      "page": "70.2",
+      "question": "Where should students mark the change before deciding the direction of the induced field?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use Lenz’s law to work out an induced response.",
+          "now": true
+        },
+        {
+          "text": "Pair an increasing and a decreasing flux with identical field directions."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "What should connect the slit diagram to the screen?",
+      "since": "2026-12-18",
+      "where": "75.1 · Young's double slit and its intensity",
+      "page": "75.1",
+      "question": "Would you introduce path difference in wavelengths or in distance units first?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop interference through Young’s double slit.",
+          "now": true
+        },
+        {
+          "text": "Link a movable screen point to two path lengths and the resulting intensity."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

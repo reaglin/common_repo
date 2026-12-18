@@ -1,0 +1,181 @@
+{
+  "book": "HSGovernment+",
+  "folder": "hsgovernment",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hsgovernment-icon.png",
+  "updated": "2026-12-18",
+  "about": "Consider how learners use evidence to explain institutions, rights and public decisions across different political systems. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should a shared responsibility be traced?",
+      "since": "2026-12-18",
+      "where": "3.3 · Dual vs. Cooperative Federalism, Grants & Laboratories of Democracy",
+      "page": "3.3",
+      "question": "Which decision should students assign to an institution before labeling the model?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare dual and cooperative federalism.",
+          "now": true
+        },
+        {
+          "text": "Follow one fictional public project through funding, rulemaking and administration at several levels."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How much procedure belongs on one flowchart?",
+      "since": "2026-12-18",
+      "where": "4.2 · Committees, Filibuster, Cloture & How a Bill Becomes Law",
+      "page": "4.2",
+      "question": "Where would you ask a learner to pause and explain why a proposal has stalled?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study committee work, the filibuster and cloture together.",
+          "now": true
+        },
+        {
+          "text": "Run the same fictional proposal through separate House and Senate paths and highlight where they diverge."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "When should students see the name of a judicial approach?",
+      "since": "2026-12-18",
+      "where": "6.3 · Stare Decisis, Judicial Restraint vs. Activism & Checks on Courts",
+      "page": "6.3",
+      "question": "Which sentence would count as evidence for the classification?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach precedent and approaches to judicial reasoning in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Present two brief fictional opinions before revealing the labels and ask how each uses precedent."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "What makes a rights comparison fair?",
+      "since": "2026-12-18",
+      "where": "7.1 · First Amendment: Religion, Speech, Press, Assembly & Petition",
+      "page": "7.1",
+      "question": "What fact would you vary first to focus discussion on reasoning rather than a preferred outcome?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce several First Amendment protections together.",
+          "now": true
+        },
+        {
+          "text": "Pair two fictional cases that differ in one relevant fact and ask students to identify what changed."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should a court opinion and a public argument be read together?",
+      "since": "2026-12-18",
+      "where": "8.2 · Brown (1954), Birmingham Jail, Civil Rights Act (1964) & VRA (1965)",
+      "page": "8.2",
+      "question": "What could a student learn from the pairing that neither source establishes alone?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect Brown and the Birmingham jail letter in the civil rights unit.",
+          "now": true
+        },
+        {
+          "text": "Use short excerpts with separate prompts for audience, authority and requested change."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should a poll earn a reader’s trust?",
+      "since": "2026-12-18",
+      "where": "22.2 · Scientific Polling, Random Sampling & Margin of Error",
+      "page": "22.2",
+      "question": "What question should a reader ask before giving more weight to the larger number?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study random sampling and margin of error together.",
+          "now": true
+        },
+        {
+          "text": "Compare a large voluntary poll and a smaller probability sample, revealing recruitment before results."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a national result emerge from state totals?",
+      "since": "2026-12-18",
+      "where": "24.3 · The Electoral College (538 Votes, 270 to Win) & Reform Debates",
+      "page": "24.3",
+      "question": "Which step would help a learner explain how geography can change the outcome?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the Electoral College using its allocation of votes.",
+          "now": true
+        },
+        {
+          "text": "Build a small fictional election with an explicit allocation rule and compare two distributions of the same popular vote."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Where should a local government example begin?",
+      "since": "2026-12-18",
+      "where": "25.2 · Counties, Municipalities, School Boards & Local Taxation",
+      "page": "25.2",
+      "question": "What local issue would expose overlapping responsibilities without asking students to share an address?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare counties, municipalities and other local bodies.",
+          "now": true
+        },
+        {
+          "text": "Start with a fictional resident’s question and have learners locate the responsible body using a supplied local directory."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should systems of government be compared?",
+      "since": "2026-12-18",
+      "where": "28.1 · Presidential vs. Parliamentary & Semi-Presidential Democracies",
+      "page": "28.1",
+      "question": "What distinction should the exercise preserve when a real system combines features of both?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Contrast presidential and parliamentary systems.",
+          "now": true
+        },
+        {
+          "text": "Use the same fictional loss-of-support scenario in both and trace who can replace the executive."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

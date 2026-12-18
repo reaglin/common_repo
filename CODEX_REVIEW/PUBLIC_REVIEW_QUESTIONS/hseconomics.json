@@ -1,0 +1,219 @@
+{
+  "book": "HSEconomics+",
+  "folder": "hseconomics",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hseconomics-icon.png",
+  "updated": "2026-12-18",
+  "about": "These questions ask how a learner can distinguish changes in an economic model from assumptions about the world. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should the frontier reveal first?",
+      "since": "2026-12-18",
+      "where": "1.2 · Law of Increasing Opportunity Cost vs. Constant Cost",
+      "page": "1.2",
+      "question": "Which pair of successive moves would help learners explain why the cost changes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect increasing opportunity cost with a production frontier.",
+          "now": true
+        },
+        {
+          "text": "Move one worker at a time between tasks and build the table before drawing the curve."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should comparative advantage challenge intuition?",
+      "since": "2026-12-18",
+      "where": "2.1 · Absolute Advantage vs. Comparative Advantage",
+      "page": "2.1",
+      "question": "At which step would you hide the arithmetic and ask for a verbal explanation of the tradeoff?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Distinguish absolute and comparative advantage together.",
+          "now": true
+        },
+        {
+          "text": "Start with one producer that can make more of both goods, then ask learners to compare what each gives up."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should learners compare before and after trade?",
+      "since": "2026-12-18",
+      "where": "2.3 · Quantifying World Output Gains & Trade-Offs",
+      "page": "2.3",
+      "question": "Which comparison would make it clear that more total output and a gain for each participant are different claims?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Calculate changes in total output from specialization.",
+          "now": true
+        },
+        {
+          "text": "Show a feasible production plan and a proposed distribution of the gains on separate lines."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should a curve shift be revealed?",
+      "since": "2026-12-18",
+      "where": "4.4 · Lab: Supply & Demand Shifters and Equilibrium Audit",
+      "page": "4.4",
+      "question": "Which pair of scenarios would expose confusion between a shift and movement along a curve?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Investigate supply and demand shifters in a graphing lab.",
+          "now": true
+        },
+        {
+          "text": "Ask students to name the changed condition and predict price and quantity before moving either curve."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Should elasticity start with quantities or revenue?",
+      "since": "2026-12-18",
+      "where": "5.1 · Price Elasticity of Demand & the Total Revenue Test",
+      "page": "5.1",
+      "question": "Which prediction would reveal whether a learner is confusing slope with elasticity?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce price elasticity of demand through changes in price and quantity.",
+          "now": true
+        },
+        {
+          "text": "Compare two sellers facing the same price change and different quantity responses, then reveal total revenue."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What makes a ceiling binding?",
+      "since": "2026-12-18",
+      "where": "6.1 · Binding Price Ceilings (Shortages) & Price Floors (Surpluses)",
+      "page": "6.1",
+      "question": "Where should a student read the shortage, and what scale markings would make that clear?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study shortages under binding price ceilings.",
+          "now": true
+        },
+        {
+          "text": "Slide the ceiling through equilibrium while keeping the two curves fixed and mark the first gap between quantities."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Which transaction belongs in output?",
+      "since": "2026-12-18",
+      "where": "21.1 · What Counts in GDP: Expenditure Approach C + I + G + (X − M)",
+      "page": "21.1",
+      "question": "Which transaction would you include as a deliberate double-counting trap?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use expenditure categories to reason about what counts in GDP.",
+          "now": true
+        },
+        {
+          "text": "Follow one product through its supply chain and compare the final purchase with value added at each stage."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should the basket behind a price index be chosen?",
+      "since": "2026-12-18",
+      "where": "23.1 · Building the Consumer Price Index (CPI) & Measuring Inflation",
+      "page": "23.1",
+      "question": "Which comparison would help students explain why their calculated changes can differ?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Build a consumer price index using a basket of goods.",
+          "now": true
+        },
+        {
+          "text": "Hold prices fixed across two fictional households but vary their basket weights."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should a supply shock be distinguished from a demand shock?",
+      "since": "2026-12-18",
+      "where": "24.4 · Lab: Diagnosing Output Gaps & Supply Shocks in AD/AS",
+      "page": "24.4",
+      "question": "What additional evidence would students need before naming the shock?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Diagnose output gaps and shocks in the model lab.",
+          "now": true
+        },
+        {
+          "text": "Start with the same output decline in two cases, then reveal the direction of the price change."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "Which policy input should be held fixed?",
+      "since": "2026-12-18",
+      "where": "27.4 · Lab: Steering the Economy With Monetary Policy in AD/AS",
+      "page": "27.4",
+      "question": "Which result should students attribute to one input, and when should they withhold that conclusion?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use the policy lab to examine the effect of a monetary change.",
+          "now": true
+        },
+        {
+          "text": "Compare two runs with identical fiscal inputs before displaying a run where both policies change."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 11,
+      "title": "Which way is an exchange rate quoted?",
+      "since": "2026-12-18",
+      "where": "28.2 · Foreign Exchange Markets: Appreciation & Depreciation",
+      "page": "28.2",
+      "question": "What should students label before predicting whether the item becomes more expensive?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study appreciation and depreciation in foreign exchange markets.",
+          "now": true
+        },
+        {
+          "text": "Put reciprocal quotes next to the price of one fictional imported item and switch the unit of account."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

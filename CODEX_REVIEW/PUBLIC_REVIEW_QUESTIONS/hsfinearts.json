@@ -1,0 +1,181 @@
+{
+  "book": "HSFineArts+",
+  "folder": "hsfinearts",
+  "color": "#58358A",
+  "icon": "",
+  "updated": "2026-12-18",
+  "about": "This five-discipline course combines interactive studios with teacher-reviewed portfolios. Proficient is the main route, with optional Accomplished and Advanced work. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where does the eye go first?",
+      "since": "2026-12-18",
+      "where": "1.2 · Choose where the eye goes",
+      "page": "1.2",
+      "question": "How would you handle different answers without treating one viewer’s preference as the correct one?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Change the size of the sun in the harbor scene and compare first impressions.",
+          "now": true
+        },
+        {
+          "text": "Collect three anonymous first-glance reports before revealing what the artist hoped viewers would notice."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What should carry across two art forms?",
+      "since": "2026-12-18",
+      "where": "20.2 · Make and revise both pieces",
+      "page": "20.2",
+      "question": "What evidence would convince you a movement phrase and an image belong together?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Revise paired studies of one place in two media.",
+          "now": true
+        },
+        {
+          "text": "Ask a classmate to identify the shared source detail before reading the artist’s note."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Should students draw the boats or the gaps first?",
+      "since": "2026-12-18",
+      "where": "21.2 · Make the gaps count",
+      "page": "21.2",
+      "question": "Which sequence would make a student more likely to notice an accidental tangent in a new design?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare three and five boats and trace the spaces between them.",
+          "now": true
+        },
+        {
+          "text": "Begin with a cut-paper silhouette, then compare it with the harbor studio."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should a sculpture reveal its hidden side?",
+      "since": "2026-12-18",
+      "where": "23.3 · Design for more than one view",
+      "page": "23.3",
+      "question": "Which view should remain hidden if the goal is to reason about the opening rather than copy an outline?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare front and overhead views of a folded paper arch and sketch the side.",
+          "now": true
+        },
+        {
+          "text": "Let students rotate a model first and then reconstruct a missing view from memory."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should the first edit change time?",
+      "since": "2026-12-18",
+      "where": "42.2 · Control the pace of a reveal",
+      "page": "42.2",
+      "question": "What audience observation would support a claim about suspense rather than just length?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Set three shot durations in the storyboard and compare versions.",
+          "now": true
+        },
+        {
+          "text": "Keep the total running time fixed while redistributing the seconds among the three shots."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should a rest count as part of the beat?",
+      "since": "2026-12-18",
+      "where": "61.2 · Keep time through a silence",
+      "page": "61.2",
+      "question": "What visual or tactile evidence would demonstrate the same understanding without relying on sound?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare a bar of alternating notes and rests at two tempos.",
+          "now": true
+        },
+        {
+          "text": "Ask learners to tap or mark the silent subdivisions before hearing the second version."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When does a lighting cue compete with movement?",
+      "since": "2026-12-18",
+      "where": "83.3 · Direct attention with light",
+      "page": "83.3",
+      "question": "Which order helps students explain why the audience looked away from the intended actor?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare two chairs under different lighting, then direct attention as one actor crosses.",
+          "now": true
+        },
+        {
+          "text": "Show the crossing first and use the still stage pictures afterward to isolate the lighting effect."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should a canon be distinguished from two different phrases?",
+      "since": "2026-12-18",
+      "where": "102.3 · Stagger an entrance",
+      "page": "102.3",
+      "question": "What should students mark to show that both performers retain the same sequence?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare dancers starting together with one entering four counts later.",
+          "now": true
+        },
+        {
+          "text": "Overlay two count strips that show the same phrase shifted in time, then hide the paths."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "What should count as evidence in a choreography portfolio?",
+      "since": "2026-12-18",
+      "where": "120.3 · Frame the final performance",
+      "page": "120.3",
+      "question": "Which parts of the rubric can be judged equally from both formats, and which need an additional demonstration?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Allow a performed phrase or an annotated model as evidence of the final movement study.",
+          "now": true
+        },
+        {
+          "text": "Use a common viewing task in which a partner reconstructs part of the work from the score."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

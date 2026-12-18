@@ -1,0 +1,200 @@
+{
+  "book": "ArtificialIntelligence+",
+  "folder": "ai",
+  "color": "#4A2C82",
+  "icon": "../../images/icons/ai.png",
+  "updated": "2026-12-18",
+  "about": "These questions span responsible use, model evaluation, machine learning, search and project design. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "When should a misplaced risk card reveal the answer?",
+      "since": "2026-12-18",
+      "where": "14.1 · Risk and the four functions",
+      "page": "14.1",
+      "question": "What would you check on the next card to tell whether the feedback improved the learner’s reasoning?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Name the correct risk-management function and explain it after a wrong placement.",
+          "now": true
+        },
+        {
+          "text": "Give a contrast between two candidate functions first and offer the full explanation on request."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How many examples should a prompt contain?",
+      "since": "2026-12-18",
+      "where": "24.1 · Zero-shot and few-shot prompting",
+      "page": "24.1",
+      "question": "What test case would reveal whether the model learned the intended pattern or copied the example format?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Contrast zero-shot and few-shot prompting.",
+          "now": true
+        },
+        {
+          "text": "Hold the task fixed and vary whether demonstrations include a difficult boundary case."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should a retrieved answer earn trust?",
+      "since": "2026-12-18",
+      "where": "29.1 · Why retrieve",
+      "page": "29.1",
+      "question": "Which unsupported detail would make a fluent answer worth challenging?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce the purpose of retrieval before the later evaluation work.",
+          "now": true
+        },
+        {
+          "text": "Give two answers and the same short source packet, then have students mark support for each claim."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Where should an automated rubric give way to judgment?",
+      "since": "2026-12-18",
+      "where": "33.2 · Rubrics and automatic checks",
+      "page": "33.2",
+      "question": "What disagreement would tell you to rewrite a criterion instead of adjusting the score?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Consider rubrics alongside automatic checks.",
+          "now": true
+        },
+        {
+          "text": "Have two people score a borderline answer independently before showing an automated result."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "When does the composition of a fold matter?",
+      "since": "2026-12-18",
+      "where": "51.1 · k-fold and stratified k-fold",
+      "page": "51.1",
+      "question": "Which fold would make the weakness of an average score easiest to explain?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach ordinary and stratified cross-validation together.",
+          "now": true
+        },
+        {
+          "text": "Display class counts in every fold for a small imbalanced data set before calculating a score."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should a prediction audit be introduced?",
+      "since": "2026-12-18",
+      "where": "55.1 · Auditing predictions across groups, in Python",
+      "page": "55.1",
+      "question": "Which counts should students inspect before deciding whether a single accuracy number is adequate?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Start the audit with predictions and their outcomes.",
+          "now": true
+        },
+        {
+          "text": "Compare two synthetic populations with the same overall accuracy but different error patterns."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How much help should follow the first failed run?",
+      "since": "2026-12-18",
+      "where": "64.4 · Lab: the loss-surface playground",
+      "page": "64.4",
+      "question": "Which feedback would help a student diagnose the cause and then solve a different run independently?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Show working settings after a missed target in the loss-surface playground.",
+          "now": true
+        },
+        {
+          "text": "Reveal the direction of the error first and offer working settings after a second attempt or on request."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should attention move from arithmetic to meaning?",
+      "since": "2026-12-18",
+      "where": "72.1 · Attention by hand: queries, keys and values",
+      "page": "72.1",
+      "question": "Would you introduce the text example before the matrix or reveal the words only after the calculation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work through queries, keys and attention by hand.",
+          "now": true
+        },
+        {
+          "text": "Link each computed row to highlighted words and ask students to explain one changed weight."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should two searches share an example?",
+      "since": "2026-12-18",
+      "where": "82.2 · Breadth-first and depth-first search",
+      "page": "82.2",
+      "question": "Which stopping point would expose confusion between discovering a node and expanding it?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare breadth-first and depth-first search in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Step both searches through one graph while showing each frontier and visited set."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "What evidence belongs in an industry proposal?",
+      "since": "2026-12-18",
+      "where": "120.1 · The capstone: one proposal, four reviews",
+      "page": "120.1",
+      "question": "What observation would warrant choosing the simpler workflow even if the model performs well?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop one integrated proposal for the final capstone.",
+          "now": true
+        },
+        {
+          "text": "Require a short comparison with a simpler non-AI workflow before accepting the design."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

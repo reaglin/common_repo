@@ -1,0 +1,162 @@
+{
+  "book": "Circuits+",
+  "folder": "circuits",
+  "color": "#2E4057",
+  "icon": "../../images/icons/circuits.png",
+  "updated": "2026-12-18",
+  "about": "These questions concern circuit reasoning in both lecture and simulated lab settings. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where does a circuit reduction lose students?",
+      "since": "2026-12-18",
+      "where": "7.2 · Reducing a network",
+      "page": "7.2",
+      "question": "At what reduction step should learners identify a pair of nodes before combining resistors?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Separate reducing a network from working back to the individual components.",
+          "now": true
+        },
+        {
+          "text": "Keep the original schematic visible and highlight the components represented by each equivalent resistance."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Which resistor should students predict will run hotter?",
+      "since": "2026-12-18",
+      "where": "7.4 · Power everywhere",
+      "page": "7.4",
+      "question": "Which comparison would make students check whether current or voltage is shared before choosing a power formula?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Check power throughout a mixed network.",
+          "now": true
+        },
+        {
+          "text": "Reconnect the same unequal resistances in simulated series and parallel circuits at a fixed supply voltage."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "When should loading be introduced?",
+      "since": "2026-12-18",
+      "where": "7.5 · The loaded divider",
+      "page": "7.5",
+      "question": "What observation would persuade a learner that the extra branch changes the circuit itself?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study a loaded divider after general network reduction.",
+          "now": true
+        },
+        {
+          "text": "Predict two output voltages for the same divider before and after adding a load."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should an instructor separate lecture and bench evidence?",
+      "since": "2026-12-18",
+      "where": "7.9 · Faults from measurements",
+      "page": "7.9",
+      "question": "What should a student in a lecture-only section be expected to show about diagnosing a fault?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Include troubleshooting, separate lab items and a module check in the same unit.",
+          "now": true
+        },
+        {
+          "text": "Give lecture and lab sections separate evidence checklists alongside the overall module result."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How visible should the meter be in the model?",
+      "since": "2026-12-18",
+      "where": "8.1 · Meter loading (and why 10 MΩ matters)",
+      "page": "8.1",
+      "question": "Would comparing readings or predicting the direction of the change make the better first task?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain the effect of a meter’s input resistance on the reading.",
+          "now": true
+        },
+        {
+          "text": "Overlay the simulated meter’s equivalent resistance directly on the schematic and switch it in and out."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What should remain visible during superposition?",
+      "since": "2026-12-18",
+      "where": "9.4 · Superposition",
+      "page": "9.4",
+      "question": "Where should the learner set a reference direction so a negative contribution makes sense?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach superposition as a circuit analysis method.",
+          "now": true
+        },
+        {
+          "text": "Keep a signed contribution table beside the source-by-source redraws."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should equivalent circuits earn trust?",
+      "since": "2026-12-18",
+      "where": "10.1 · Thevenin's equivalent",
+      "page": "10.1",
+      "question": "What comparison would establish terminal equivalence without suggesting that internal currents also match?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop a Thevenin equivalent seen at a pair of terminals.",
+          "now": true
+        },
+        {
+          "text": "Run the same set of simulated loads against the original and equivalent circuits."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "When should students choose a method unaided?",
+      "since": "2026-12-18",
+      "where": "11.5 · Choosing a method, and checking the answer",
+      "page": "11.5",
+      "question": "Which circuit feature should a student cite to defend choosing the longer-looking approach?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare methods after separate mesh and nodal lessons.",
+          "now": true
+        },
+        {
+          "text": "Show two networks and ask for a method choice with an equation count before doing any arithmetic."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

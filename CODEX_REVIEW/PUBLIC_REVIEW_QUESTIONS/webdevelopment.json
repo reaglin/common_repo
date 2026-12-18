@@ -1,0 +1,162 @@
+{
+  "book": "WebDevelopment+",
+  "folder": "webdevelopment",
+  "color": "#B4531A",
+  "icon": "../../images/icons/webdevelopment.png",
+  "updated": "2026-12-18",
+  "about": "These questions connect the source code students write with what people using the site can actually do. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should the box model be introduced?",
+      "since": "2026-12-18",
+      "where": "3.3 · The box model",
+      "page": "3.3",
+      "question": "What width should students calculate before they see the browser result?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study the box model before CSS layout techniques.",
+          "now": true
+        },
+        {
+          "text": "Resize a box with visible content, padding and border measurements under two sizing rules."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Where should validation feedback appear?",
+      "since": "2026-12-18",
+      "where": "5.7 · Validation feedback and user experience",
+      "page": "5.7",
+      "question": "What would you watch in a keyboard-only retry to decide which presentation helps?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study feedback after built-in and custom validation.",
+          "now": true
+        },
+        {
+          "text": "Compare errors beside the fields with an error summary that links back to each field."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should a drag activity work without dragging?",
+      "since": "2026-12-18",
+      "where": "9.6 · Building an interactive UI component",
+      "page": "9.6",
+      "question": "What shared behavior would demonstrate that both inputs perform the same operation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Build an interactive component from individual drag events.",
+          "now": true
+        },
+        {
+          "text": "Build a keyboard-operated move command alongside the drag gesture from the start."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should a layout break?",
+      "since": "2026-12-18",
+      "where": "11.5 · Mobile-first design philosophy",
+      "page": "11.5",
+      "question": "Would choosing a breakpoint from the content help more than starting from a device width?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Develop mobile-first design after fluid grids, images and media queries.",
+          "now": true
+        },
+        {
+          "text": "Give learners a page with a very long heading and ask them to find the first width where it fails."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How polished should a first wireframe be?",
+      "since": "2026-12-18",
+      "where": "20.6 · Wireframing, form design, and responsive layouts",
+      "page": "20.6",
+      "question": "What misunderstanding would you want a reviewer to uncover before coding begins?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Place wireframes and form design in the user interface unit.",
+          "now": true
+        },
+        {
+          "text": "Test a paper form with one task before allowing any styling."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What does a user think Delete means?",
+      "since": "2026-12-18",
+      "where": "25.2 · Deletion strategies: hard, soft, and delayed",
+      "page": "25.2",
+      "question": "Which visible behavior would show that the chosen strategy matches the user’s expectation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare hard, soft and delayed deletion as implementation strategies.",
+          "now": true
+        },
+        {
+          "text": "Ask students to design the confirmation, undo and recovery messages for a single record first."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What evidence belongs in a user test report?",
+      "since": "2026-12-18",
+      "where": "27.5 · User testing with real people",
+      "page": "27.5",
+      "question": "What should the report show so another student can tell whether the revision solved the problem?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give user testing its own place in the application testing module.",
+          "now": true
+        },
+        {
+          "text": "Pair an anonymized task observation with a before-and-after report and a retest."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should React connect to earlier event handling?",
+      "since": "2026-12-18",
+      "where": "34.3 · State and events",
+      "page": "34.3",
+      "question": "At which line would you pause to ask why the display changes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Refer back to the earlier lessons on state and events when introducing React state.",
+          "now": true
+        },
+        {
+          "text": "Implement the same small counter in plain JavaScript and React side by side."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

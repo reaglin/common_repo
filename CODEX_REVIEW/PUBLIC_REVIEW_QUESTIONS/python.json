@@ -1,0 +1,143 @@
+{
+  "book": "PythonProgramming+",
+  "folder": "python",
+  "color": "#5B2C83",
+  "icon": "../../images/icons/python.png",
+  "updated": "2026-12-18",
+  "about": "These choices concern what students should trace, predict and measure as they learn Python for engineering. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should assignment be traced?",
+      "since": "2026-12-18",
+      "where": "1.4 · Variables and Assignment",
+      "page": "1.4",
+      "question": "Which intermediate value should a learner predict before running the code?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce a variable as a name for a value.",
+          "now": true
+        },
+        {
+          "text": "Add a line-by-line table showing the name, current value and unit in a conversion program."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What should students see when a range ends?",
+      "since": "2026-12-18",
+      "where": "2.2 · for Loops and the range() Function",
+      "page": "2.2",
+      "question": "Would an empty range or a non-unit step be the better second example for diagnosing an off-by-one error?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach for loops together with range.",
+          "now": true
+        },
+        {
+          "text": "Show the generated values beside a counter and the final total."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What makes local scope visible?",
+      "since": "2026-12-18",
+      "where": "3.4 · Scope and Variable Visibility",
+      "page": "3.4",
+      "question": "What should students predict at the point the function returns?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain variable visibility in the functions unit.",
+          "now": true
+        },
+        {
+          "text": "Pause a call with matching local and outer names and show two separate name tables."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "Which broadcasting picture helps most?",
+      "since": "2026-12-18",
+      "where": "5.5 · Broadcasting",
+      "page": "5.5",
+      "question": "Would a failing pair of shapes help before or after a successful row-by-column example?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Start from multiplying a NumPy array by a scalar.",
+          "now": true
+        },
+        {
+          "text": "Align the dimensions of two arrays from the right and let students predict success or a shape error."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "When should a line become a scatter plot?",
+      "since": "2026-12-18",
+      "where": "6.2 · Line Plots and Scatter Plots",
+      "page": "6.2",
+      "question": "What relationship might students infer from connecting the points, and how would you test that interpretation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach line and scatter plots together in Matplotlib.",
+          "now": true
+        },
+        {
+          "text": "Show the same measurements in both forms with the observations deliberately out of order."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What should motivate concurrency?",
+      "since": "2026-12-18",
+      "where": "12.2 · Threads and the GIL",
+      "page": "12.2",
+      "question": "Which part of the timeline would tell you a student understands why elapsed times differ?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce threads and the interpreter lock before processes and asynchronous work.",
+          "now": true
+        },
+        {
+          "text": "Compare a waiting-heavy task with a calculation-heavy task using timelines before code."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should memory savings be demonstrated?",
+      "since": "2026-12-18",
+      "where": "14.5 · Generators and memory",
+      "page": "14.5",
+      "question": "Would you have students estimate memory use before measuring, or interpret the measurements first?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study generators in the memory module after measurement tools.",
+          "now": true
+        },
+        {
+          "text": "Process a growing input twice, once as a list and once as a stream, with peak memory displayed."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

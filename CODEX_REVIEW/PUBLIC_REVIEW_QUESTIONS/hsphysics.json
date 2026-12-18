@@ -1,0 +1,162 @@
+{
+  "book": "HSPhysics+",
+  "folder": "hsphysics",
+  "color": "#1D4ED8",
+  "icon": "../../images/icons/hsphysics.png",
+  "updated": "2026-12-18",
+  "about": "These questions ask when a high school physics learner should see the motion, the diagram and the equation. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should a motion graph begin?",
+      "since": "2026-12-18",
+      "where": "1.1 · Position, Displacement & Motion Graphs",
+      "page": "1.1",
+      "question": "What segment would reveal whether a student reads the graph as a picture of the path?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect position and displacement with graphs of motion.",
+          "now": true
+        },
+        {
+          "text": "Ask students to sketch a walk away, a pause and a return before showing a synchronized graph."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What makes complementary launch angles worth comparing?",
+      "since": "2026-12-18",
+      "where": "2.2 · Parabolic Projectiles & Complementary Launch Angles",
+      "page": "2.2",
+      "question": "Which prediction about range, height or time would you collect before either launch?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study complementary angles in the projectile lesson.",
+          "now": true
+        },
+        {
+          "text": "Overlay two idealized launches at equal speed and equal start and finish heights with a shared clock."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Where should an action–reaction pair be drawn?",
+      "since": "2026-12-18",
+      "where": "3.3 · Newton's Third Law: Action-Reaction Force Pairs",
+      "page": "3.3",
+      "question": "Which arrows should remain when only one object is selected, and when would you ask students to decide?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach paired forces through Newton’s third law.",
+          "now": true
+        },
+        {
+          "text": "Switch between the complete interaction and a separate force diagram for each object."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should the cosine enter a work problem?",
+      "since": "2026-12-18",
+      "where": "7.1 · Mechanical Work & the Cosine Factor",
+      "page": "7.1",
+      "question": "What angle would you choose to test whether students understand the sign of work?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect mechanical work to the angle between force and displacement.",
+          "now": true
+        },
+        {
+          "text": "Rotate a force arrow and show only its component along a fixed displacement before revealing the equation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Should a collision be replayed from another viewpoint?",
+      "since": "2026-12-18",
+      "where": "9.2 · Conservation of Momentum: Inelastic Collisions & Recoil",
+      "page": "9.2",
+      "question": "Which bar should students predict first when one cart initially moves in the opposite direction?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use an inelastic collision to study momentum conservation.",
+          "now": true
+        },
+        {
+          "text": "Display synchronized signed momentum bars for each cart and for the combined system."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should students see a pitch shift?",
+      "since": "2026-12-18",
+      "where": "22.3 · The Doppler Effect & Sonic Booms",
+      "page": "22.3",
+      "question": "What visual cue should make the effect understandable to learners using the silent version?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study the Doppler effect together with sonic booms.",
+          "now": true
+        },
+        {
+          "text": "Freeze a moving-source wavefront picture and count arrivals at two observers before playing sound."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What should a lens diagram reveal one step at a time?",
+      "since": "2026-12-18",
+      "where": "23.2 · Thin Lenses, Ray Diagrams & Magnification",
+      "page": "23.2",
+      "question": "Which change would tell you a student can distinguish a virtual image from a real one?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach thin lenses with ray diagrams and magnification.",
+          "now": true
+        },
+        {
+          "text": "Move the object across the focal point and require a prediction before the second ray appears."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "When does a circuit redraw help?",
+      "since": "2026-12-18",
+      "where": "25.2 · Series vs. Parallel Circuits & Kirchhoff's Rules",
+      "page": "25.2",
+      "question": "Which visual change most often makes a familiar connection look like a different circuit?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare series and parallel circuits in a single lesson.",
+          "now": true
+        },
+        {
+          "text": "Show equivalent drawings with different layouts and let students match nodes before calculating."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "book": "Robotics+",
+  "folder": "robotics",
+  "color": "#A8401C",
+  "icon": "../../images/icons/robotics.png",
+  "updated": "2026-12-18",
+  "about": "These questions connect simulated motion and sensing to the reasoning behind a robot program. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should precision of motion be judged?",
+      "since": "2026-12-18",
+      "where": "3.5 · Repeatability, accuracy and resolution",
+      "page": "3.5",
+      "question": "Which example would distinguish a tight cluster in the wrong place from a scattered cluster centered on target?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare repeatability, accuracy and resolution together.",
+          "now": true
+        },
+        {
+          "text": "Plot successive arrivals, their center and the commanded target in stages."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Which frame should move first?",
+      "since": "2026-12-18",
+      "where": "11.1 · The frames of a robot cell",
+      "page": "11.1",
+      "question": "Which arrow would you ask students to draw before revealing the second motion?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Identify the coordinate frames of a robot cell.",
+          "now": true
+        },
+        {
+          "text": "Show one simulated displacement in the base frame and then in a rotated tool frame."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Should image quality precede image processing?",
+      "since": "2026-12-18",
+      "where": "15.2 · Lighting",
+      "page": "15.2",
+      "question": "What visible change would make a learner reconsider lighting before adjusting a threshold?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Give lighting its own lesson in machine vision.",
+          "now": true
+        },
+        {
+          "text": "Compare the same virtual part under two lighting conditions while holding the detection rule fixed."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should a pallet pattern scale?",
+      "since": "2026-12-18",
+      "where": "24.1 · Pallets and patterns",
+      "page": "24.1",
+      "question": "At which transition would you pause to catch an indexing mistake?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study pallets and their placement patterns.",
+          "now": true
+        },
+        {
+          "text": "Animate a small uneven grid with row, column and layer indices visible, then change its dimensions."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "How should students check a calibration?",
+      "since": "2026-12-18",
+      "where": "32.3 · Calibrating, and checking the calibration",
+      "page": "32.3",
+      "question": "Where would you put the test positions to distinguish a convincing fit from a useful calibration?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach calibration and checking it in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Reserve unseen test positions on a simulated work surface and reveal their residuals only after a prediction."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How much of a fault history should be shown?",
+      "since": "2026-12-18",
+      "where": "35.6 · A faulted cell: two parts, four faults",
+      "page": "35.6",
+      "question": "Which first observation would distinguish two plausible causes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work through a faulted cell as a case study.",
+          "now": true
+        },
+        {
+          "text": "Let students request one simulated observation at a time and record what each observation rules out."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What can wheel encoders miss?",
+      "since": "2026-12-18",
+      "where": "44.1 · Encoders on the wheels",
+      "page": "44.1",
+      "question": "What would a learner need to see to explain why a plausible count can accompany the wrong position?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce encoders through wheel motion.",
+          "now": true
+        },
+        {
+          "text": "Compare simulated encoder travel with a position trace when one wheel slips."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should tuning decisions be explained?",
+      "since": "2026-12-18",
+      "where": "48.5 · Tuning by the response",
+      "page": "48.5",
+      "question": "Which tradeoff should count as a good explanation if neither response wins on every measure?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach tuning from a system response.",
+          "now": true
+        },
+        {
+          "text": "Overlay two simulated responses and ask students to mark overshoot and settling before seeing the settings."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should an arm model connect to a drawing?",
+      "since": "2026-12-18",
+      "where": "51.6 · An arm's kinematic model",
+      "page": "51.6",
+      "question": "What configuration would expose confusion between a relative joint angle and an absolute orientation?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study an arm’s kinematic model in the modeling unit.",
+          "now": true
+        },
+        {
+          "text": "Keep a joint-angle table beside a movable two-link drawing and hide the endpoint until predicted."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

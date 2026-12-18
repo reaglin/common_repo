@@ -1,0 +1,181 @@
+{
+  "book": "Accounting+",
+  "folder": "accounting",
+  "color": "#4A3222",
+  "icon": "../../images/icons/accounting.png",
+  "updated": "2026-12-18",
+  "about": "Follow a transaction from source records to a decision about a business. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Where should the first journal entry lead?",
+      "since": "2026-12-18",
+      "where": "3.3 · The journal",
+      "page": "3.3",
+      "question": "Where would you pause to ask which balances change and which remain fixed?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach journal entries as one step in recording transactions.",
+          "now": true
+        },
+        {
+          "text": "Follow one sale through the journal, ledger and statements with the same amount highlighted."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "What makes accrual timing click?",
+      "since": "2026-12-18",
+      "where": "4.1 · Accrual and cash basis; the matching concept",
+      "page": "4.1",
+      "question": "Which event should students assign to a period before seeing the journal entries?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Contrast accrual and cash accounting in the adjustments unit.",
+          "now": true
+        },
+        {
+          "text": "Place the work date, invoice and receipt on a calendar spanning two months."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "What should a balanced trial balance prove?",
+      "since": "2026-12-18",
+      "where": "6.3 · The trial balance",
+      "page": "6.3",
+      "question": "Which source document would you let students inspect first to uncover the mistake?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Have students prepare a trial balance in the monthly practice set.",
+          "now": true
+        },
+        {
+          "text": "Include a balanced set with a transaction posted to the wrong expense account."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should inventory methods be compared?",
+      "since": "2026-12-18",
+      "where": "10.2 · Cost flow: FIFO, LIFO and average",
+      "page": "10.2",
+      "question": "Would rising prices or changing quantities make a clearer first comparison, and why?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study FIFO, LIFO and average cost as cost-flow methods.",
+          "now": true
+        },
+        {
+          "text": "Replay one purchase and sale history with three cost layers shown in parallel."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "Why can profit rise while cash falls?",
+      "since": "2026-12-18",
+      "where": "16.2 · The indirect method",
+      "page": "16.2",
+      "question": "Which account movement should students explain in words before choosing an adjustment sign?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work through operating cash flow using the indirect method.",
+          "now": true
+        },
+        {
+          "text": "Start with a profitable credit sale and trace the receivable before adjusting net income."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "What should a partially finished unit look like?",
+      "since": "2026-12-18",
+      "where": "20.2 · Equivalent units",
+      "page": "20.2",
+      "question": "What example would expose a student who treats every partially finished unit as half complete?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Calculate equivalent units in process costing.",
+          "now": true
+        },
+        {
+          "text": "Draw a batch with different completion bars for materials and conversion work."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "What should move on a break-even graph?",
+      "since": "2026-12-18",
+      "where": "22.3 · The break-even point",
+      "page": "22.3",
+      "question": "Would you vary rent or unit material cost first to test the distinction?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Work out the break-even point from costs and sales.",
+          "now": true
+        },
+        {
+          "text": "Let students change one cost and predict which line or slope will change before redrawing."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "Which quantity belongs in each variance?",
+      "since": "2026-12-18",
+      "where": "25.2 · Materials variances",
+      "page": "25.2",
+      "question": "What evidence would you ask students to cite when the amount purchased differs from the amount used?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Analyze materials price and quantity variances.",
+          "now": true
+        },
+        {
+          "text": "Show purchased, used and allowed quantities on separate receipts and production records."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should discounting enter an investment decision?",
+      "since": "2026-12-18",
+      "where": "28.3 · Net present value",
+      "page": "28.3",
+      "question": "Which timing change would you use to test whether students can explain the ranking?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Apply net present value to a capital investment.",
+          "now": true
+        },
+        {
+          "text": "Compare two projects with the same total receipts but different timing before doing arithmetic."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

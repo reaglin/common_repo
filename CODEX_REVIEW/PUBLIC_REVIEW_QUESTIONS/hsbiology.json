@@ -1,0 +1,181 @@
+{
+  "book": "HSBiology+",
+  "folder": "hsbiology",
+  "color": "#1B7A4A",
+  "icon": "../../images/icons/hsbiology.png",
+  "updated": "2026-12-18",
+  "about": "Consider how students use evidence to move between molecules, cells, organisms and populations. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should an enzyme model move?",
+      "since": "2026-12-18",
+      "where": "2.2 · Enzyme Specificity and Induced Fit",
+      "page": "2.2",
+      "question": "What should learners explain about the two models before applying one to a new substrate?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce enzyme specificity through induced fit.",
+          "now": true
+        },
+        {
+          "text": "Contrast a rigid fit with a model that changes shape during binding, then ask which features each misses."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Should animal and plant cells change together?",
+      "since": "2026-12-18",
+      "where": "4.3 · Osmosis and Tonicity in Animal and Plant Cells",
+      "page": "4.3",
+      "question": "Which visible difference should learners use to explain why the cells respond differently?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare osmosis and tonicity in animal and plant cells.",
+          "now": true
+        },
+        {
+          "text": "Animate both cells in the same external solution and let students toggle the wall outline."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Which graph should explain a leaf’s color?",
+      "since": "2026-12-18",
+      "where": "5.2 · Pigments and Light: Why Leaves Are Green",
+      "page": "5.2",
+      "question": "Where would you ask learners to point to justify why a leaf looks green?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect pigments and light to the appearance of leaves.",
+          "now": true
+        },
+        {
+          "text": "Pair an absorption plot with a reflection plot on matching wavelength axes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should old and new strands be tracked?",
+      "since": "2026-12-18",
+      "where": "8.3 · Semiconservative DNA Replication",
+      "page": "8.3",
+      "question": "What should students draw in the second round to distinguish competing models?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Explain semiconservative replication using DNA strands.",
+          "now": true
+        },
+        {
+          "text": "Use both patterns and labels to trace original strands through two rounds, hiding the final molecules."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What should cross over in the picture?",
+      "since": "2026-12-18",
+      "where": "9.3 · Crossing Over and Recombinant Chromosomes",
+      "page": "9.3",
+      "question": "Which detail would help students distinguish exchanging segments from rearranging whole chromosomes?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study crossing over and recombinant chromosomes in meiosis.",
+          "now": true
+        },
+        {
+          "text": "Track two marked gene positions on four chromatids before and after one exchange."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How much variation should a genetics lab show?",
+      "since": "2026-12-18",
+      "where": "10.7 · Lab: Corn Ear Dihybrid Ratio and Probability",
+      "page": "10.7",
+      "question": "What would students need to explain about a mismatch before judging the inheritance model?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use corn-ear counts for a dihybrid cross lab.",
+          "now": true
+        },
+        {
+          "text": "Compare one small sample with pooled anonymous counts before comparing either with an expected ratio."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Should a selection example start before the environment changes?",
+      "since": "2026-12-18",
+      "where": "22.1 · Darwin's Four Conditions for Natural Selection",
+      "page": "22.1",
+      "question": "Which prediction would expose the idea that individuals acquire a trait because they need it?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce natural selection through four conditions.",
+          "now": true
+        },
+        {
+          "text": "Show an initial population distribution first, then follow which traits become more common across generations."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "When should students try to break a key?",
+      "since": "2026-12-18",
+      "where": "24.3 · Using and Building Dichotomous Keys",
+      "page": "24.3",
+      "question": "What revision would demonstrate that the writer improved an observable distinction?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Have learners use and build dichotomous keys.",
+          "now": true
+        },
+        {
+          "text": "Exchange keys and test them with one unfamiliar specimen that makes a choice ambiguous."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should population limits appear?",
+      "since": "2026-12-18",
+      "where": "28.2 · Exponential and Logistic Growth",
+      "page": "28.2",
+      "question": "Which observation would make a learner reconsider an exponential prediction?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare exponential and logistic growth.",
+          "now": true
+        },
+        {
+          "text": "Hide the later part of both curves and let students extend them under different resource assumptions."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

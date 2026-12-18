@@ -1,0 +1,181 @@
+{
+  "book": "HSPersonalFinance+",
+  "folder": "hspersonalfinance",
+  "color": "#145374",
+  "icon": "../../images/icons/hspersonalfinance.png",
+  "updated": "2026-12-18",
+  "about": "These questions use fictional households. Please discuss teaching choices without sharing personal financial information. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "How should a tax example survive a change of year?",
+      "since": "2026-12-18",
+      "where": "2.3 · Progressive Tax Brackets and Marginal vs. Effective Rates",
+      "page": "2.3",
+      "question": "Which version would you teach first so students can separate the method from numbers that change?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use a dated bracket example and a stacked-bucket picture of progressive rates.",
+          "now": true
+        },
+        {
+          "text": "Begin with an explicitly fictional two-bracket schedule, then apply the same reasoning to the dated example."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "Which part of a pay stub should students reconstruct?",
+      "since": "2026-12-18",
+      "where": "2.5 · Lab: Decoding a Pay Stub and Computing a Form 1040 Return",
+      "page": "2.5",
+      "question": "Which line would you vary first to reveal a misunderstanding about deductions?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Have learners decode a pay stub in the lab.",
+          "now": true
+        },
+        {
+          "text": "Give two fictional pay stubs with one changed line and ask learners to reconcile the difference in net pay."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Should two budgets use the same household?",
+      "since": "2026-12-18",
+      "where": "4.2 · 50/30/20 vs. Zero-Based Budgeting",
+      "page": "4.2",
+      "question": "Which tradeoff would you want a learner to explain before defending either budget?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare percentage budgeting with zero-based budgeting.",
+          "now": true
+        },
+        {
+          "text": "Give the same fictional household an irregular paycheck under each method and compare the revisions."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should a savings target be made concrete?",
+      "since": "2026-12-18",
+      "where": "6.1 · Sizing a 3-to-6-Month Emergency Fund",
+      "page": "6.1",
+      "question": "What distinction should students make before they multiply a monthly figure?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Frame an emergency reserve as a range of months of expenses.",
+          "now": true
+        },
+        {
+          "text": "Show fictional households with the same income and different unavoidable bills, then ask students to justify the expense base."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What belongs in a fair comparison of education routes?",
+      "since": "2026-12-18",
+      "where": "7.4 · Lab: Comparing Three Post-High-School Financial Aid Letters",
+      "page": "7.4",
+      "question": "Which assumption would you ask students to change to see whether their ranking holds?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare three post-high-school paths in a lab.",
+          "now": true
+        },
+        {
+          "text": "Put each route on the same timeline with study time, aid and earnings shown separately."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "How should a lease and a purchase be compared?",
+      "since": "2026-12-18",
+      "where": "8.1 · Buying vs. Leasing a Car and Auto Loan Term Traps",
+      "page": "8.1",
+      "question": "Which missing line in a comparison would make the monthly payment misleading?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Place buying and leasing a car in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Compare equal time periods and require a final line stating what the fictional driver owns or owes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "How should a credit card cycle be pictured?",
+      "since": "2026-12-18",
+      "where": "22.1 · Credit Card Statements, Grace Periods, and the Minimum Trap",
+      "page": "22.1",
+      "question": "Which date would you ask learners to identify before interpreting a balance?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach the statement, grace period and minimum payment together.",
+          "now": true
+        },
+        {
+          "text": "Use a dated fictional statement and place purchases, closing date and payment date on a movable timeline."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "When should the growth curves separate?",
+      "since": "2026-12-18",
+      "where": "23.1 · Simple vs. Compound Interest and Compounding Frequency",
+      "page": "23.1",
+      "question": "What time span would make the source of the difference easier to explain?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare simple and compound interest.",
+          "now": true
+        },
+        {
+          "text": "Let learners predict the gap at several dates before extending both curves under the same assumptions."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How certain should a ten-year plan look?",
+      "since": "2026-12-18",
+      "where": "40.3 · Lab: Complete 10-Year Personal Financial Life Plan Capstone",
+      "page": "40.3",
+      "question": "Which assumption would make a useful stress test without requiring anyone to disclose family finances?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Complete a ten-year financial plan as a capstone.",
+          "now": true
+        },
+        {
+          "text": "Add a second fictional scenario with one changed assumption and a short revision memo."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

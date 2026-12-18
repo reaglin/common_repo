@@ -1,0 +1,162 @@
+{
+  "book": "HumanAnatomy+",
+  "folder": "anatomy",
+  "color": "#8C1D40",
+  "icon": "../../images/icons/anatomy.png",
+  "updated": "2026-12-18",
+  "about": "Consider how students move between diagrams, models, specimens and explanations of body systems. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "Whose left is it?",
+      "since": "2026-12-18",
+      "where": "1.3 · Anatomical position and directional terms",
+      "page": "1.3",
+      "question": "What would you ask a learner to point to after rotating the figure?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use anatomical position as the reference for direction words.",
+          "now": true
+        },
+        {
+          "text": "Alternate front and back views of one labeled figure, then remove the labels one at a time."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should comparative anatomy work across lab settings?",
+      "since": "2026-12-18",
+      "where": "1.10 · Lab: the fetal pig — safety, directions and the outside",
+      "page": "1.10",
+      "question": "What identical evidence of orientation would you accept from students using either route?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Use a fetal pig laboratory for orientation and directional language.",
+          "now": true
+        },
+        {
+          "text": "Pair the specimen view with an annotated model and a non-specimen identification route."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "How should tonicity be pictured?",
+      "since": "2026-12-18",
+      "where": "5.2 · Osmosis and tonicity",
+      "page": "5.2",
+      "question": "Which detail should be labeled so a learner can justify the direction of water movement?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach osmosis and tonicity together.",
+          "now": true
+        },
+        {
+          "text": "Show the initial particle distribution and pause before displaying the change in cell volume."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "When should a tissue image lose its labels?",
+      "since": "2026-12-18",
+      "where": "6.1 · Epithelial tissue and the simple epithelia",
+      "page": "6.1",
+      "question": "Which feature should a student identify first to justify the classification?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Introduce epithelial tissue through the features of simple epithelia.",
+          "now": true
+        },
+        {
+          "text": "Match a clean drawing to an unfamiliar micrograph with labels revealed on request."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What should stay fixed in a sarcomere diagram?",
+      "since": "2026-12-18",
+      "where": "12.3 · The sarcomere",
+      "page": "12.3",
+      "question": "What two distances would you ask students to compare before and after the change?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Focus on the sarcomere as the unit of muscle structure.",
+          "now": true
+        },
+        {
+          "text": "Use a slider with fixed filament lengths and changing overlap, then hide the band names."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "Which way should a reflex be traced?",
+      "since": "2026-12-18",
+      "where": "15.7 · The reflex arc",
+      "page": "15.7",
+      "question": "Where should the diagram pause to test the distinction between sensory and motor roles?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Follow the pathway of a reflex arc.",
+          "now": true
+        },
+        {
+          "text": "Begin with the observed response and reconstruct the pathway backward before tracing it forward."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "Should motion or pressure lead the explanation?",
+      "since": "2026-12-18",
+      "where": "25.4 · Ventilation and pressure",
+      "page": "25.4",
+      "question": "At which instant would you ask why air flow can stop even when lung volume is high?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect ventilation to pressure changes.",
+          "now": true
+        },
+        {
+          "text": "Synchronize a chest-volume sketch with pressure and flow graphs, hiding one trace for prediction."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should students keep two pathways straight?",
+      "since": "2026-12-18",
+      "where": "28.3 · The nephron",
+      "page": "28.3",
+      "question": "Which landmark would you use to test whether learners can tell the two paths apart without color?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Study the nephron as a structural unit.",
+          "now": true
+        },
+        {
+          "text": "Trace blood and tubular fluid separately, then superimpose the paths with distinct line styles."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}

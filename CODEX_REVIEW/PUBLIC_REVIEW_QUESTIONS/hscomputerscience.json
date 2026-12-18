@@ -1,0 +1,219 @@
+{
+  "book": "HSComputerScience+",
+  "folder": "hscomputerscience",
+  "color": "#2B3440",
+  "icon": "../../plusbooks/art/hscomputerscience-icon.png",
+  "updated": "2026-12-18",
+  "about": "Consider when learners should trace a process, build something or explain what their program did. Choose a question you have experience with. Tell us which approach you would use and why, or suggest another. Please leave out names and personal details.",
+  "questions": [
+    {
+      "n": 1,
+      "title": "What should a binary digit do on screen?",
+      "since": "2026-12-18",
+      "where": "1.1 · Positional Binary & Decimal Conversion",
+      "page": "1.1",
+      "question": "Which change would reveal a learner who treats every bit as worth one?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect binary and decimal representations through place value.",
+          "now": true
+        },
+        {
+          "text": "Let students flip one bit and predict the change in the decimal total before recalculation."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 2,
+      "title": "How should compression loss become visible?",
+      "since": "2026-12-18",
+      "where": "2.3 · Lossless vs. Lossy Compression Trade-Offs",
+      "page": "2.3",
+      "question": "What feature would make students change their choice between a photograph and a diagram with text?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare lossy and lossless compression as a tradeoff.",
+          "now": true
+        },
+        {
+          "text": "Show the same small image as original, compressed and enlarged difference views beside file sizes."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 3,
+      "title": "Which representation should introduce a gate?",
+      "since": "2026-12-18",
+      "where": "3.1 · AND, OR & NOT Gates and Truth Tables",
+      "page": "3.1",
+      "question": "Which combination of inputs would distinguish two rules that agree on the first examples?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Pair AND, OR and NOT gates with truth tables.",
+          "now": true
+        },
+        {
+          "text": "Let students switch one input, predict the output and fill one row before displaying the complete table."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 4,
+      "title": "How should a plan turn into code?",
+      "since": "2026-12-18",
+      "where": "5.2 · Flowcharts, Pseudocode & Top-Down Decomposition",
+      "page": "5.2",
+      "question": "Which representation would you remove first when learners translate a new problem independently?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach flowcharts and pseudocode with top-down planning.",
+          "now": true
+        },
+        {
+          "text": "Track a single decision from a flowchart diamond to pseudocode and an executable branch."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 5,
+      "title": "What makes a branch test convincing?",
+      "since": "2026-12-18",
+      "where": "7.4 · Lab: Compound Logic & Branch Coverage Audit",
+      "page": "7.4",
+      "question": "Which missed case would show that a successful run can leave a faulty condition unnoticed?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Investigate compound logic and branch coverage in a lab.",
+          "now": true
+        },
+        {
+          "text": "Compare two test sets that visit the same branches but exercise different parts of a condition."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 6,
+      "title": "When should a loop stop?",
+      "since": "2026-12-18",
+      "where": "8.1 · Counted Loops vs. Condition-Controlled Loops",
+      "page": "8.1",
+      "question": "Which trace would you ask students to produce before running their own loop?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Contrast counted and condition-controlled loops.",
+          "now": true
+        },
+        {
+          "text": "Trace both on an empty input and on a one-item input with the stopping check highlighted."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 7,
+      "title": "When is binary search worth using?",
+      "since": "2026-12-18",
+      "where": "10.1 · Linear Search O(n) vs. Binary Search O(log₂ n)",
+      "page": "10.1",
+      "question": "Which change in the task should make students reconsider the preferred algorithm?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Compare linear and binary search and their growth rates.",
+          "now": true
+        },
+        {
+          "text": "Show an unsorted list first and include the cost of preparing it for one search versus many searches."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 8,
+      "title": "How should a network route change be shown?",
+      "since": "2026-12-18",
+      "where": "21.1 · Packet Switching & Redundant Routing",
+      "page": "21.1",
+      "question": "Which event would help students distinguish arrival order from the order of the original message?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Teach packet switching together with redundant routes.",
+          "now": true
+        },
+        {
+          "text": "Animate several numbered packets traveling along alternate paths and pause before reassembly."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 9,
+      "title": "How should a sample become visibly biased?",
+      "since": "2026-12-18",
+      "where": "24.2 · Sampling Bias, Selection Bias & Survey Representation",
+      "page": "24.2",
+      "question": "What evidence would convince students that more answers alone cannot repair the selection process?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Distinguish types of bias in data collection.",
+          "now": true
+        },
+        {
+          "text": "Show a fictional school survey with one group missing and let learners revise who receives it before increasing sample size."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 10,
+      "title": "What should a join reveal about privacy?",
+      "since": "2026-12-18",
+      "where": "26.3 · Joining Tables, Aggregation & Data Privacy",
+      "page": "26.3",
+      "question": "Which fields could students remove while still answering the stated question?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Connect combining tables with aggregation and data privacy.",
+          "now": true
+        },
+        {
+          "text": "Use invented records to compare the information visible before a join, after it and after grouping."
+        }
+      ],
+      "status": "open"
+    },
+    {
+      "n": 11,
+      "title": "How should learners question an AI response?",
+      "since": "2026-12-18",
+      "where": "29.3 · Algorithmic Bias, Hallucinations & Human Oversight",
+      "page": "29.3",
+      "question": "What feedback would make clear that correcting a factual mistake does not by itself resolve a fairness concern?",
+      "background": [],
+      "choices": [
+        {
+          "text": "Discuss bias and invented claims in the same lesson.",
+          "now": true
+        },
+        {
+          "text": "Compare two invented responses against a short source passage and separate unsupported facts from uneven representation."
+        }
+      ],
+      "status": "open"
+    }
+  ]
+}
