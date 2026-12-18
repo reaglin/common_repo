@@ -32,7 +32,7 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 ## Current priorities (Ron, 2026-12-09; updated 2026-12-17)
 
 1. **EducationFoundations+ is the next PlusBook in development** (Ron, 2026-12-17), on **Learning Core 3.6.x from branch
-   `phase-j-tab-flow`**, using the shared **`PlusBookWindow`**. Parts I–III a go: Start here and the pilot batch written;
+   `phase-j-tab-flow`**, using the shared **`PlusBookWindow`**. Parts I–III a go: Start here, the pilots and Modules 2–12 written;
    Parts IV–VI with Ron's reviewers. (ManufacturingFundamentals+ is published, Ron 2026-12-17.)
 2. **ArtificialIntelligence+**: 3.1.0 in certification; Parts III–VI add-ons after go-live.
 3. **The other audited PlusBooks**: address each one's `REVIEW_NOTES.md` and migrate it to the 3.x.x.x architecture.
@@ -85,7 +85,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 live (seen 2026-12-15); published (Ron, 2026-12-17) |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 | `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). 3.1.0 submitted 2026-12-12, in certification (Parts III–VI add-ons after go-live) |
-| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). In development on Learning Core 3.6.3 (`phase-j-tab-flow`), shared `PlusBookWindow`. Parts I–III a go (Ron, 2026-12-17): Start here and pilots 1, 9, 22, 49 written and reviewed; IV–VI with reviewers |
+| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). In development on Learning Core 3.6.3 (`phase-j-tab-flow`), shared `PlusBookWindow`. Parts I–III a go (Ron, 2026-12-17): Start here, pilots 1, 9, 22, 49 and Modules 2–8, 10–12 written and reviewed; A+ icon, III–VI $14.99 add-ons; IV–VI with reviewers |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
 hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (allowlisted 2026-12-17; commit it from the machine that has it). Hydrology+ set aside.
