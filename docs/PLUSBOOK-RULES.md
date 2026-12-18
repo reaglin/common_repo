@@ -1,14 +1,31 @@
 # Rules every PlusBook follows
 
-Moved out of the root `CLAUDE.md` on 2026-12-17, word for word (Ron: the root file routes; the rules live here). A PlusBook
+Moved out of the root `CLAUDE.md` on 2026-12-17, word for word (Ron: the root file routes; the rules live here). The rules
+added to `CLAUDE.md` before the move but not yet committed (teacher or professor, Florida courses W.20, education levels,
+W.18 Standards tab, K–12 diagrams, W.19 Resources tab) were copied in on 2026-12-18 at Ron's word. A PlusBook
 also follows every rule in `docs/PROGRAM-RULES.md`.
 
 **Every release on the new Learning Core (3.x) is numbered 3.x.x.x** (Ron, 2026-12-09).
 
 ## The rules
 
-PlusBooks are free on the Store (some Parts are paid add-ons), accompany a real course taught by a professor, and use only
-original content (CC BY-NC-SA sources are linked, never copied or given to the AI). The window requirements, each a row
+PlusBooks are free on the Store (some Parts are paid add-ons), accompany a real course taught by a teacher or professor, and use only
+original content (CC BY-NC-SA sources are linked, never copied or given to the AI).
+
+- **Courses named are Florida's; adapt them (Ron, 2026-12-11):** a PlusBook that names courses says, in Start here and on every
+  Part page, that they come from Florida's Statewide Course Numbering System (SCNS) and course guides, and that users adapt the
+  materials to their own course. The book's softwareplus.ai page lists the courses, says the same, and says the full course guides
+  are at FloridaCourseRepo.com and further guidance on the site. A course and its with-lab version (CAI2100, CAI2100C) are one course:
+  one column in the outcome tables. Plan row W.20 in each book.
+- **Education levels & naming prefixes (Ron, 2026-12-10):** Every PlusBook declares one of four levels in `LearningCore` metadata (shown on the Start screen, `Help ▸ About`, Study Guide/Certificate exports, and `softwareplus.ai` filtering):
+  - **Elementary** (grades 1–5): `ES` prefix (e.g., `ESEarthScience+`, repo `ESEarthSciencePlus`).
+  - **Middle School** (grades 6–8): `MS` prefix (e.g., `MSEarthScience+`, repo `MSEarthSciencePlus`).
+  - **High School** (grades 9–12): `HS` prefix (e.g., `HSEarthScience+`, repo `HSEarthSciencePlus`).
+  - **College** (undergraduate & graduate): no prefix (all college PlusBooks).
+- **K–12 Standards & Standards tab (W.18, Ron, 2026-12-10):** Elementary, Middle School, and High School PlusBooks collect and document applicable US state standards (plus national anchors like NGSS/CCSS) using the `k12-state-standards` skill, ship a machine-readable `standards-map.json` + `docs/standards/` documentation, and display a dedicated **Standards** tab showing aligned standards per item/module and searchable by state/code.
+- **K–12 Visual Examples & Diagrams (Ron, 2026-12-10):** Elementary (`ES`), Middle School (`MS`), and High School (`HS`) PlusBooks require substantially richer visual diagrams and interactive concept examples than college-level books. Audit every module specifically for classic visual phenomena (e.g., wavelength ↔ color / electromagnetic spectrum, Doppler red/blue shift showing wavelength compression when approaching and stretching when receding for both light and sound, cycles, cross-sections, force/energy diagrams): place **non-interactive labeled diagrams/images** directly inside the **Learn** tab, and build **interactive parameter-driven visualizers** inside the **Example** tab so students can see relationships change live.
+
+The window requirements, each a row
 W.n in every book's plan, added to published books with their next version and to new books from their first
 (details in `LearningCore\docs\PLUSBOOK-FEATURES.md`):
 
@@ -18,7 +35,10 @@ W.n in every book's plan, added to published books with their next version and t
   book's outcomes script; model Circuits+ `tools/make_outcomes.py`; gaps are listed for the instructor, not treated as
   faults); W.13b where each outcome is met (book codes in `LearningCore\docs\OUTCOME-MAP.md`); **W.14 every screen fits
   1280 × 720** (model Instrumentation+'s `ScreenFit`); **W.15 a splash screen within 3 s** with the PlusBook logo candidate B
-  (model Robotics+); W.16 a Feedback tab; W.17 the start-up fix into the Learning Core.
+  (model Robotics+); W.16 a Feedback tab; W.17 the start-up fix into the Learning Core; **W.18 Education Level metadata &
+  K–12 Standards tab** (for `ES`/`MS`/`HS` PlusBooks); **W.19 a Resources tab** (Ron, 2026-12-11; planned, added with each book's
+  next round): external links on the book's topics — websites, YouTube videos, books (title, author, publisher, ISBN, a link only if
+  the book has a site), equipment with vendors.
 - Ron reviews every 4–6 modules; each batch gets a UX and a subject-accuracy review first. The `plusbook-release` skill
   covers taking a book to the Store.
 - **Every PlusBook is a Course Resource on floridacourserepo.com for every course it can serve** (Ron, 2026-12-11: *"The
