@@ -17,10 +17,10 @@ Rank is Ron's; then downloads (Partner Center), then feedback waiting. *Repo* is
 
 | # | Book | Live | Engine | In certification | Prepared | Repo | Downloads | Feedback new / to do | Reviewer answers |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Statistics+ | 2.2.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 64 (2026-12-18) | 0 / 0 |  |
-| 2 | PythonProgramming+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 36 (2026-12-18) | 0 / 0 |  |
-| 3 | HumanAnatomy+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 19 (2026-12-18) | 0 / 0 |  |
-| 4 | Accounting+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 12 (2026-12-18) | 0 / 0 |  |
+| 1 | Statistics+ | 2.2.0 · changed since (2026-12-18) | before 3.6 | 3.6.0 |  | 3.6.0 | 64 (2026-12-18) | 0 / 0 |  |
+| 2 | PythonProgramming+ | 2.0.0 · changed since (2026-12-18) | before 3.6 | 3.6.0 |  | 3.6.0 | 36 (2026-12-18) | 0 / 0 |  |
+| 3 | HumanAnatomy+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 19 (2026-12-18) | 0 / 0 |  |
+| 4 | Accounting+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  | 3.6.0 | 3.6.0 | 12 (2026-12-18) | 0 / 0 |  |
 |  | Circuits+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 12 (2026-12-18) | 0 / 0 |  |
 |  | Physics+ | 2.0.0 (2026-12-15) | before 3.6 |  |  | 3.5.0 | 11 (2026-12-18) | 0 / 0 |  |
 |  | WebDevelopment+ | 2.0.0 · changed since (2026-12-18) | before 3.6 |  |  | 3.5.0 | 10 (2026-12-18) | 0 / 0 |  |
