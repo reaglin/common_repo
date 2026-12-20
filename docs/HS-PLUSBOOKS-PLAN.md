@@ -32,7 +32,7 @@ Partner Center read 2026-12-15. Store IDs are the 12-character product IDs.
 | HSPhysics+ | `HSPhysicsPlus` | 9MXR9SW8NBXR | Attention needed (rejected 1000.2.4) | **Scheduled release Dec 17** (the same submission, resubmitted); its add-on after it is live |
 | HSBiology+ | `HSBiologyPlus` | 9NVBBW6Q7JMM | In certification | **Uploaded, waiting for status; goes to Dec 18 if denied**; its add-on after it is live |
 | HSPersonalFinance+ | `HSPersonalFinancePlus` | 9P7GW5DMGPC1 | Draft (pricing, properties, IARC answers done) | **Improvements underway (Astra).** A 3.0.0 package was built 2026-12-15; rebuild after the improvements |
-| HSMathematics+ | `HSMathematicsPlus` | 9PGXJVRNQ9XL | Draft; 3 add-ons created | **Improvements underway (Astra).** Same as above |
+| HSMathematics+ | `HSMathematicsPlus` | 9PGXJVRNQ9XL | 3.6.0 live 2026-12-20 (tag `v3.6.0`); in active review; 3 add-ons to submit | **Improvements underway (Astra).** Same as above |
 | HSHistory+ | `HSHistoryPlus` | 9NLPGTSSHJS8 | Draft; 2 add-ons created | **Improvements underway (Astra).** Same as above |
 | HSGovernment+ | `HSGovernmentPlus` | 9N0JH90HWMKP | Not started | — |
 | HSChemistry+ | `HSChemistryPlus` | 9PGKNBT8MMX0 | Not started | — (Astra branch `codex/chemistry-prepublication`, work in progress 2026-12-15) |
