@@ -35,7 +35,9 @@ check each step and do the ones still open. A book's plan section "Astra review 
 `CODEX_REVIEW\CLAUDE_RESULTS_2026-12-19.md` show what was already done for it.
 
 1. **Latest Learning Core.** Move the book to the newest core ("we will always bring a book to the latest version on any
-   release"), version x.y.0 to match. Work through `LearningCore\docs\MIGRATING-TO-NEXT-CORE.md` for the book. Delete its own
+   release"), version x.y.0 to match. If Learning Core has committed work that is not numbered yet, number and pack it first
+   (bump `LearningCoreVersion`, tests, `build\pack.ps1`, record it in its plan) so the release ships on it (Ron, 2026-12-20:
+   "number the next core now (3.6.4). We will be doing this on all the upcoming releases and updates"). Work through `LearningCore\docs\MIGRATING-TO-NEXT-CORE.md` for the book. Delete its own
    `illustration` renderer/validator copy and grapher "not graphed yet" code now in the core, and drop the hand-written
    "AI-generated illustration." caption prefix the core now prints.
 2. **UX review findings.** Every Implement/Verify item for the book in `CODEX_REVIEW\UI_UX\<Repo>.md` (and any newer review)
