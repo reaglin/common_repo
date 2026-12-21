@@ -91,7 +91,7 @@ running, and that change is worth making.
 | Astra | HSHistory+ | improvements (interactivity first) | 2026-12-15 | |
 | Claude | HSPhysics+, HSBiology+ | Store follow-up only (resubmission, add-ons) | 2026-12-15 | |
 | Claude | HSPhysics+ | **Skipped for now (Ron, 2026-12-21):** "The naming between HSPhysicsPlus and PhysicsPlus is what I think caused the confusion in the store." Ron decides what to do, possibly renaming Physics+ to CollegePhysics+ | 2026-12-21 | waiting for Ron |
-| Claude | HSBiology+ | 3.6.0 release prep (Ron, 2026-12-21: "prepare HSBiologyPlus next"; HSPhysics+ skipped for now): Learning Core 3.6.5, Neon's Part/Module banners, links in the Part pages' tables, quiz fairness, gates, review question, hand-test copy, package | 2026-12-21 | |
+| Claude | HSBiology+ | 3.6.0 release prep (Ron, 2026-12-21: "prepare HSBiologyPlus next"; HSPhysics+ skipped for now): Learning Core 3.6.5, Neon's Part/Module banners, links in the Part pages' tables, quiz fairness, gates, review question, hand-test copy, package | 2026-12-21 | 2026-12-21 · pushed `0d3303e`; hand-test copy `manual-test\HSBiologyPlus.exe`; package `artifacts\store\HSBiologyPlus_3.6.0.0_x64_bundle.msixupload` read back; ⚠️ Ron: hand-test, WACK, upload |
 
 ## 4. softwareplus.ai
 
