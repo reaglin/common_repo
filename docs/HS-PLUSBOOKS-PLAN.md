@@ -34,7 +34,7 @@ Partner Center read 2026-12-15. Store IDs are the 12-character product IDs.
 | HSPersonalFinance+ | `HSPersonalFinancePlus` | 9P7GW5DMGPC1 | Draft (pricing, properties, IARC answers done) | **Improvements underway (Astra).** A 3.0.0 package was built 2026-12-15; rebuild after the improvements |
 | HSMathematics+ | `HSMathematicsPlus` | 9PGXJVRNQ9XL | 3.6.0 live 2026-12-20 (tag `v3.6.0`); in active review; 3 add-ons to submit | **Improvements underway (Astra).** Same as above |
 | HSHistory+ | `HSHistoryPlus` | 9NLPGTSSHJS8 | Draft; 2 add-ons created | **Improvements underway (Astra).** Same as above |
-| HSGovernment+ | `HSGovernmentPlus` | 9N0JH90HWMKP | Not started | — |
+| HSGovernment+ | `HSGovernmentPlus` | 9N0JH90HWMKP | 3.6.0 prepared 2026-12-21 (first release); Part II add-on 9NG4QKR3ZHD9 created | [Astra review complete](../HSGovernmentPlus/docs/TOPIC-REVIEW.md) · Ron: hand-test, WACK, upload · Tool 10 awaits civics teacher |
 | HSChemistry+ | `HSChemistryPlus` | 9PGKNBT8MMX0 | Not started | — (Astra branch `codex/chemistry-prepublication`, work in progress 2026-12-15) |
 | HSHealth+ | `HSHealthPlus` | 9P85D6W2CBDB | Not started | — (Astra branch `codex/health-corrections`) |
 | HSEnglish+ | `HSEnglishPlus` | 9NZ992PB1BW6 | Not started | — (Astra branch `codex/english-corrections`, work in progress 2026-12-15) |
@@ -94,6 +94,7 @@ running, and that change is worth making.
 | Claude | HSBiology+ | 3.6.0 release prep (Ron, 2026-12-21: "prepare HSBiologyPlus next"; HSPhysics+ skipped for now): Learning Core 3.6.5, Neon's Part/Module banners, links in the Part pages' tables, quiz fairness, gates, review question, hand-test copy, package | 2026-12-21 | 2026-12-21 · pushed `0d3303e`; hand-test copy `manual-test\HSBiologyPlus.exe`; package `artifacts\store\HSBiologyPlus_3.6.0.0_x64_bundle.msixupload` read back; ⚠️ Ron: hand-test, WACK, upload |
 | Claude | HSMathematics+ | 3.6.1 release prep (Ron, 2026-12-21: "HSMathematics+ is the next one, even though it had a recent release", the Neon headers order): Learning Core 3.6.5, Neon's 39 Part/Module banners, gates, review question, hand-test copy, package | 2026-12-21 || 2026-12-21 · prepared, pushed `f8d5fa2`; submitted 2026-12-21, in certification |
 | Claude | HSHistory+ | 3.6.0 release prep (Ron, 2026-12-21: after HSMathematics+, the Neon headers order): Learning Core 3.6.5, Neon's 36 Part/Module banners, gates, review question, hand-test copy, package; 3.5.0 go-live done the same day | 2026-12-21 || 2026-12-21 · prepared, pushed `4ac5e2f`; Ron: hand-test, WACK, upload; add-ons waiting for Ron's word |
+| Claude | HSGovernment+ | 3.6.0 first-release prep (Ron, 2026-12-21: "Prepare HSGovernment+ next. HSGovernment+ is a new release."): Part II add-on created (9NG4QKR3ZHD9) and locked from day one, Learning Core 3.6.5, Neon's 22 banners, Store packaging, art, screenshots, site pages (help, privacy, review page), hand-test copy | 2026-12-21 | 2026-12-21 · prepared, pushed `d94aa2d`; Ron: hand-test, WACK, upload |
 
 ## 4. softwareplus.ai
 
