@@ -96,6 +96,7 @@ running, and that change is worth making.
 | Claude | HSHistory+ | 3.6.0 release prep (Ron, 2026-12-21: after HSMathematics+, the Neon headers order): Learning Core 3.6.5, Neon's 36 Part/Module banners, gates, review question, hand-test copy, package; 3.5.0 go-live done the same day | 2026-12-21 || 2026-12-21 · prepared, pushed `4ac5e2f`; Ron: hand-test, WACK, upload; add-ons waiting for Ron's word |
 | Claude | HSGovernment+ | 3.6.0 first-release prep (Ron, 2026-12-21: "Prepare HSGovernment+ next. HSGovernment+ is a new release."): Part II add-on created (9NG4QKR3ZHD9) and locked from day one, Learning Core 3.6.5, Neon's 22 banners, Store packaging, art, screenshots, site pages (help, privacy, review page), hand-test copy | 2026-12-21 | 2026-12-21 · prepared, pushed `d94aa2d`; Ron: hand-test, WACK, upload |
 | Claude | HSChemistry+ | 3.6.0 first-release prep (Ron, 2026-12-22: "Prepare the next release", after HSGovernment+ in the Neon headers order): Part II add-on, locked from day one, Learning Core 3.6.5, Neon's banners, Store packaging, art, screenshots, site pages, hand-test copy | 2026-12-22 | 2026-12-22 · prepared, pushed `71ba8b8`; site deployed (SoftwarePlus `18a97ab`); Ron: hand-test, WACK, upload |
+| Claude | HSEconomics+ | 3.6.0 first-release prep (Ron, 2026-12-22: "You can also start preparing HSEconomics for a release"): Learning Core 3.6.5, Neon's banners, at least 3 coloured examples per Tool case (Ron's rule of 2026-12-22), gates, screenshots, site page, hand-test copy, package | 2026-12-22 | in progress |
 
 ## 4. softwareplus.ai
 
