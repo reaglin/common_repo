@@ -13,6 +13,7 @@ file that says how to do the task.** Rules live in the files the table below nam
 | Working on **any PlusBook** (window rules W.n, outcome maps, reviews, course guides, FCR listings) | `docs/PLUSBOOK-RULES.md` · `LearningCore\docs\PLUSBOOK-FEATURES.md` |
 | Planning a **new PlusBook** (Phase 0: survey, guides, Parts, handoff) | `.agents\skills\plusbook-development\SKILL.md` (K–12: also `k12-state-standards`) |
 | Taking a PlusBook **to the Store** | the `plusbook-release` skill (`.claude\skills\`) |
+| Recording **reviewer feedback** on a PlusBook (collect, no changes yet) | `.agents\skills\plusbook-feedback\SKILL.md` · `docs/REVIEWER-FEEDBACK.md` |
 | Auditing a PlusBook (QA, `REVIEW_NOTES.md`) | `.agents\skills\plusbook-audit\SKILL.md` · `REVIEW_NOTES_SUMMARY.md` |
 | Moving a **college PlusBook to 3.5** | `docs/COLLEGE-35-PLAN.md` · `LearningCore\docs\OWN-WINDOW-3.5.md` (branch `phase-j-tab-flow`) |
 | Working on a **High School PlusBook** | `docs/HS-PLUSBOOKS-PLAN.md` · `docs/K12-RELEASE-ROADMAP.md` · `docs/HS-PAID-PARTS-RELEASE-PLAN.md` |

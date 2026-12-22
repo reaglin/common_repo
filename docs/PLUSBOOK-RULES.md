@@ -85,6 +85,24 @@ make the active questions public, and point out that there are active questions 
   `docs/review-answers.md` are weighed at the next batch. Questions only Ron can answer (prices, Store, his own hand tests) stay on the REVIEW-LIST and off
   the page.
 
+## Reviewer feedback (Ron, 2026-12-22)
+
+Ron: *"We are going to collect more feedback from reviewers before starting on changes. It is also likely that different
+subjects have different needs. The idea is to compile and summarize the feedback from the reviewers."*
+
+- **Every PlusBook keeps its reviewers' feedback in its own repo**, in `feedback/`: `received/YYYY-MM-DD-<reviewer>.md` (the
+  reviewer's words unchanged, then its points), `README.md`, and `SUMMARY.md` (every point with an ID `<CODE>-F<n>`, where it
+  lives, layer `book` or `core`, category, status; and the themes). Committed with the book, never only local.
+- **Collect and summarize; change nothing** until Ron says to start. Points stay ⚠️ open; only Ron marks one done.
+- **The cross-book summary is `docs/REVIEWER-FEEDBACK.md`**: one row per book and the themes with the subjects that raised
+  them. Subjects differ: a fix for one subject is not assumed for others, and a `core` fix (the shared window) waits for
+  feedback from more than one subject.
+- **Reviewers are named by code and role** (`reviewer-01`), not by name, email or school, unless Ron says otherwise; some
+  PlusBook repos are public.
+- How: the `plusbook-feedback` skill (`.agents\skills\plusbook-feedback\SKILL.md`); its `scripts/new_feedback.py` makes the
+  folder and a dated submission file. Reviewer *questions* (public, the website) are the section above; AI audits stay in
+  `REVIEW_NOTES.md`.
+
 ## Florida course guides (floridacourserepo.com)
 
 Every PlusBook follows the Florida course guides. A course without a guide is requested on the site (public
