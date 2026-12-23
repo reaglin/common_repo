@@ -86,7 +86,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 live (seen 2026-12-15); published (Ron, 2026-12-17) |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 | `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). 3.1.0 submitted 2026-12-12, in certification (Parts III–VI add-ons after go-live) |
-| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). In development on Learning Core 3.6.6 (`phase-j-tab-flow`), shared `PlusBookWindow`. Parts I–III a go (Ron, 2026-12-17): all six Parts written (2026-12-22); Codex audit answered 2026-12-22 (`REVIEW_NOTES.md`, Ron's round 13); A+ icon, III–VI $14.99 add-ons; IV–VI with reviewers; **in active review** (2026-12-18): open questions public at softwareplus.ai/educationfoundations/review-questions/ |
+| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). In development on Learning Core 3.6.7, shared `PlusBookWindow`. All six Parts written (Modules 0–120, finished 2026-12-22; Parts I–III a go, Ron 2026-12-17); Codex audit answered 2026-12-22 (`REVIEW_NOTES.md`); the score counts only module checks (Ron, 2026-12-22); Ron's test rounds 10–14 waiting; A+ icon, III–VI $14.99 add-ons; IV–VI with reviewers; **in active review** (2026-12-18): open questions public at softwareplus.ai/educationfoundations/review-questions/ |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
 hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (allowlisted 2026-12-17; commit it from the machine that has it). Hydrology+ set aside.
@@ -125,8 +125,8 @@ Other non-Store repos: `PunchMonkeyServer` (Blazor server, old privacy pages), `
 - **`CourseProject\`** — `Eaglin.CourseProject(.Windows)`, the course project shared by the **course family**
   (CourseBuilder+, Accessibility+, Alignment+); projects live in Documents because Store AppData is private.
 
-**Latest Learning Core:** 3.6.x is on branch `phase-j-tab-flow` (master is 3.2.1, 2026-12-17); check that repo's
-`CLAUDE.md` for which to build on.
+**Latest Learning Core:** 3.6.x; `master` was brought up to `phase-j-tab-flow` (3.6.7, 2026-12-22), and work continues on
+`phase-j-tab-flow`; check that repo's `CLAUDE.md` for which to build on.
 
 ## Other references in this folder
 
