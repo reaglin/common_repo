@@ -11,6 +11,8 @@
 !MANUFACTURING-GUIDE-REQUESTS.md
 !CYBERSECURITY-GUIDE-REQUESTS.md
 !RELEASES.md
+!.github/
+!.github/copilot-instructions.md
 !docs/
 !docs/**
 !.claude/
