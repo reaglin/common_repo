@@ -1,6 +1,6 @@
 # Portfolio Review Notes Summary
 
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-22
 **Purpose:** Master tracker of QA, UI/UX, domain/math, and parity reviews across repositories in `C:\Users\Ron\Source\repos\`. Update checkboxes (`[x]`) and status/commit notes as issues are fixed and re-verified.
 
 ## Status Legend
@@ -20,6 +20,7 @@
 | [CollegeCalculusPlus](./CollegeCalculusPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-04 | `a6695b2` | 13 / 13 | 21 / 21 | 7 / 7 | 41 / 41 | [Done (203 · 41/41)](./CollegeCalculusPlus/docs/RESOURCES.md) (`c78228f`) | Round 1 complete |
 | [DataStructuresPlus](./DataStructuresPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `1e755e7` | 7 / 7 | 13 / 13 | 3 / 3 | 23 / 23 | [Done (92 · 16/16)](./DataStructuresPlus/docs/RESOURCES.md) (`256024e`) | Round 1 complete |
 | [GeneralChemistryPlus](./GeneralChemistryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `f8f6eca` | 8 / 8 | 32 / 32 | 6 / 6 | 46 / 46 | [Done (149 · 26/26)](./GeneralChemistryPlus/docs/RESOURCES.md) (`f7ecce5`) | Round 1 complete |
+| [HSBiologyPlus](./HSBiologyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-14 | `3e28b33` | 0 / 0 | 0 / 4 | 0 / 4 | 0 / 8 | Existing resources, links not rechecked | Branch reviewed, pending Claude Opus |
 | [HumanAnatomyPlus](./HumanAnatomyPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `7984f46` | 10 / 10 | 20 / 20 | 4 / 4 | 34 / 34 | [Done (188 · 30/30)](./HumanAnatomyPlus/docs/RESOURCES.md) (`ed2b3e3`) | Round 1 complete |
 | [MusicTheoryPlus](./MusicTheoryPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-05 | `9d1c82b` | 8 / 8 | 18 / 18 | 3 / 3 | 29 / 29 | [Done (102 · 22/22)](./MusicTheoryPlus/docs/RESOURCES.md) (`4368921`) | Round 1 complete |
 | [BMPTrains](./BMPTrains/REVIEW_NOTES.md) | Desktop (WinForms / .NET 4.8) | `bmpfast-review (R2)` | 2026-12-05 | `fc2b190` | 7 / 10 | 9 / 9 | 8 / 8 | 24 / 27 | N/A | Round 2: 3 fixed, 5 partial |
@@ -32,7 +33,8 @@
 | [CircuitsPlus](./CircuitsPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `8e61a80` | 9 / 9 | 20 / 20 | 9 / 9 | 38 / 38 | [Done (102 · 16/16 written)](./CircuitsPlus/docs/RESOURCES.md) (`a818e1b`) | Round 1 complete |
 | [InstrumentationPlus](./InstrumentationPlus/REVIEW_NOTES.md) | PlusBook | `plusbook-audit (R1)` | 2026-12-07 | `40d2c68` | 5 / 5 | 19 / 19 | 10 / 10 | 34 / 34 | [Done (105 · 21/21 written)](./InstrumentationPlus/docs/RESOURCES.md) (`cfb0c27`) | Round 1 complete |
 | [ManufacturingFundamentalsPlus](./ManufacturingFundamentalsPlus/REVIEW_NOTES.md) | PlusBook (LC 3.1.1) | `plusbook-audit (R1)` | 2026-12-09 | `4894392` | 7 / 7 | 24 / 24 | 10 / 10 | 41 / 41 | [Done (334 · 79/79)](./ManufacturingFundamentalsPlus/docs/RESOURCES.md) (`54dc71b`) | Round 1 complete (first LC 3.1.1 audit) |
-| **Total (19 repos)** | | | | | **161 / 167** | **390 / 393** | **157 / 157** | **708 / 717** | **16 / 16 PlusBooks (2,980)** | **9 verified fixed** |
+| [EducationFoundationsPlus](https://github.com/reaglin/EducationFoundationsPlus/blob/8718b23/REVIEW_NOTES.md) | PlusBook (LC 3.6.3) | plusbook-audit (R1) | 2026-12-22 | `8718b23` | 1 / 1 | 6 / 6 | 5 / 5 | 12 / 12 | Pending | GitHub f31b91d, 34 tests passed |
+| **Total (21 repos)** | | | | | **162 / 168** | **396 / 403** | **162 / 166** | **720 / 737** | **16 / 18 PlusBooks (2,980 verified)** | **17 verified fixed** |
 
 ## Pending Repositories Queue
 
@@ -47,6 +49,7 @@
 ## Cross-Repository Patterns (High-Leverage Fixes)
 
 Issues appearing across multiple repositories that can be resolved systematically:
+- **Learning Core 3.6.3 checks from EducationFoundations+** · Verify flashcard theme foreground, optional item totals and conditional Learn instructions in other consumers. Confirmed only in this book (EF-C1, EF-M5, EF-M6).
 - **Cross-book report markers, extensions & PLC+ leftovers (PlusBooks):** `CA1` / `WD1|` report markers, `.caprogress` / `.acprogress` extensions, and PLC+ leftovers (`PLCPlus.app` manifest, `seal-in` voice test, `ETI 1420 PLCs`, `*.plcprogram`, ladder symbols) across `AccountingPlus`, `AppliedDatabasePlus`, `CircuitsPlus`, `CollegeCalculusPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, and `WebDevelopmentPlus`.
 - **`MarkdownView.SplitRow` & inline parser bugs (PlusBooks):** `SplitRow` ignores `\|` escapes in Markdown tables (`CircuitsPlus`, `CollegeAlgebraPlus`, `CollegeCalculusPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, `WebDevelopmentPlus`), bold-before-code parsing mangles nested bold+code and double backticks (`CircuitsPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `RoboticsPlus`, `WebDevelopmentPlus`), and `QuizView.AddInlines` strips Python `**` operators and renders raw `python` fence tags (`PythonPlus`).
 - **Desktop `1280 × 720` clipping & missing dialog `ScrollViewer`s:** `AboutWindow`/`PlusBookAboutWindow`, `FormWindow` (dynamic growth past `ScreenFit`), and tool/dialog heights (`CircuitsPlus`, `CollegeAlgebraPlus`, `CollegeCalculusPlus`, `DataStructuresPlus`, `GeneralChemistryPlus`, `HumanAnatomyPlus`, `InstrumentationPlus`, `ManufacturingFundamentalsPlus`, `MusicTheoryPlus`, `PhysicsPlus`, `PythonPlus`, `WebDevelopmentPlus`, `BMPFast_V2`, `BMPTrains`).
@@ -342,6 +345,19 @@ Issues appearing across multiple repositories that can be resolved systematicall
 - [ ] `GC-m4` `[UI/UX]` Missing tooltips/`ShowOnDisabled` on `Go` menu tabs, `Print` omitted from Pop Out/Help text, `Review` notes label `"item"`, `<=>` unformatted in `ChemDisplay.Prose`, and `Groups` column wrap
 - [ ] `GC-m5` `[UI/UX]` Hardcoded colors (High Contrast degradation), fixed `PathNode.TextWidth`, and minor packaging/template leftovers
 - [ ] `GC-m6` `[CONTENT/EXAMPLE]` Minor chemistry content polish: intermediate rounding/display slips, raw underscores, off-center `m14-raoult-review` tolerance, `dz²` angular nodes, `Lr` weight, and `m24` giveaway hints
+
+## HSBiologyPlus
+
+[Round 1 report](./HSBiologyPlus/REVIEW_NOTES.md) on codex/biology-corrections. All 619 tests passed.
+
+- [x] **[MAJOR] [Code] Grader could award credit for the wrong quantity.** Fixed in src/HSBiology.Core/Exercises.cs (2026-12-14, `3e28b33`)
+- [x] **[MAJOR] [Interactive] Exponential population silently stopped at ten million.** Fixed in VisualizersBatchE2M28.cs (2026-12-14, `3e28b33`)
+- [x] **[MAJOR] [Text] A sample estimate was described as a complete count.** Fixed in 28.1 and 40.2 (2026-12-14, `3e28b33`)
+- [x] **[MAJOR] [Assessment] Germination was treated as a complete test of whether seeds were alive.** Fixed in 0.6, its practice quiz, the Module 0 Check and tools/m0_quizzes.py (2026-12-14, `3e28b33`)
+- [x] **[MINOR] [Text] Cell specialization was presented as irreversible.** Fixed in 7.5 and 11.6 (2026-12-14, `3e28b33`)
+- [x] **[MINOR] [Text] Annual estimates and graph values could disagree without explanation.** Fixed in 28.2 (2026-12-14, `3e28b33`)
+- [x] **[MINOR] [UI/UX] Course access was hard to infer from the opening lesson.** Fixed in 0.1 (2026-12-14, `3e28b33`)
+- [x] **[MINOR] [UI/UX] The hurricane checkbox was clipped.** Shortened the label in the population comparator after inspecting the dark-theme render at 1280 × 720 (2026-12-14, `3e28b33`)
 
 ## HumanAnatomyPlus
 - **Full Report:** [HumanAnatomyPlus/REVIEW_NOTES.md](./HumanAnatomyPlus/REVIEW_NOTES.md) · **Reviewed:** 2026-12-05 · **Commit:** `7984f46` · **Skill:** `plusbook-audit (R1)`
@@ -952,3 +968,26 @@ Issues appearing across multiple repositories that can be resolved systematicall
 - [ ] `AI-m14` `[CONTENT/EXAMPLE]` 31 technical Reference pages omit `## Sources` sections (F.5)
 - [ ] `AI-m15` `[CODE]` Twelve test-only fixture JSONs ship inside production `content/ai/`
 
+
+
+## EducationFoundationsPlus
+
+[Round 1 audit](https://github.com/reaglin/EducationFoundationsPlus/blob/8718b23/REVIEW_NOTES.md) · 2026-12-22 · book f31b91d · report 8718b23 · verify local accessibility and quiz changes before implementing.
+
+### Critical (1 open / 1 total)
+- [ ] EF-C1 [UI/UX] Flashcard text disappears in two reading themes
+
+### Major (6 open / 6 total)
+- [ ] EF-M1 [FEATURE] Editing a saved visit can replace its hours or date with unintended values
+- [ ] EF-M2 [CODE] Invalid Field Log files can silently open empty or fail after replacing the current log
+- [ ] EF-M3 [UI/UX] Eight Field Log controls return empty automation names
+- [ ] EF-M4 [UI/UX] Field Log loses the right end of the visit row at its supported minimum
+- [ ] EF-M5 [FEATURE] Report totals and score conflict with the learner's interpretation of progress
+- [ ] EF-M6 [UI/UX] Learn sends readers to a hidden button
+
+### Minor (5 open / 5 total)
+- [ ] EF-N1 [FEATURE] A blank reveal locks a case
+- [ ] EF-N2 [CONTENT/EXAMPLE] Completed Parts still described as unwritten
+- [ ] EF-N3 [CONTENT/EXAMPLE] Orientation says there are no worked examples
+- [ ] EF-N4 [CONTENT/EXAMPLE] Seven answer keys stand out by length
+- [ ] EF-N5 [UI/UX] Sequence arrows point into the margin after wrapping
