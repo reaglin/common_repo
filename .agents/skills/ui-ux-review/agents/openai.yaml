@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Review"
+  short_description: "Walk through real tasks and evaluate usability by skill level"
+  default_prompt: "Use $ui-ux-review to evaluate this app for novice, intermediate and advanced users and write a prioritized report."

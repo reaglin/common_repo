@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlusBook Visualization"
+  short_description: "Find teaching opportunities and write illustration prompts"
+  default_prompt: "Use $plusbook-visualization to review this PlusBook and save prioritized image prompts with placement, learning benefits and verification tasks."
