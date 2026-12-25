@@ -54,6 +54,12 @@ check each step and do the ones still open. A book's plan section "Astra review 
    the new core. Answer keys never change; edit quiz sources and regenerate.
 5. **Reviewer feedback.** Weigh `docs/review-answers.md` (`SoftwarePlus\tools\review-questions\collect_answers.py`) and the
    reviewers' priorities Ron passes on.
+6. **Locked, not "in development"** (Ron, 2026-12-24: "in development" gives "the impression that [they] have not been built";
+   "This should be checked for any new releases (or updates) to books as they go out"). A Part that is written but waits for its
+   add-on must show 🔒 **"Locked: not on sale yet"**; Learning Core 3.6.10 or later does it. Start the book and look at the path,
+   a locked Part's page and one of its modules. Search the book's own words for "in development" (About, Start here, help, tools,
+   the Store listing and testers' notes, the softwareplus.ai page and help) and change what describes a written Part. Only a Part
+   whose modules are really not written keeps "In development"; its modules must be `outline` or `coming-later`, never `ready`.
 
 ## 1. The add-on (if the release sells a Part)
 

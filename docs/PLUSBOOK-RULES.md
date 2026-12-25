@@ -39,6 +39,9 @@ W.n in every book's plan, added to published books with their next version and t
   K–12 Standards tab** (for `ES`/`MS`/`HS` PlusBooks); **W.19 a Resources tab** (Ron, 2026-12-11; planned, added with each book's
   next round): external links on the book's topics — websites, YouTube videos, books (title, author, publisher, ISBN, a link only if
   the book has a site), equipment with vendors.
+- **A written Part that is not on sale yet is "Locked", never "In development"** (Ron, 2026-12-24): 🔒 "Locked: not on sale yet"
+  in the program (Learning Core 3.6.10 or later), the listing and the website. "In development" is only for a Part still to be
+  written. Checked at every release and update (`plusbook-release` step 0a.6).
 - Ron reviews every 4–6 modules; each batch gets a UX and a subject-accuracy review first. The `plusbook-release` skill
   covers taking a book to the Store.
 - **Every PlusBook is a Course Resource on floridacourserepo.com for every course it can serve** (Ron, 2026-12-11: *"The
