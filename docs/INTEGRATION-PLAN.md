@@ -73,10 +73,11 @@ immediate explanation → cheat sheet → report**. What differs is the engine i
 1. ⚠️ **May a game belong to more than one class?** *Recommended: one class for now; a copy covers the rare case.*
 2. ⚠️ **Which games are public?** Four are private on Claude now (named in `GamifyPlus\library\README.md`). A published
    catalog makes everything in it public. *Recommended: leave those four out until you say so; one is a graded assignment.*
+   **Ron, 2026-12-27: he will review the four and say. They stay out until then.**
 3. ⚠️ **What should a game's result do in a PlusBook: practice, or count in the score?** *Recommended: practice, since the score counts
    only module checks (your decision for EducationFoundations+, 2026-12-22).*
 4. ⚠️ **Which conversion first?** *Recommended: Brightspace → Canvas, if you can get a free Canvas teacher account to test with; the
-   Brightspace side is the one already proven on a real course.*
+   Brightspace side is the one already proven on a real course.* **Ron, 2026-12-27: he is getting exports from the other LMSs.**
 
 ## Handoffs
 

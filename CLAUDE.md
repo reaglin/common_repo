@@ -48,7 +48,7 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 | `SMADA10\` | SMADA (→ Hydrology+ floated) | Stormwater hydrology package for Ron's textbook; free. 1.1.0 live |
 | `AuthorPlus\` | Author+ | AI book-authoring tool (tree of sections/chapters, audiobook, video). 1.2.0 live |
 | `Statistle\` | Statistics+ | PlusBook for EGN3443 statistics + Workbench calculator. 2.1.0 live; 2.2.0 prepared |
-| `CourseConverterPlus\` | CourseConverter+ | Moves a course between LMS formats and to a website; replaces LMS-2-Website. Website output works; converting is next. On this machine only, no GitHub repo yet |
+| `CourseConverterPlus\` | CourseConverter+ | Moves a course between LMS formats and to a website; replaces LMS-2-Website. Website output works; converting is next. Private repo since 2026-12-27 |
 | `LMS-2-Website\` | LMS-2-Website | `.imscc` course export → static site on GitHub Pages. Not on the Store; being replaced by CourseConverter+ |
 | `GamifyPlus\` | Gamify+ | Learning games as self-contained web pages; game types are data. 1.1.0 live; 1.2.0 packaged. Ron's Claude-made games are in `library\` |
 | `EasyPeasyRetirement\` | Retirement+ | Retirement what-if planner, data local. Not yet on the Store |
