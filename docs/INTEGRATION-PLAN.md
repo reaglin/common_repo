@@ -86,6 +86,6 @@ program's plan and in the table below.
 
 | Handoff | Repo | May run beside the others? | State |
 |---|---|---|---|
-| `1-gamify-game-library.md` | GamifyPlus | Yes with 2; not with 3 (same repo) | ready |
+| `1-gamify-game-library.md` | GamifyPlus | Yes with 2; not with 3 (same repo) | ⚠️ built 2026-12-27 (Gamify+ 1.3.0); waits for Ron's hand test and Publish |
 | `2-course-package-library.md` | CourseProject, then CourseConverterPlus | Yes | ready |
 | `3-games-that-count.md` | GamifyPlus, LearningCore, CourseBuilder+ | After 1 | ready; question 3 has a default |
