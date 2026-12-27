@@ -47,7 +47,7 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 | `SMADA10\` | SMADA (→ Hydrology+ floated) | Stormwater hydrology package for Ron's textbook; free. 1.1.0 live |
 | `AuthorPlus\` | Author+ | AI book-authoring tool (tree of sections/chapters, audiobook, video). 1.2.0 live |
 | `Statistle\` | Statistics+ | PlusBook for EGN3443 statistics + Workbench calculator. 2.1.0 live; 2.2.0 prepared |
-| `LMS-2-Website\` | LMS-2-Website | `.imscc` course export → static site on GitHub Pages. Not yet on the Store |
+| `LMS-2-Website\` | LMS-2-Website | `.imscc` course export → static site on GitHub Pages. Not on the Store; to be replaced by a program that includes it and converts materials between LMS and other formats (Ron, 2026-12-27; name open) |
 | `GamifyPlus\` | Gamify+ | Learning games as self-contained web pages; game types are data. 1.1.0 live |
 | `EasyPeasyRetirement\` | Retirement+ | Retirement what-if planner, data local. Not yet on the Store |
 | `TrafficLabPlus\` | TrafficLab+ | Real intersections (OpenStreetMap) → live traffic-simulation web page. 1.0.0 live |
