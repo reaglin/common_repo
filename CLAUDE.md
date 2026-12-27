@@ -20,6 +20,7 @@ file that says how to do the task.** Rules live in the files the table below nam
 | Changing **softwareplus.ai** (pages, privacy, feedback) | `SoftwarePlus\CLAUDE.md`; deploy rules in `docs/PROGRAM-RULES.md` |
 | Building or releasing an **Android app** | `.claude\PLAYSTORE.md` · MAUI section of `docs/PROGRAM-RULES.md` |
 | Writing or requesting **Florida course guides** | `CIATLE-REPO\Tools\CLAUDE.md` |
+| **Connecting programs** to each other, or carrying out a handoff | `docs/INTEGRATION-PLAN.md` · `docs/handoffs/` |
 | Changing a **shared library** | that repo's `CLAUDE.md` (users listed below) |
 
 **Never, in any folder:** deploy the website except with `SoftwarePlus\deploy.ps1`; stage other sessions' files in a shared
@@ -47,8 +48,9 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 | `SMADA10\` | SMADA (→ Hydrology+ floated) | Stormwater hydrology package for Ron's textbook; free. 1.1.0 live |
 | `AuthorPlus\` | Author+ | AI book-authoring tool (tree of sections/chapters, audiobook, video). 1.2.0 live |
 | `Statistle\` | Statistics+ | PlusBook for EGN3443 statistics + Workbench calculator. 2.1.0 live; 2.2.0 prepared |
-| `LMS-2-Website\` | LMS-2-Website | `.imscc` course export → static site on GitHub Pages. Not on the Store; to be replaced by a program that includes it and converts materials between LMS and other formats (Ron, 2026-12-27; name open) |
-| `GamifyPlus\` | Gamify+ | Learning games as self-contained web pages; game types are data. 1.1.0 live |
+| `CourseConverterPlus\` | CourseConverter+ | Moves a course between LMS formats and to a website; replaces LMS-2-Website. Website output works; converting is next. On this machine only, no GitHub repo yet |
+| `LMS-2-Website\` | LMS-2-Website | `.imscc` course export → static site on GitHub Pages. Not on the Store; being replaced by CourseConverter+ |
+| `GamifyPlus\` | Gamify+ | Learning games as self-contained web pages; game types are data. 1.1.0 live; 1.2.0 packaged. Ron's Claude-made games are in `library\` |
 | `EasyPeasyRetirement\` | Retirement+ | Retirement what-if planner, data local. Not yet on the Store |
 | `TrafficLabPlus\` | TrafficLab+ | Real intersections (OpenStreetMap) → live traffic-simulation web page. 1.0.0 live |
 | `VideoStoriesPlus\` | VideoStories+ | Spoken phone story → captioned short video (Whisper, ffmpeg). 1.0.0 live |
