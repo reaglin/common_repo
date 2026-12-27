@@ -61,7 +61,7 @@ the rules in `docs/PROGRAM-RULES.md` and `docs/PLUSBOOK-RULES.md`. An index entr
 | `reaglin\BMPTrains` | BMPFast v1 | Commercial WinForms .NET 4.8 program, not on the Store |
 | `TinnitusPlus\` | Tinnitus+ | Tinnitus tone experiment (WPF + NAudio, Core ready for MAUI). 1.0.0 prepared |
 | `MySocialPlus\` | MySocial+ | Personal social-media reader, with My Events and My Things. **Not a Store program.** Phases 0–3 and 8 built; Ron's hand-tests 1–8 next |
-| `MarkdownViewerPlus\` | MarkdownViewer+ | View-only Markdown viewer with Save As (HTML, PDF, HTML → Markdown); free. In development, not yet on the Store |
+| `MarkdownViewerPlus\` | MarkdownViewer+ | View-only Markdown viewer with Save As (HTML, PDF, HTML → Markdown); free. 1.0.0 submitted 2026-12-27, in certification |
 
 ## Index: PlusBooks (software textbooks on the Learning Core)
 
@@ -87,7 +87,7 @@ All on `LearningCore\`; each follows Florida course guides (floridacourserepo.co
 | `ManufacturingFundamentalsPlus\` | ManufacturingFundamentals+ | ETI1701, ETD, ETI14xx, additive. 3.0.0 live (seen 2026-12-15); published (Ron, 2026-12-17) |
 | `EngineeringQualityPlus\` | EngineeringQuality+ | ETI/EIN/ESI quality courses. Survey only; plan after Ron's guides |
 | `ArtificialIntelligencePlus\` | ArtificialIntelligence+ | Florida `CAI` courses (6 Parts: I–II free, III–VI paid; Part VI industry case studies). 3.1.0 submitted 2026-12-12, in certification (Parts III–VI add-ons after go-live) |
-| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). In development on Learning Core 3.6.7, shared `PlusBookWindow`. All six Parts written (Modules 0–120, finished 2026-12-22; Parts I–III a go, Ron 2026-12-17); Codex audit answered 2026-12-22 (`REVIEW_NOTES.md`); the score counts only module checks (Ron, 2026-12-22); Ron's test rounds 10–14 waiting; A+ icon, III–VI $14.99 add-ons; IV–VI with reviewers; **in active review** (2026-12-18): open questions public at softwareplus.ai/educationfoundations/review-questions/ |
+| `EducationFoundationsPlus\` | EducationFoundations+ | Teacher-ed foundation courses (Morehead EDUC 100/EDF 207/EDF 211/EDSP 230 → EDF, DEP, EDP, EEX, EME, TSL). 3.6.0 submitted 2026-12-27, in certification (Parts III–VI locked). On Learning Core 3.6.14, shared `PlusBookWindow`. All six Parts written (Modules 0–120, finished 2026-12-22; Parts I–III a go, Ron 2026-12-17); Codex audit answered 2026-12-22 (`REVIEW_NOTES.md`); the score counts only module checks (Ron, 2026-12-22); Ron's test rounds 10–14 waiting; A+ icon, III–VI $14.99 add-ons; IV–VI with reviewers; **in active review** (2026-12-18): open questions public at softwareplus.ai/educationfoundations/review-questions/ |
 
 **Upcoming, not started** (no repo yet): Mechatronics+, IndustrialAutomation+, Microcontrollers+, FluidMechanics+ (owns
 hydraulics/pneumatics) — names reserved, all free, guide requests in `MANUFACTURING-GUIDE-REQUESTS.md` (allowlisted 2026-12-17; commit it from the machine that has it). Hydrology+ set aside.
