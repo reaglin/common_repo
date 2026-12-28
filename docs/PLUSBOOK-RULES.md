@@ -17,6 +17,9 @@ original content (CC BY-NC-SA sources are linked, never copied or given to the A
   materials to their own course. The book's softwareplus.ai page lists the courses, says the same, and says the full course guides
   are at FloridaCourseRepo.com and further guidance on the site. A course and its with-lab version (CAI2100, CAI2100C) are one course:
   one column in the outcome tables. Plan row W.20 in each book.
+- **Glossary tool (Ron, 2026-12-28):** "All books should have a Glossary tool." Every PlusBook has the Glossary among its Tools, in a window
+  of its own. From Learning Core 3.6.15 `PlusBookWindow` adds it by itself; a book that registers its own tools adds `GlossaryWindow.Tool(...)`
+  at its next release (`LearningCore\docs\MIGRATING-TO-NEXT-CORE.md`).
 - **Education levels & naming prefixes (Ron, 2026-12-10):** Every PlusBook declares one of four levels in `LearningCore` metadata (shown on the Start screen, `Help ▸ About`, Study Guide/Certificate exports, and `softwareplus.ai` filtering):
   - **Elementary** (grades 1–5): `ES` prefix (e.g., `ESEarthScience+`, repo `ESEarthSciencePlus`).
   - **Middle School** (grades 6–8): `MS` prefix (e.g., `MSEarthScience+`, repo `MSEarthSciencePlus`).
