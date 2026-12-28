@@ -1,7 +1,7 @@
 # Finishing the programs that are not published
 
-Read from Partner Center on 2026-12-27 (Ron: "develop a plan to complete the ones that are not published"). 59 products are listed.
-36 are live. This is the other 23.
+Read from Partner Center on 2026-12-27 (Ron: "develop a plan to complete the ones that are not published"). 59 products were listed:
+36 live, and the 23 here. Two empty ones (UniversityPhysics+, QualityAssurance+) were deleted 2026-12-28, so 57 and 21 now.
 
 ## The rule that decides the order: how often we submit
 
@@ -36,14 +36,14 @@ Partner Center shows these four as "Waiting to be released" in the list. On the 
 
 ## C. Physics+ becomes UniversityPhysics+
 
-Physics+ is live with users. UniversityPhysics+ is reserved as a **separate** product (nothing in it).
+Physics+ is live with users. UniversityPhysics+ was reserved as a separate, empty product until 2026-12-28.
 
 **Decided (Ron, 2026-12-27): rename the live product.** Users keep their book and progress. Steps:
 
-1. In one sitting: delete the empty UniversityPhysics+ product (9ND4DTF7BCSV: one name, no add-ons, no submission, seen 2026-12-27),
-   then at once reserve **UniversityPhysics+** on Physics+ (9P5W6WSV0PBG, Manage app names). Between the two the name is free for
-   anyone, and Microsoft may not release it immediately. ⚠️ Ron confirms the deletion first.
-2. Only when the name is held: put it in the book, the package's display name, the listing and the website.
+1. **Done 2026-12-28:** the empty UniversityPhysics+ product was deleted and the name **UniversityPhysics+ is reserved on Physics+**
+   (9P5W6WSV0PBG, Manage app names: "Reserved for this app"). Physics+ is still the name in use. The page says a reservation is lost
+   if not submitted within three months, so submit the renamed update **before 2027-03-28**.
+2. **Next:** put it in the book, the package's display name, the listing and the website.
 3. Bring the update to the latest Learning Core, finish the grapher change, Ron's hand test, then submit as an update.
 4. After it is live, HSPhysics+ can go (section B).
 
@@ -66,7 +66,7 @@ The prepared update (3.6.0) will carry the new name in the title, icon, splash, 
 | 3 | **FluidMechanics+** | Hydraulics and pneumatics (ETM2315C: 13 colleges, guide ready) | After EngineeringCore+ settles who owns fluids theory |
 | 4 | **Mechatronics+**, then **IndustrialAutomation+**, **Microcontrollers+** | They build on PLC+, Robotics+ and Circuits+ | Guides requested 2026-12-02 |
 | 5 | **HSPsychology+**, **HSHumanGeography+** | Two new high school books | State standards survey |
-| — | **QualityAssurance+** | The old name of EngineeringQuality+ | Name given up (Ron, 2026-12-27); ⚠️ Ron confirms deleting the empty product 9NM12DHTNZL6 |
+| — | **QualityAssurance+** | The old name of EngineeringQuality+ | Empty product deleted 2026-12-28 on his word |
 
 Reserved names lapse if the product is not submitted within **three months** (Partner Center, "Manage app names"). Reservation dates are not on the
 pages read; check them for this group before choosing the order.
@@ -110,4 +110,4 @@ as you scroll, so the second row was probably a display fault in the page. **Do 
 Physics+ is renamed, not replaced. EngineeringCore+ as proposed. Shopping+ waits for Ron's specs. QualityAssurance+ is given up.
 HSHealth+ goes out in review status. One new product at a time.
 
-**Waiting for Ron:** his yes to the two deletions (sections C and E); his go for HSEconomics+ when group A is clear.
+**Waiting for Ron:** his go for HSEconomics+ when group A is clear.
