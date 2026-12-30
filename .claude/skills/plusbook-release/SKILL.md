@@ -28,6 +28,39 @@ Center, §10 testers' notes, §11 listing copy, §12 after it is live), `docs/DE
 
 Tell Ron in two or three lines what kind it is, what is already done, and what you will do next.
 
+## 0a. Release preparation: every book, every release (Ron, 2026-12-19)
+
+Ron: *"any book that we prepare for release will go through all these steps in the preparation for release."* Before packaging,
+check each step and do the ones still open. A book's plan section "Astra review + Neon images (2026-12-19)" and
+`CODEX_REVIEW\CLAUDE_RESULTS_2026-12-19.md` show what was already done for it.
+
+1. **Latest Learning Core.** Move the book to the newest core ("we will always bring a book to the latest version on any
+   release"), version x.y.0 to match. If Learning Core has committed work that is not numbered yet, number and pack it first
+   (bump `LearningCoreVersion`, tests, `build\pack.ps1`, record it in its plan) so the release ships on it (Ron, 2026-12-20:
+   "number the next core now (3.6.4). We will be doing this on all the upcoming releases and updates"). Work through `LearningCore\docs\MIGRATING-TO-NEXT-CORE.md` for the book. Delete its own
+   `illustration` renderer/validator copy and grapher "not graphed yet" code now in the core, and drop the hand-written
+   "AI-generated illustration." caption prefix the core now prints.
+2. **UX review findings.** Every Implement/Verify item for the book in `CODEX_REVIEW\UI_UX\<Repo>.md` (and any newer review)
+   is fixed, or recorded with a reason; ⚠️ hand tests listed for Ron.
+3. **Pictures.** Neon's pictures for the book are placed where they help, via `[[illustration: name; says …]]`, with text
+   that matches the artwork and gives away no quiz answer. Every AI picture is marked AI-generated (the core does it) and has
+   a reviewer question with the picture on the book's `docs/review-questions.json`. Build that page with
+   `SoftwarePlus\tools\review-questions\build_review_questions.py` and deploy with `deploy.ps1 -Only <folder>,feedback/review-questions.js`.
+   Part and Module header graphics (another session's work, 2026-12-19) are in place if made for the book.
+4. **Fair quizzes.** `python -I -X utf8 LearningCore\tools\quiz_fairness.py <Repo>\content` prints `"fair": true`: glaring 0,
+   and the right answer the longest and the shortest each about as often as chance (band 0.8×−3 … 1.25×+3), so neither "pick
+   the longest" nor "pick the middle one" works. `--marked` must list nothing but harmless notes: no option may carry working,
+   a mistake label or a hedge the others lack. The strict release gate (`learning-cli check --strict`) enforces fairness on
+   the new core. Answer keys never change; edit quiz sources and regenerate.
+5. **Reviewer feedback.** Weigh `docs/review-answers.md` (`SoftwarePlus\tools\review-questions\collect_answers.py`) and the
+   reviewers' priorities Ron passes on.
+6. **Locked, not "in development"** (Ron, 2026-12-24: "in development" gives "the impression that [they] have not been built";
+   "This should be checked for any new releases (or updates) to books as they go out"). A Part that is written but waits for its
+   add-on must show 🔒 **"Locked: not on sale yet"**; Learning Core 3.6.10 or later does it. Start the book and look at the path,
+   a locked Part's page and one of its modules. Search the book's own words for "in development" (About, Start here, help, tools,
+   the Store listing and testers' notes, the softwareplus.ai page and help) and change what describes a written Part. Only a Part
+   whose modules are really not written keeps "In development"; its modules must be `outline` or `coming-later`, never `ready`.
+
 ## 1. The add-on (if the release sells a Part)
 
 `references/partner-center.md` § "Add-on" has every field. Essentials: durable; product ID `partN-<short-title>`; $14.99 USD;

@@ -29,6 +29,13 @@ when a program gains the feature.
 - **Help ▸ About:** "Created by Dr. Ron Eaglin" with his picture (model: GamifyPlus); links to the program's
   softwareplus.ai page, its Microsoft Store page, and all programs (`https://softwareplus.ai/#programs`) (model:
   `AccessibilityPlus\...\AboutWindow.xaml`). New programs have all of it from 1.0; others add it with their next release.
+- **Splash screen with the softwareplus.ai ad** (Ron, 2026-12-27): every program that is not a PlusBook gets one with its next
+  release, to promote all the programs. The program on top; below, the same softwareplus.ai band with six products suited to its
+  audience. Shown **at least 3 seconds; never when a file was double-clicked** (Ron). **Not BMPFast Plus**: it stays as it is, with softwareplus.ai in its About window. Pictures:
+  `docs/program-splash/` (`programs.json` holds each program's words and six products; `make_program_splash.py` draws them).
+  Layout and icon choices approved by Ron 2026-12-27. Code model: `GamifyPlus\src\GamifyPlus.App\ProgramSplash.cs` (WPF); the WinForms
+  programs (CourseBuilder+, Assessment+, SEAGit) use `docs/program-splash/ProgramSplash.WinForms.cs`. **In the code of all 13 programs since 2026-12-27**;
+  each goes out with its next release. Not LMS-2-Website: a new program will replace it.
 - **Help ▸ Check for a new version…** via `Windows.Services.Store` (target `net10.0-windows10.0.19041.0`; model:
   `AccessibilityPlus\...\StoreUpdates.cs`).
 - **Help ▸ Send feedback…** opens `https://softwareplus.ai/feedback/?program=<folder>&version=<x.y.z>` (PlusBooks add

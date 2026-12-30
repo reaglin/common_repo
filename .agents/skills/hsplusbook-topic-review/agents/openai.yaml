@@ -1,0 +1,4 @@
+interface:
+  display_name: "HS PlusBook Topic Review"
+  short_description: "Check whether Learn and Example prepare students for Exercise"
+  default_prompt: "Use $hsplusbook-topic-review to evaluate whether Learn and Example prepare a high school student for Exercise across HSChemistry+ and track improvements by topic."

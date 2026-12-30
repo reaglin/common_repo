@@ -1,0 +1,26 @@
+{
+  "note": "The splash screens of the programs that are not PlusBooks (Ron, 2026-12-27). 'others' = the six products advertised, by icon file name in SoftwarePlus/site/images/icons: chosen for the program's audience, and only products already on the Store. No versions, prices or counts: the picture ships inside the package.",
+  "names": {
+    "accessibility": "Accessibility+", "accounting": "Accounting+", "ai": "ArtificialIntelligence+", "alignment": "Alignment+", "anatomy": "HumanAnatomy+",
+    "applieddatabase": "AppliedDatabase+", "assessment": "Assessment+", "author": "Author+", "bmpfast": "BMPFast Plus", "collegealgebra": "CollegeAlgebra+",
+    "collegecalculus": "CollegeCalculus+", "coursebuilder": "CourseBuilder+", "datastructures": "DataStructures+", "gamify": "Gamify+",
+    "hsbiology": "HSBiology+", "hshistory": "HSHistory+", "hsmathematics": "HSMathematics+", "musictheory": "MusicTheory+", "physics": "Physics+",
+    "python": "PythonProgramming+", "seagit": "SEAGit", "smada": "SMADA", "statistle": "Statistics+", "trafficlab": "TrafficLab+",
+    "videostories": "VideoStories+", "webdevelopment": "WebDevelopment+"
+  },
+  "programs": [
+    {"id": "gamify", "repo": "GamifyPlus", "name": "Gamify+", "purpose": "Make learning games as web pages", "color": "#1F5FA8", "audience": "teachers", "others": ["coursebuilder", "accessibility", "alignment", "assessment", "hsmathematics", "hsbiology"]},
+    {"id": "coursebuilder", "repo": "PreseMaker", "name": "CourseBuilder+", "purpose": "Build a whole course for your LMS", "color": "#0F6E6E", "audience": "course authors", "others": ["gamify", "accessibility", "alignment", "assessment", "author", "ai"]},
+    {"id": "accessibility", "repo": "AccessibilityPlus", "name": "Accessibility+", "purpose": "Check a course for accessibility, and fix it", "color": "#17456E", "audience": "course authors", "others": ["alignment", "coursebuilder", "assessment", "gamify", "author", "videostories"]},
+    {"id": "alignment", "repo": "AlignmentPlus", "name": "Alignment+", "purpose": "Suggestions for improving an online course", "color": "#0E5E5A", "audience": "course authors", "others": ["accessibility", "coursebuilder", "assessment", "gamify", "author", "ai"]},
+    {"id": "assessment", "repo": "CIATLE", "name": "Assessment+", "purpose": "Outcome evidence and accreditation reports", "color": "#1F3F6E", "audience": "faculty and program directors", "others": ["alignment", "coursebuilder", "accessibility", "gamify", "statistle", "ai"]},
+    {"id": "author", "repo": "AuthorPlus", "name": "Author+", "purpose": "Write a book and keep it straight", "color": "#1B2A4A", "audience": "writers", "others": ["videostories", "coursebuilder", "gamify", "musictheory", "hshistory", "ai"]},
+    {"id": "videostories", "repo": "VideoStoriesPlus", "name": "VideoStories+", "purpose": "Turn a story you tell into a short video", "color": "#B4321E", "audience": "families and storytellers", "others": ["author", "musictheory", "hshistory", "gamify", "anatomy", "ai"]},
+    {"id": "smada", "repo": "SMADA10", "name": "SMADA", "purpose": "Stormwater Management and Design Aid", "color": "#1F4E79", "audience": "civil engineering", "others": ["trafficlab", "bmpfast", "statistle", "collegecalculus", "physics", "python"]},
+    {"id": "trafficlab", "repo": "TrafficLabPlus", "name": "TrafficLab+", "purpose": "Real intersections as live simulations", "color": "#0F6B4A", "audience": "engineering students and teachers", "others": ["smada", "bmpfast", "statistle", "physics", "python", "collegealgebra"]},
+    {"id": "seagit", "repo": "SeaGit/SEAGit", "name": "SEAGit", "purpose": "Put a folder on GitHub in one click", "color": "#24506B", "audience": "students who code", "others": ["python", "webdevelopment", "datastructures", "applieddatabase", "ai", "gamify"]},
+    {"id": "markdownviewer", "repo": "MarkdownViewerPlus", "name": "MarkdownViewer+", "purpose": "Read Markdown files as finished pages", "color": "#5B2A86", "audience": "people who write and code", "others": ["author", "seagit", "python", "webdevelopment", "datastructures", "ai"]},
+    {"id": "retirement", "repo": "EasyPeasyRetirement", "name": "Retirement+", "purpose": "What-if planning for retirement", "color": "#1F4E8C", "audience": "adults planning retirement", "others": ["author", "videostories", "accounting", "musictheory", "anatomy", "hshistory"]},
+    {"id": "tinnitus", "repo": "TinnitusPlus", "name": "Tinnitus+", "purpose": "A tone experiment for tinnitus", "color": "#11707F", "audience": "adults with tinnitus", "icon": "TinnitusPlus/packaging/Assets/Square150x150Logo.scale-200.png", "others": ["musictheory", "anatomy", "videostories", "author", "hsbiology", "physics"]}
+  ]
+}

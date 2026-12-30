@@ -1,0 +1,175 @@
+{
+ "store": {
+  "9P89JG9TR6TB": {
+   "name": "Accessibility+",
+   "last": "2026-11-22T17:30:56Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NX2R1K3GDM2": {
+   "name": "Accounting+",
+   "last": "2026-12-21T01:56:33Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NFGHG2RVK9G": {
+   "name": "Alignment+",
+   "last": "2026-11-22T17:32:01Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9MWB6HZ97L8W": {
+   "name": "AppliedDatabase+",
+   "last": "2026-12-02T01:33:16Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NKV0J7ZT4X1": {
+   "name": "ArtificialIntelligence+",
+   "last": "2026-12-13T23:40:34Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9PFNSN40RBZ4": {
+   "name": "Assessment+",
+   "last": "2026-10-01T20:18:18Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9MZCBQVSSDVG": {
+   "name": "Author+",
+   "last": "2026-11-10T00:12:28Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9N19ZF13ML3X": {
+   "name": "BMPFast Plus",
+   "last": "2026-12-01T17:18:48Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P586RKRC9TC": {
+   "name": "Circuits+",
+   "last": "2026-12-02T22:45:09Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9N9PJMBVZ42L": {
+   "name": "CollegeAlgebra+",
+   "last": "2026-12-10T16:04:40Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9PFTFHW26HSX": {
+   "name": "CollegeCalculus+",
+   "last": "2026-12-02T22:57:55Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9MT854NV3FGF": {
+   "name": "CourseBuilder+",
+   "last": "2026-11-22T22:20:26Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9N6VT9FL4JWN": {
+   "name": "DataStructures+",
+   "last": "2026-12-02T01:57:20Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NT6TCCNDC1V": {
+   "name": "Gamify+",
+   "last": "2026-11-02T14:32:10Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NL69VCNG1G1": {
+   "name": "GeneralChemistry+",
+   "last": "2026-12-02T02:01:35Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NVBBW6Q7JMM": {
+   "name": "HSBiology+",
+   "last": "2026-12-21T13:17:02Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P8LP2JXNVFN": {
+   "name": "HSEarthScience+",
+   "last": "2026-12-15T15:45:42Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9PGXJVRNQ9XL": {
+   "name": "HSMathematics+",
+   "last": "2026-12-21T14:33:46Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P18W6QBG8R1": {
+   "name": "HumanAnatomy+",
+   "last": "2026-12-21T16:15:34Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P3KRN41SP7V": {
+   "name": "Instrumentation+",
+   "last": "2026-12-03T02:04:01Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NN34QWB8ZK9": {
+   "name": "ManufacturingFundamentals+",
+   "last": "2026-12-11T06:10:19Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P7CFSCB51T4": {
+   "name": "MusicTheory+",
+   "last": "2026-12-02T21:46:00Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P5W6WSV0PBG": {
+   "name": "Physics+",
+   "last": "2026-12-03T02:42:28Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NK6K23SSR27": {
+   "name": "PLC+",
+   "last": "2026-12-02T02:20:29Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NNW39ZSGGGN": {
+   "name": "PythonProgramming+",
+   "last": "2026-12-18T18:35:16Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9MWB1TX4NMVJ": {
+   "name": "Robotics+",
+   "last": "2026-12-04T08:36:32Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P7Z72K774JN": {
+   "name": "SEAGit",
+   "last": "2026-05-30T13:19:22Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NNTZ8389WTK": {
+   "name": "SMADA",
+   "last": "2026-10-15T15:41:42Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9MV608S7M9X6": {
+   "name": "Statistics+",
+   "last": "2026-12-18T16:36:11Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P5NGQF4HRPD": {
+   "name": "TrafficLab+",
+   "last": "2026-10-10T19:23:17Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NZWP2LCCPK7": {
+   "name": "VideoStories+",
+   "last": "2026-10-14T17:16:57Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NSV6R442B0M": {
+   "name": "WebDevelopment+",
+   "last": "2026-12-02T02:50:39Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9NLPGTSSHJS8": {
+   "name": "HSHistory+",
+   "last": "2026-12-21T15:00:41Z",
+   "checked": "2026-12-23T05:00"
+  },
+  "9P7GW5DMGPC1": {
+   "name": "HSPersonalFinance+",
+   "last": "2026-12-21T05:11:34Z",
+   "checked": "2026-12-23T05:00"
+  }
+ },
+ "last_run": "2026-12-23T05:00"
+}
